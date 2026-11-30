@@ -1,0 +1,114 @@
+{
+  "revues": [
+    {
+      "id": "r2911-a",
+      "ty": "Médicament",
+      "dom": "Rhumatologie",
+      "n": 3,
+      "dt": "2026-08",
+      "des": "Phénomène de Raynaud primaire et secondaire : le premier scientific statement de l'American Heart Association (Circulation, 25 août 2026)",
+      "tag": "Raynaud · phénomène de Raynaud primaire · secondaire · AHA · vasospasme · ischémie digitale",
+      "res": "Premier scientific statement de l'American Heart Association dédié au phénomène de Raynaud : vasospasme épisodique des extrémités (pallor puis cyanose puis hyperémie de reperfusion), déclenché par le froid ou le stress. Deux formes : primaire (femmes, 2e décennie, évolution habituellement bénigne) et secondaire (plus tardif, sur pathologie sous-jacente, pouvant aller jusqu'à l'ischémie digitale et la perte tissulaire). Les auteurs soulignent la rareté des essais cliniques dans le Raynaud ; la prise en charge repose sur les mesures de vie et les traitements pharmacologiques ; l'imagerie émergente pourrait faciliter la détection plus précoce des formes secondaires, et traiter la maladie sous-jacente est essentiel. Le statement passe en revue la qualité de vie, le traitement médical, la toxine botulique et la chirurgie pour les cas sévères. En officine : premier réflexe = protection contre le froid et réchauffement PROGRESSIF (jamais d'eau brûlante sur des doigts blancs) ; dépister les vasoconstricteurs au comptoir (décongestionnants oraux, triptans, bêta-bloquants, tabac) ; chez la femme jeune avec épisodes symétriques sans plaie, la forme primaire est probable, mais un doigt bleu douloureux, une ulcération ou une asymétrie = orientation médicale sans attendre (possible forme secondaire).",
+      "src": [
+        ["Europe PMC REST — fiche PMID 42639644, abstract complet lu, firstPublicationDate 2026-08-25 (Circulation, DOI 10.1161/CIR.0000000000001464)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42639644&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1161/CIR.0000000000001464"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées (statement AHA, texte intégral ahajournals.org non ouvert)."
+    },
+    {
+      "id": "r2911-b",
+      "ty": "Complément",
+      "dom": "Rhumatologie",
+      "n": 3,
+      "dt": "2026-08",
+      "des": "Nicotinamide (vitamine B3) 500 mg x2/j dans le phénomène de Raynaud : essai pilote crossover SANS placebo (38 participants, ACR Open Rheumatology)",
+      "tag": "nicotinamide · vitamine B3 · Raynaud primaire · sclérodermie · pilote crossover · capillaroscopie",
+      "res": "Premier essai humain de la nicotinamide dans le Raynaud : design within-participant crossover en 3 phases de 2 semaines (base puis nicotinamide 500 mg per os x2/j puis washout), 38 participants complétés (20 Raynaud primaire, 18 lié à la sclérodermie). Observance excellente (98,7 %) et peu d'effets indésirables, tous légers ; les motifs de capillaroscopie péringuéale assistée par IA s'améliorent chez 45 % des participants sous supplémentation, avec des bénéfices persistant après le washout ; les participants avec Raynaud PRIMAIRE ont des améliorations significatives (abstract tronqué à cet endroit, p-values non lues, non chiffrées). Pilote SANS bras placebo : résultats exploratoires, PAS une preuve d'efficacité clinique. Nouvel usage DISTINCT des lignes NMN/NR déjà en base (fonction musculaire du senior, Parkinson). En officine : si un patient Raynaud demande un « complément pour la circulation », dire honnêtement que la piste vitamine B3 existe (étude pilote prometteuse sur la microcirculation) mais n'est PAS validée — aucun conseil de supplémentation à ce stade.",
+      "src": [
+        ["Europe PMC REST — fiche PMID 42565282, abstract lu, firstPublicationDate 2026-08-01 (ACR Open Rheumatology, DOI 10.1002/acr2.90106)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42565282&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1002/acr2.90106"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées."
+    },
+    {
+      "id": "r2911-c",
+      "ty": "Officine",
+      "dom": "Obésité & Métabolisme",
+      "n": 3,
+      "dt": "2025-05",
+      "des": "Stigmatisation du poids en santé : les standards of care 2025 de l'Obesity Association (ADA) — reconnaître le biais et soigner sans stigmatiser",
+      "tag": "biais de poids · stigmatisation · obésité · standards of care · langage non jugeant",
+      "res": "Le biais de poids (attitudes et stéréotypes négatifs, explicites ou implicites) engendre une stigmatisation liée au poids, associée à des issues physiques et mentales défavorables et à un accès et une qualité de soins réduits pour les personnes vivant avec l'obésité. Les standards de l'Obesity Association recommandent : formation de TOUT le personnel soignant au biais et au stigma (précoce, continue, multicomposante avec apprentissage pratique) ; environnement de soins inclusif (mobilier et équipements adaptés, intimité et sensibilité lors des mesures anthropométriques) ; langage non jugeant centré sur la personne et décision partagée ; demander la PERMISSION d'aborder le poids et respecter les préférences individuelles. En officine : pesée à l'abri des regards et sans commentaire, ne jamais aborder le poids sans autorisation (« acceptez-vous qu'on parle de votre poids ? »), proposer l'accompagnement (vaccination, suivi, orientation vers les programmes de prévention type prédiabète) sans discours culpabilisant — le stigma lui-même détériore l'observance et le recours aux soins.",
+      "src": [
+        ["Europe PMC REST — fiche PMID 40379436, abstract complet lu, firstPublicationDate 2025-05-16 (BMJ Open Diabetes Research & Care, DOI 10.1136/bmjdrc-2025-004962)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40379436&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1136/bmjdrc-2025-004962"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées."
+    },
+    {
+      "id": "r2911-d",
+      "ty": "Officine",
+      "dom": "Santé publique",
+      "n": 4,
+      "dt": "2025-08",
+      "des": "Overdoses de médicaments en vente libre aux urgences japonaises : dépendance, antitussifs/expectorants et vulnérabilité psychosociale (52 patients)",
+      "tag": "mésusage OTC · overdose · antitussifs · dextrométhorphane · dépendance · DAST-20",
+      "res": "Étude observationnelle (4 centres d'urgence, Japon) de 52 patients (20 hommes, 32 femmes, âge moyen 23,6 ans) admis pour overdose de médicaments en vente libre : au DAST-20, 32,7 % présentent un abus de drogues modéré à sévère ; risque suicidaire élevé à la MINI (score moyen 23,7, médiane 27) ; la sévérité de l'abus et de la dépendance OTC corrèle avec les antitussifs/expectorants (r = 0,36), les antécédents d'abus d'OTC (r = 0,53) et l'overdose faite pour soulager une détresse (r = 0,41) ; la sévérité est prédite au mieux par la combinaison expérience d'abus OTC + présence d'un « advisor » + but suicidaire (R2 = 0,53). Les auteurs appellent à dépister tôt l'abus et la dépendance OTC. En officine : les achats répétés d'antitussifs/expectorants par de jeunes adultes méritent une question bienveillante — en France la codéine est passée derrière l'ordonnance sécurisée depuis mars 2025, mais la vigilance sur les achats répétés reste de mise ; repérer la détresse, ne pas banaliser, orienter (médecin, 3114).",
+      "src": [
+        ["Europe PMC REST — fiche PMID 40895374, abstract complet lu, firstPublicationDate 2025-08-29 (PCN Reports, DOI 10.1002/pcn5.70181)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40895374&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1002/pcn5.70181"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées."
+    },
+    {
+      "id": "r2911-e",
+      "ty": "Vaccin",
+      "dom": "Santé du voyageur",
+      "n": 4,
+      "dt": "2025-02",
+      "des": "Rage et voyageurs : 2 916 prophylaxies post-exposition en clinique du voyageur parisienne (2018-2022) — 91 % des voyageurs non vaccinés avant départ",
+      "tag": "rage · prophylaxie post-exposition · vaccination pré-exposition · voyageur · Thaïlande · Indonésie · morsure",
+      "res": "Étude rétrospective monocentrique (clinique du voyageur, Paris, 2018-2022) de TOUS les voyageurs de retour ayant nécessité une prophylaxie post-exposition antirabique (n = 2 916) : 59,7 % des expositions en Asie du Sud-Est (surtout Thaïlande et Indonésie) et en Afrique du Nord ; le chien domine, mais les animaux varient selon la région et l'âge : singes plus fréquents en Asie, chats en Afrique du Nord et chez l'enfant ; 22,9 % des exposés déclarent une exposition non provoquée ; surtout, 91 % des voyageurs n'étaient PAS vaccinés contre la rage avant le départ. Les auteurs recommandent des conseils ciblés (région, animaux attendus, âge) et rappellent l'intérêt durable de la vaccination pré-exposition pour les séjours concernés. En officine : pour l'Asie du Sud-Est et le Maghreb, le message comptoir est simple : pas de caresses aux chiens, singes ni chats, et en cas de léchage sur peau lésée ou de morsure : laver 15 minutes à l'eau et au savon ET consulter sans délai — la prophylaxie post-exposition est une urgence médicale, pas une option.",
+      "src": [
+        ["Europe PMC REST — fiche PMID 39993516, abstract complet lu, firstPublicationDate 2025-02-22 (Travel Medicine and Infectious Disease, DOI 10.1016/j.tmaid.2025.102821)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39993516&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1016/j.tmaid.2025.102821"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées."
+    },
+    {
+      "id": "r2911-f",
+      "ty": "Officine",
+      "dom": "Soins primaires & Officine",
+      "n": 3,
+      "dt": "2025-01",
+      "des": "Senior Safe : la signalétique du rayon OTC contre le mésusage des OTC à risque chez le senior — essai randomisé en grappes (20 officines, 288 participants)",
+      "tag": "Senior Safe · rayon OTC · signalétique · mésusage · senior · Drug-Age · essai randomisé en grappes",
+      "res": "Essai randomisé en grappes (20 officines de health system appariées puis randomisées contrôle vs intervention ; 288 participants de 65 ans et plus) : la réorganisation du rayon OTC « Senior Safe » (Stop Signs et Behind-the-Counter Signs pour les OTC à haut risque) réduit le mésusage des OTC à haut risque — le mésusage Drug-Age est plus fréquent dans les officines contrôles (OR = 2,75, p = 0,004) ainsi que le mésusage Drug-Drug (OR = 6,20, p = 0,003), c'est-à-dire moins fréquents sous intervention ; pour l'ensemble des OTC, seule la différence Drug-Age reste significative. Mesure = tâche de choix hypothétique (douleur, sommeil, toux/rhume/allergie) et non des issues cliniques réelles — limite assumée. En officine : le rayon lui-même peut sécuriser : mettre en avant les produits adaptés au senior (paracétamol, formulations sans anticholinergique) et renvoyer au comptoir les OTC à risque (AINS, antihistaminiques sédatifs, décongestionnants, produits multi-symptômes) — une signalétique simple est une intervention à coût quasi nul.",
+      "src": [
+        ["Europe PMC REST — fiche PMID 39705382, abstract complet lu, firstPublicationDate 2025-01-01 (Journal of Patient Safety, DOI 10.1097/pts.0000000000001288)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39705382&format=json&resultType=core&pageSize=1"],
+        ["DOI lu dans la fiche Europe PMC", "https://doi.org/10.1097/pts.0000000000001288"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lisible dans les sources consultées."
+    }
+  ],
+  "recos": [
+    {
+      "spe": "Gynécologie",
+      "org": "NICE — National Institute for Health and Care Excellence",
+      "dt": "2026-07",
+      "geo": "int",
+      "titre": "Ménorragies (règles abondantes) : la ligne directrice NICE NG88 actualisée en juillet 2026 — évaluation et prise en charge",
+      "res": "La ligne directrice NICE NG88 « Heavy menstrual bleeding: assessment and management » couvre l'évaluation et la prise en charge des règles abondantes (ménorragies) : rechercher la cause chez les femmes dont les règles dégradent la qualité de vie, et proposer les traitements adaptés en tenant compte des priorités et préférences de chacune. La version 2026 retire la recommandation 1.2.8 qui déconseillait le dosage systématique de la ferritine dans la section examens biologiques, après réexamen à la demande des parties prenantes (lu dans le texte de mise à jour). En officine : des règles qui obligent à doubler les protections, qui réveillent la nuit ou qui épuisent = motif de consultation légitime, pas une fatalité ; orienter vers un bilan (le dosage du fer/ferritine revient dans la discussion 2026) ; ne pas survendre les compléments « anti-fatigue » de confort : c'est le bilan qui décide du traitement.",
+      "src": [
+        ["NICE NG88 — page ouverte, titre « Overview | Heavy menstrual bleeding: assessment and management | Guidance | NICE » lu, version 2026", "https://www.nice.org.uk/guidance/ng88"],
+        ["Europe PMC REST — fiche PMID 42932433, abstract du guideline lu, firstPublicationDate 2026-07-07", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42932433&format=json&resultType=core&pageSize=1"]
+      ]
+    }
+  ]
+}
