@@ -1,0 +1,79 @@
+{
+  "revues": [
+    {
+      "id": "neu-20261202-1",
+      "ty": "Médicament",
+      "dom": "Neurologie",
+      "n": 1,
+      "dt": "2026-03",
+      "des": "SEP rémittente : méta-analyse en réseau des traitements oraux — le siponimod en tête d'efficacité, prudence sur les doses exploratoires",
+      "tag": "sclérose en plaques · siponimod · fingolimod · diméthylfumarate · tériflunomide · méta-analyse en réseau",
+      "res": "Revue systématique et méta-analyse en réseau (Frontiers in Immunology, publiée le 16/03/2026 d'après Europe PMC, PMID 41918730 ; recherche jusqu'au 31/07/2025, ECR chez l'adulte en SEP rémittente-rémittente) comparant les traitements de fond oraux : le siponimod 2 mg ressort comme l'intervention la plus efficace, et le fingolimod 0,25 mg montre un profil de tolérance favorable sur les événements indésirables, mais les auteurs précisent que cette dose est un schéma exploratoire qui ne doit pas fonder la prescription courante, et que l'ensemble des résultats demande validation ultérieure. Complémentaire des entrées déjà en base sur les BTK (tolébrutinib, fenebrutinib) : ici le volet oral de première ligne. En officine : pour les patients SEP sous traitement oral, rappeler l'importance de l'observance continue (pas d'arrêt brutal), vérifier les interactions (enzymes hépatiques, vaccination) et orienter vers le neurologue en cas d'effet indésirable — pas de hiérarchie officinale des molécules à partir de cette seule analyse.",
+      "src": [
+        ["Europe PMC (PMID 41918730)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41918730&format=json&resultType=core&pageSize=1"],
+        ["Frontiers in Immunology", "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1733948/full"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ouverts ; méta-analyse en réseau, comparaisons indirectes à interpréter avec prudence (certitude modérée à faible selon les comparaisons)."
+    },
+    {
+      "id": "neu-20261202-2",
+      "ty": "Médicament",
+      "dom": "Douleur & Migraine",
+      "n": 1,
+      "dt": "2025-03",
+      "des": "Zavégépant nasal dans la crise de migraine : aussi rapide et sûr que les gépants oraux, sans supériorité d'efficacité (méta-analyse en réseau)",
+      "tag": "zavégépant · gepant intranasal · CGRP · crise de migraine · méta-analyse en réseau",
+      "res": "Revue systématique et méta-analyse en réseau (The Journal of Headache and Pain, en ligne le 10/03/2025 d'après Europe PMC, PMID 40065213) comparant le zavégépant 10 mg en inhalation nasale aux gépants oraux dans le traitement de la crise : soulagement rapide des symptômes et absence de différence de sécurité vs oraux, mais pas d'avantage d'efficacité net démontré par voie nasale (conclusion lue sur Europe PMC : no obvious advantage in efficacy). Utile surtout pour les patients avec nausées/vomissements ou préférant une voie non orale. À distinguer de la NMA déjà en base comparant OTC et nouveaux oraux (ubrogepant, rimegepant) : ici c'est le volet nasal qui est nouveau. En officine : le zavégépant n'est pas disponible en France (AMM US seulement) — ne pas laisser croire à une arrivée imminente ; pour le patient migraineux avec vomissements, rappeler la prise précoce du traitement de crise prescrit et les alternatives pratiques (antiémétique prescrit), sans changer l'ordonnance.",
+      "src": [
+        ["Europe PMC (PMID 40065213)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40065213&format=json&resultType=core&pageSize=1"],
+        ["The Journal of Headache and Pain", "https://thejournalofheadacheandpain.biomedcentral.com/articles/10.1186/s10194-025-01984-7"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; méta-analyse en réseau (comparaisons indirectes), nombre d'essais par comparaison limité."
+    },
+    {
+      "id": "neu-20261202-3",
+      "ty": "Officine",
+      "dom": "Neurologie",
+      "n": 1,
+      "dt": "2025-09",
+      "des": "Pharmacien clinicien et prévention secondaire de l'AVC : revue de portée de 14 ECR (Frontiers in Neurology)",
+      "tag": "AVC · AIT · pharmacien clinicien · prévention secondaire · observance · facteurs de risque vasculaire",
+      "res": "Revue de portée (scoping review, Frontiers in Neurology, publiée le 17/09/2025, doi 10.3389/fneur.2025.1666409) des ECR évaluant des interventions intégrant un pharmacien clinicien dans la prévention secondaire après AVC ou AIT : sur 132 ECR recensés, 14 incluaient un pharmacien dans l'intervention (12 modèles multidisciplinaires, 2 interdisciplinaires, télésanté dans 8 essais) ; critères mesurés : observance, morbi-mortalité, atteinte des objectifs de facteurs de risque vasculaire, avec des effets positifs notables sur l'atteinte des objectifs dans 4 des 10 essais la rapportant ; aucune étude transdisciplinaire, une seule sur les disparités de santé. Évidence hétérogène, essais petits, pas de méta-analyse chiffrée. En officine : après un AVC/AIT, le patient revient avec une ordonnance lourde (antithrombotique, statine, antihypertenseur, éventuellement antidiabétique) — proposer un bilan de médication et un suivi d'observance dédié est exactement le rôle que ces essais testent ; insister sur la constance de l'antiagrégant/anticoagulant et le contrôle tensionnel mesurable au comptoir.",
+      "src": [
+        ["Frontiers in Neurology", "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1666409/full"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; revue de portée (pas de méta-analyse), 14 ECR de petite taille, effets hétérogènes — certitude faible."
+    },
+    {
+      "id": "neu-20261202-4",
+      "ty": "Médicament",
+      "dom": "Neurologie",
+      "n": 1,
+      "dt": "2026-09",
+      "des": "Épilepsie du sujet âgé : les antiépileptiques de nouvelle génération ne font pas mieux sur les crises, mais se poursuivent plus souvent (SR/MA)",
+      "tag": "antiépileptiques · sujet âgé · nouvelle génération · rétention thérapeutique · tolérance",
+      "res": "Revue systématique et méta-analyse (Frontiers in Neurology, publié le 21/09/2026, doi 10.3389/fneur.2026.1902489 ; 9 études, 2 507 participants) comparant antiépileptiques de nouvelle vs ancienne génération chez le sujet âgé : pas de différence significative sur la liberté de crises (RR 1,18, IC 95 % 0,80-1,76, I2 = 93 %, reste non significatif en analyse de sensibilité), mais rétention thérapeutique plus élevée avec les nouvelles molécules (RR 1,34, IC 95 % 1,22-1,47), moins d'arrêts pour effet indésirable (RR 0,54, IC 95 % 0,45-0,64) et moins d'arrêts toutes causes (RR 0,71) ; preuves de certitude faible à très faible, catégories pharmacologiquement hétérogènes, designs mixtes (ECR, post-hoc, rétrospectifs). En officine : chez le patient âgé épileptique sous ancienne génération, ne pas changer seul, mais le suivi officinal de la tolérance (chutes, sédation, interactions) est justifié ; privilégier la rétention du traitement toléré plutôt que la nouveauté, et vérifier l'adaptation des doses à la fonction rénale.",
+      "src": [
+        ["Frontiers in Neurology", "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1902489/full"]
+      ],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; méta-analyse à faible nombre d'études (n=9), hétérogénéité élevée (I2 = 93 %), certitude faible à très faible — ne pas survendre."
+    }
+  ],
+  "recos": [
+    {
+      "spe": "Neurologie & AVC",
+      "org": "HAS",
+      "geo": "fr",
+      "dt": "2025-10",
+      "titre": "AVC : prise en charge précoce — alerte, phase préhospitalière, phase hospitalière initiale, indications de thrombolyse IV et de thrombectomie (RBP HAS, mise à jour partielle 2025, en ligne le 28/10/2025)",
+      "res": "Recommandation de bonne pratique de la HAS (date de validation 23 octobre 2025, mise en ligne 28 octobre 2025, dates lues sur la page), mise à jour partielle de la RBP de 2009 : sensibiliser le grand public aux signes d'alerte et à l'urgence de la prise en charge, optimiser la filière préhospitalière et intrahospitalière initiale, préciser les indications de thrombolyse intraveineuse et de thrombectomie, réduire fréquence et sévérité des séquelles fonctionnelles. Document distinct du « Guide du parcours de santé — AVC de l'adulte » déjà en base (même vague de publication HAS d'octobre 2025) : ici c'est le volet précoce, de l'alerte à la reperfusion. En officine : connaître les signes d'alerte pour orienter en urgence (trouble du visage, de la force d'un bras, de la parole : appeler le 15 immédiatement), ne jamais délivrer d'antalgique ou d'antihypertenseur « en attendant » devant une suspicion d'AVC, et diffuser le message « chaque minute compte ».",
+      "src": [
+        ["HAS", "https://www.has-sante.fr/jcms/c_830203/fr/accident-vasculaire-cerebral-prise-en-charge-precoce-alerte-phase-prehospitaliere-phase-hospitaliere-initiale-indications-de-la-thrombolyse-intraveineuse-et-de-la-thrombectomie-mecanique"]
+      ]
+    }
+  ]
+}
