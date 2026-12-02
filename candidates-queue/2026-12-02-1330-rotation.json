@@ -1,0 +1,83 @@
+{
+  "revues": [
+    {
+      "id": "rot1330-1",
+      "ty": "Médicament",
+      "dom": "Cardiologie",
+      "n": 3,
+      "dt": "2025-12",
+      "des": "Phlébite superficielle : la revue JAMA qui remet le « cordon douloureux » au centre du comptoir",
+      "tag": "phlébite superficielle · thrombose veineuse superficielle · varices · cordon douloureux",
+      "res": "Revue JAMA (2025) sur la thrombose veineuse superficielle (SuVT) : incidence annuelle 64-131/100 000 personnes-années, plus fréquente chez la femme ; facteurs de risque proches de ceux de la thrombose profonde (varices, grossesse, cancer, immobilité), membre supérieur surtout sur cathéter. Environ 10 % des patients évoluent vers une TVP ou une embolie pulmonaire, et ~25 % des phlébites de jambe s'accompagnent D'EMBLÉE d'une thrombose veineuse profonde associée ; les D-dimères sont peu fiables pour l'exclure (sensibilité ~48-74 %). Prise en charge : bas de contention et AINS ; anticoagulation (fondaparinux 2,5 mg, ou rivaroxaban 10 mg/j ou HBPM prophylactiques) si thrombose ≥ 5 cm ou symptômes persistants malgré quelques jours de traitement conservateur ; doses thérapeutiques (AOD) si la thrombose est à moins de 3 cm d'une veine profonde. TROU NOIR : aucune ligne « phlébite/thrombophlébite » en base (grep FR+EN vérifié). En officine : un patient qui décrit un cordon sensible, rouge et induré sous la peau, surtout sur varice, n'est PAS un simple « coup de froid » : ~1 sur 10 évolue vers TVP/EP et un quart a déjà une extension profonde → demander consultation rapide pour écho-Doppler, ne pas banaliser ni couvrir aux AINS plusieurs jours sans avis médical.",
+      "src": [["JAMA (résumé vu)", "https://jamanetwork.com/journals/jama/article-abstract/2838995"], ["Europe PMC REST (fiche PMID 40952730, abstract lu)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40952730&format=json&resultType=core"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; revue narrative de grande revue générale (n:3 assumé)."
+    },
+    {
+      "id": "rot1330-2",
+      "ty": "Officine",
+      "dom": "Cardiologie",
+      "n": 1,
+      "dt": "2025-02",
+      "des": "AOD : une ou deux prises par jour ? La plus grande synthèse d'observance (39 études, 976 494 patients)",
+      "tag": "AOD · observance · persistance · apixaban biquotidien · rivaroxaban une prise par jour · fibrillation auriculaire",
+      "res": "Revue systématique (Br J Clin Pharmacol 2025) sur l'observance et la persistance des AOD selon le schéma 1 prise/jour (rivaroxaban, édoxaban) vs 2 prises/jour (apixaban, dabigatran) dans la FA non valvulaire : 39 études, 976 494 patients. Le schéma 1×/j montre une observance et une persistance significativement meilleures dans la plupart des analyses (P < 0,05) : l'observance favorise le 1×/j dans 53,1 % des résultats vs 12,2 % pour le 2×/j, la persistance dans 67,7 % vs 14,9 %. Chiffres issus de données de vie réelle (bases d'assurance/ordonnances) : le 2×/j demande plus de rigueur, pas plus d'efficacité. DISTINCT de la ligne « INRange » (heure de prise warfarine) et des lignes observance générale (maladies chroniques 2025-07, non spécifiques AOD). En officine : pour un apixaban ou un dabigatran (2×/j), l'enjeu officinal est la routine : associer les prises à deux gestes quotidiens fixes (petit-déjeuner/dîner), proposer le pilulier ou une appli de rappel, et dire explicitement qu'un oubli ne se rattrape JAMAIS par une double prise suivante sans avis.",
+      "src": [["PMC (texte intégral lu, PMC11992665)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11992665/"], ["Wiley BJCP", "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1002/bcp.70003"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; SR sur données observationnelles réelles (bases de remboursement) : biais d'indication possibles, étiqueté."
+    },
+    {
+      "id": "rot1330-3",
+      "ty": "Médicament",
+      "dom": "Cardiologie",
+      "n": 2,
+      "dt": "2025-05",
+      "des": "AOD 2025 : le guide pratique international (prescription, surveillance, hémorragie, péri-opératoire, sans relais HBPM)",
+      "tag": "AOD · guide pratique 2025 · andexanet · interruption péri-opératoire · pas de bridging",
+      "res": "Guide pratique 2025 (Internal Medicine Journal) sur les AOD, de la bonne dose à la gestion de l'hémorragie : (i) choisir la dose selon l'indication et les facteurs du patient pour minimiser le risque hémorragique ; (ii) pas de surveillance biologique de routine nécessaire ; (iii) dans l'hémorragie engageant le pronostic, des agents de réversibilité spécifiques existent (andexanet pour apixaban/rivaroxaban, idarucizumab pour dabigatran) ; (iv) les AOD peuvent être interrompus pour une procédure programmée SANS relais (« bridging ») par HBPM. Distinct de la RECO française GIHP/SFAR 2026-04 en base (procédures invasives programmées) : ici un guide international généraliste couvrant aussi prescription et hémorragie. En officine : à la délivrance d'un AOD, vérifier que le patient connaît l'heure fixe de prise, le signalement de tout saignement anormal (selles noires, urines rosées, gingivorragies), et ne JAMAIS arrêter l'AOD de lui-même avant une intervention : c'est le médecin qui programme l'interruption, jamais le patient.",
+      "src": [["PMC12240022 (texte vu)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240022/"], ["Wiley Internal Medicine Journal", "https://onlinelibrary.wiley.com/doi/full/10.1111/imj.70103"], ["Europe PMC REST (fiche PMID 40448969, abstract lu)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40448969&format=json&resultType=core"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; guide pratique consensuel (n:2), pas un essai."
+    },
+    {
+      "id": "rot1330-4",
+      "ty": "Médicament",
+      "dom": "Cardiologie",
+      "n": 3,
+      "dt": "2026-04",
+      "des": "Récidive de thrombose SOUS anticoagulant : que faire ? Un algorithme de groupe pour une situation sans essai randomisé",
+      "tag": "TEV récidivante · échec d'AOD · algorithme",
+      "res": "Revue (J Clin Med 2026) sur la récidive de maladie thromboembolique veineuse malgré une anticoagulation bien suivie (« échec d'AOD ») : situation rare mais grave, sans aucune donnée randomisée pour guider la conduite ; les auteurs proposent un algorithme de prise en charge fondé sur un consensus de groupe (vérifier l'observance et l'absence d'interactions, exclcre une thrombose ancienne vs nouvelle, discuter le changement de molécule ou l'intensification). Étiquette honnête : revue narrative et consensus d'experts, certitude faible. Distinct de la ligne « dose réduite phase étendue » (autre question) et de l'entrée TEV-cancer 2026-05 (population oncologique). En officine : un patient anticoagulé qui décrit une nouvelle jambe douloureuse, un mollet chaud ou une dyspnée brutale n'est PAS « couvert » par son traitement : récidive possible sous AOD → adresser sans délai, et profiter du comptoir pour vérifier observance réelle (oublis fréquents ? pilulier ?) et automédication interactionnelle (AINS, millepertuis).",
+      "src": [["PMC13163864", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163864/"], ["Europe PMC REST (fiche PMID 42123146, abstract lu)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42123146&format=json&resultType=core"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; revue narrative + consensus de groupe, aucun essai randomisé dans cette situation : certitude faible, étiqueté."
+    },
+    {
+      "id": "rot1330-5",
+      "ty": "Médicament",
+      "dom": "Oncologie",
+      "n": 3,
+      "dt": "2026-05",
+      "des": "Thrombose du patient cancéreux : les situations hors standard (récidive, sites inhabituels, cathéter) passées au crible des guidelines",
+      "tag": "TEV · cancer · thrombose sur cathéter · guidelines hétérogènes · SEOM ESMO ASCO NCCN",
+      "res": "Revue narrative (Cancers 2026) sur les situations particulières de la thrombose associée au cancer : récidive sous traitement, thromboses de sites inhabituels (veines splanchniques, système nerveux central), thrombose sur cathéter central (CVC-AT). Synthèse des guidelines SEOM, ESMO, ASCO, NCCN, ITAC et SEMI : hétérogénéité substantielle entre sociétés (choix d'anticoagulant, doses, durées), relative convergence seulement sur la thrombose sur cathéter ; dans beaucoup de cas les recommandations reposent sur l'avis d'experts plus que sur des essais. Distinct de la ligne Caravaggio 2020 (essai pivot apixaban, situation STANDARD initiale). Étiquette : revue narrative, preuves limitées, je ne survalide rien. En officine : patient sous AOD pour thrombose sur cancer = profil à risques cumulés (interactions avec anticancéreux oraux, mucites, risque hémorragique, thrombopénies) → vérifier systématiquement le carnet et les coprescriptions, refuser l'automédication AINS, et orienter toute nouvelle douleur ou gonflement de jambe vers l'oncologue sans attendre.",
+      "src": [["PMC13255886", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13255886/"], ["MDPI Cancers (DOI)", "https://doi.org/10.3390/cancers18111707"], ["Europe PMC REST (fiche PMID 42279290, abstract lu)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42279290&format=json&resultType=core"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; revue narrative comparant des guidelines (n:3), recommandations largement expert-opinion : certitude faible, étiqueté."
+    },
+    {
+      "id": "rot1330-6",
+      "ty": "Officine",
+      "dom": "Cardiologie",
+      "n": 3,
+      "dt": "2026-07",
+      "des": "Stewardship de l'anticoagulation : les 7 évolutions 2023-2026 qui changent la pratique (COBRRA, andexanet randomisé, anti-XIa)",
+      "tag": "anticoagulation · COBRRA · apixaban vs rivaroxaban · andexanet alfa · facteur XI",
+      "res": "Revue narrative (J Clin Med 2026, recherche jusqu'à mars 2026) traduisant les essais 2023-2026 qui changent l'anticoagulation, alors que la vie réelle reste en retard : (1) seuil d'anticoagulation de la FA repensé (≥ 2 %/an, zone de décision partagée 1-2 %/an) ; (2) API-CAT : apixaban à dose réduite non inférieur à pleine dose en phase étendue de la TEV du cancer (récidive 2,1 % vs 2,8 % ; saignements 12,1 % vs 15,6 %) ; (3) COBRRA : apixaban nettement plus sûr que rivaroxaban dans la TEV aiguë non cancéreuse (saignement cliniquement pertinent 3,3 % vs 7,1 %, RR 0,46 ; hémorragie majeure 0,4 % vs 2,4 %) sans perte d'efficacité ; (4) ANNEXA-I : avantage hémostatique modeste de l'andexanet au prix de PLUS de thromboses (10,3 % vs 5,6 %) ; (5) classe anti-XIa : conclusions prématurées ; (6) nouvelles données populations spéciales (ELDERCARE-AF). Distinct de la ligne milvexian LIBREXIA (arrêt de programme ACS) et de la ligne AOD-dose-réduite 2026-01 (SR, phase étendue TEV, sans COBRRA). En officine : le « tous les AOD se valent » ne tient plus : à molécule constante, apixaban semble le mieux toléré en vie réelle (COBRRA) ; ne pas initier de changement seul mais signaler toute intolérance sous rivaroxaban au prescripteur, et rappeler aux patients cancéreux en phase étendue que la dose réduite est une stratégie validée, pas un « petit traitement ».",
+      "src": [["MDPI J Clin Med (DOI)", "https://doi.org/10.3390/jcm15155946"], ["Europe PMC REST (fiche PMID 42590048, abstract lu)", "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42590048&format=json&resultType=core"]],
+      "coi": "À vérifier",
+      "fin": "Financement non lu dans les extraits ; revue narrative SANRA non systématique (n:3), sans protocole enregistré : étiqueté."
+    }
+  ],
+  "recos": []
+}
