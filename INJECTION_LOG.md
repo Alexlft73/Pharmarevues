@@ -1,8 +1,8 @@
 # Injection automatique
 
-- REVUES: +4 → 1443
-- RECO: +0 → 213
-- NEW: 4
+- REVUES: +4 → 1447
+- RECO: +1 → 214
+- NEW: 5
 
 ## Écartés
 - aucun
