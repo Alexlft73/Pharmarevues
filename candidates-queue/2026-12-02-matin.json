@@ -1,0 +1,151 @@
+{
+ "revues": [
+  {
+   "id": "Rhumatologie-2026-04-1",
+   "ty": "Médicament",
+   "dom": "Rhumatologie",
+   "n": 1,
+   "dt": "2026-04",
+   "des": "Efficacité et sécurité de l'anakinra dans la poussée aiguë de la maladie de déposition de pyrophosphate de calcium (CPPD) : revue systématique et méta-analyse",
+   "tag": "Anakinra — poussée de chondrocalcinose (CPPD)",
+   "res": "SR/MA (MEDLINE, Embase, Cochrane jusqu'au 08/2024) incluant 6 études (5 observationnelles + 1 seul essai randomisé, 84 patients au total) : taux de réponse clinique positive entre J3 et J5 sous anakinra = 76 % (IC95 % 61-86, I² = 0) ; réduction poolée de la douleur EVA de 48,12 mm ; CRP −62,09 mg/L (I² = 77 %) ; réduction des articulations sensibles (−4,86) et gonflées (−3,65). Effets indésirables lus : réactions au site d'injection, plus rarement rash/infections respiratoires (extrait lu). Étiquette honnêteté : preuves majoritairement observationnelles, 84 patients, usage HORS AMM (l'anakinra est indiqué PR, maladies auto-inflammatoires…, pas la CPPD). En officine : la « pseudogoutte » du senior polymédiqué est souvent au comptoir sous AINS ou colchicine, parfois impossibles (insuffisance rénale, anticoagulants, ulcère) ; l'anakinra (injection SC, délivrance hospitalière le plus souvent) devient l'alternative documentée des équipes de rhumatologie/gériatrie ; à rapprocher de l'entrée anakinra-cystites déjà en base (2026-02) : même molécule, usage totalement distinct — la voie IL-1 gagne du terrain dans les inflammations cristallines.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 41206733, abstract complet lu, date 2026-04-01",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41206733&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1093/mr/roaf105"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Rhumatologie-2026-11-2",
+   "ty": "Médicament",
+   "dom": "Rhumatologie",
+   "n": 3,
+   "dt": "2026-11",
+   "des": "Questions contemporaines de la maladie de déposition de pyrophosphate de calcium : classification, imagerie, génétique, nomenclature — revue",
+   "tag": "Chondrocalcinose (CPPD) — nomenclature et classification",
+   "res": "Revue narrative (n:3 assumé) : pendant des décennies, la présence de CPPD dans les articulations a été considérée d'importance clinique incertaine, avec des rapports contradictoires sur son lien avec la progression de l'arthrose ; les 5 dernières années ont changé la donne — nouvelles classifications pour la recherche, quantification de la charge cristalline en imagerie, consensus sur les critères de jugement des essais cliniques, associations génétiques nouvellement identifiées, mise à jour de la nomenclature (la CPPD est une « maladie » à part entière, pas un simple dépôt). En officine : message d'éducation — quand un patient senior brandit un compte rendu de radio portant « chondrocalcinose », la réponse moderne n'est plus « c'est bénin, c'est de l'âge » : c'est une maladie rhumatismale chronique qui peut faire des poussées inflammatoires récidivantes (poignet, genou) et se compliquer ; les poussées se traitent (voir n°1) et le suivi se structure ; à distinguer de la goutte (acide urique normal) au comptoir quand la question arrive.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42900514, abstract complet lu, date 2026-11-01",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42900514&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1093/rheumatology/keag588"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Dermatologie-2026-11-3",
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2026-11",
+   "des": "Algorithme pratique de traitement de la dermite séborrhéique de l'adulte et de l'adolescent : revue systématique + consensus d'experts (399 articles criblés, 77 retenus, 7 experts)",
+   "tag": "Dermite séborrhéique — algorithme thérapeutique",
+   "res": "SLR + atelier de consensus (6 dermatologues certifiés + 1 assistant) : évaluation initiale de l'étendue, des comorbidités et des facteurs de mode de vie, ÉDUCATION sur l'étiologie et les soins du cuir chevelu ; prise en charge divisée en (1) cuir chevelu et (2) visage/tronc/intertrigos. Première ligne = ANTI-INFLAMMATOIRE topique : roflumilast mousse 0,3 % ou corticoïdes (changement de paradigme : historiquement on visait Malassezia) ; antifongiques en ADJONCTION si persistance ; zones non-cuir chevelu : inhibiteurs de calcineurine, tapinarof ou ruxolitinib topiques ; formes réfractaires = thérapies systémiques hors AMM (isotrétinoïne, biothérapies anti-IL-12/23, antifongiques oraux). En officine : le shampoing au kétoconazole 2 % (ou ciclopirox/zinc pyrithione) reste l'outil du rayon — l'algorithme rappelle qu'il traite le champignon, pas l'inflammation : les dermites qui « reviennent toujours » méritent un avis médical pour corticoïdes topiques courts plutôt qu'un 4e flacon de shampoing ; l'algorithme mentionne aussi que le tabac (facteur de mode de vie listé) fait partie des facteurs à évaluer ; roflumilast mousse (Zoryve) = agrément US, PAS disponible en France → ne pas le proposer, ne pas survendre.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42976843, abstract complet lu, date 2026-11-01",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42976843&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.36849/jdd.10113"
+    ]
+   ],
+   "coi": "À vérifier (consensus d'experts, financement non lu — le roflumilast est un produit Arcutis, conflits possibles)"
+  },
+  {
+   "id": "Rhumatologie-2026-11-4",
+   "ty": "Médicament",
+   "dom": "Rhumatologie",
+   "n": 1,
+   "dt": "2026-11",
+   "des": "Interventions pour capsulite rétractile : revue systématique et méta-analyse en réseau des essais randomisés",
+   "tag": "Capsulite rétractile — interventions (NMA)",
+   "res": "SR/NMA (Medline, Cochrane, Embase, Web of Science, Scopus jusqu'au 01/05/2025 + update 11/2025) : 189 ECR, 12 988 participants, 59 interventions. Critères : douleur, fonction, mobilité, événements indésirables. ⚠️ La plupart des essais contribuant aux critères principaux sont à haut risque de biais (71-72 %) — étiquette d'honnêteté en tête. Résultats lus : à court terme, certitude MODÉRÉE — la thérapie extracorporelle par ondes de choc réduit PROBABLEMENT la douleur vs soins usuels (DM −1,97 sur 0-10, IC95 % −2,97 à −0,97) ; certitude FAIBLE — elle améliore peut-être la fonction (DM −11,42 sur 0-100, IC95 % −16,68 à −6,15). En officine : l'épaule « gelée » du quadragénaire/senior est fréquente et anxiogène (« vais-je garder ça ? ») ; la NMA dit honnêtement que le niveau de preuve global est médiocre, ce qui limite les promesses — les traitements du comptoir (paracétamol, AINS topiques déjà couverts en base) sont un palliatif, la rééducation reste le socle et les ondes de choc la piste non médicamenteuse la mieux étayée à court terme (praticien/médecin) ; réalisme : l'évolution spontanée vers la guérison reste la règle, les interventions accélèrent surtout la phase douloureuse initiale — l'entrée anti-survente du lot.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42982479, abstract complet lu, date 2026-11-04",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42982479&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1136/bmj-2026-101057"
+    ]
+   ],
+   "coi": "Indépendant (BMJ, étude méthodologique)"
+  },
+  {
+   "id": "Douleur & Mi-2026-07-5",
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 3,
+   "dt": "2026-07",
+   "des": "Thérapies de synthèse et biotechnologiques de la céphalée en grappes : que faire, et quand ? Revue d'opinion d'experts organisée par chronologie du cycle",
+   "tag": "Céphalée en grappes — cadre de traitement chronologique",
+   "res": "Revue d'opinion d'experts (n:3 assumé ; PubMed + registres d'essais jusqu'au 06/2026) : la céphalée en grappes reste SOUS-DIAGNOSTIQUÉE et sous-traitée malgré son impact sévère ; le cadre proposé organise le traitement selon la chronologie du cycle (inter-cycles, début de cycle, cycle actif, résolution) : thérapies ABORTIVES, de PONT (bridge) et PROPHYLACTIQUES, avec niveau de preuve, doses et surveillance. Lu : les anticorps anti-CGRP (galcanezumab en tête) sont un progrès RÉEL mais se positionnent en ADJUNCTION aux prophylaxies établies, pas en remplacement ; cibles émergentes PACAP ; la psilocybine citée comme agent sérotoninergique exploratoire. En officine : le patient « qui se tape la tête contre le mur » aux heures fixes de la nuit à la même saison = céphalée en grappes jusqu'à preuve du contraire, pas un « mal de tête banal » ; orientation neurologue nécessaire (oxygène, injectables et préventions = prescriptions hospitalières le plus souvent) ; le triptan oral du comptoir est trop lent pour cette douleur fulgurante — ne pas banaliser, orienter. ⚠️ La base contient déjà la ligne galcanezumab GRASP (2026-01, une étude vie réelle d'UN médicament) : l'entrée ici = PANORAMA de toute la prise en charge, angle distinct mais créneau à ne pas diluer — le matin tranche.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42493477, abstract complet lu, date 2026-07-23",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42493477&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1080/14737175.2026.2706794"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Pédiatrie of-2026-10-6",
+   "ty": "Médicament",
+   "dom": "Pédiatrie officinale",
+   "n": 4,
+   "dt": "2026-10",
+   "des": "Facteurs influençant la réponse clinique à la desmopressine dans l'énurésie nocturne monosymptomatique primaire de l'enfant",
+   "tag": "Énurésie nocturne — desmopressine (réponse et rechute)",
+   "res": "Étude rétrospective monocentrique (n:4 assumé), 576 enfants (09/2022-03/2025, âge médian 8 ans) : à 3 mois de desmopressine, réponse complète 60,1 %, partielle 17,7 %, sans réponse 22,2 % (classification ICCS) ; parmi les 448 répondeurs, 33 % de rechute après arrêt (suivi médian 8 mois) ; l'âge avancé à l'inclusion (≥ 11 ans) ressort dans l'analyse multivariée comme facteur associé (HR 1,949 — sens complet de l'effet non lu dans l'extrait tronqué, NE PAS survendre ce point). En officine : la desmopressine (lyophilisat oral, sc /* Minirin */) est LE médicament de l'énurésie monosymptomatique délivré au comptoir — cette étude permet de CADRER les attentes parentales avant même la première ordonnance : ~6 enfants sur 10 répondent complètement à 3 mois, 1 sur 5 ne répond pas, et un répondeur sur trois rechute à l'arrêt → parler de « palier », pas de « cure » ; réserver la prise au soir avec restriction hydrique (règle de délivrance connue : pas de boisson après le dîner, miction avant coucher) et l'alarme de nuit comme alternative non médicamenteuse ; jamais d'augmentation de dose sauf avis médical (risque hyponatrémique).",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42831260, abstract complet lu (troncature signalée), date 2026-10-05",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42831260&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1002/nau.70468"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Ophtalmologi-2026-07-7",
+   "ty": "Médicament",
+   "dom": "Ophtalmologie",
+   "n": 4,
+   "dt": "2026-07",
+   "des": "Chalazion pédiatrique : présentation clinique, résultats du traitement et facteurs de risque de chirurgie (470 enfants)",
+   "tag": "Chalazion de l’enfant — évolution et traitement conservateur",
+   "res": "Étude rétrospective observationnelle (n:4 assumé), 471 yeux / 470 enfants (2017-2024, âge médian 6 ans, suivi ≥ 21 jours) ; traitement initial = fomentation chaude + antibiotique topique : 91,8 % des 414 yeux traités conservativement ont résolu SANS chirurgie dans les 6 premières semaines ; chirurgie au total pour 19 % (90 yeux, dont 56 proposée d'emblée) ; les enfants opérés étaient plus âgés (9,7 vs 6,9 ans) et symptômes plus anciens (médiane 60 vs 30 jours) ; risque cumulé de chirurgie à 2 mois = 23 % (IC95 % 17-29). En officine : le chalazion du petit (« graine d'orge » à la paupière) fait la queue au comptoir — cette étude permet de rassurer avec des chiffres : la compresse tiède propre 2-3×/jour + hygiène paupière, et la PATIENCE (la grande majorité résout en ~6 semaines) ; l'entrée anti-abus : les pommades antibiotiques topiques ne raccourcissent pas magiquement un chalazion (l'étude les utilisait systématiquement sans groupe témoin — pas une preuve d'efficacité propre) ; consulter si pas d'amélioration en quelques semaines, lésion volumineuse, récidivante ou vision gênée.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42507519, abstract complet lu, date 2026-07-23",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42507519&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.4103/ijo.ijo_1762_25"
+    ]
+   ],
+   "coi": "Indépendant (cohorte académique indienne)"
+  }
+ ]
+}
