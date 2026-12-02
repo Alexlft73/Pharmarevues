@@ -1,0 +1,148 @@
+{
+ "revues": [
+  {
+   "id": "uro1210-1",
+   "ty": "Officine",
+   "dom": "Néphrologie",
+   "n": 1,
+   "dt": "2025-04",
+   "des": "Pharmacien et maladie rénale chronique : la méta-analyse qui mesure l'effet réel (ECHO)",
+   "tag": "pharmacien · maladie rénale chronique · bilan de médication",
+   "res": "Revue systématique et méta-analyse de 32 essais randomisés (Nephrology Dialysis Transplantation, PMID 39384574, DOI 10.1093/ndt/gfae221, firstPublicationDate 2025-04-01 lu sur Europe PMC) : les interventions pharmaceutiques chez l'adulte en maladie rénale chronique (MRC), dialysé ou non, améliorent significativement la pression artérielle systolique et l'hémoglobine, sans effet démontré sur le DFG estimé, la créatinine ou le LDL cholestérol ; données économiques (10) et humanistiques (18) encore parcellaires sur les 211 critères cliniques recensés. En officine : le pharmacien a une place documentée dans la MRC — sécuriser les doses des médicaments à ajustage rénal (metformine, DOAC, AINS, allopurinol, HBPM) et suivre la tension ; l'objectif réaliste affiché est la pression systolique, pas la restauration du DFG.",
+   "src": [
+    [
+     "Europe PMC – fiche PMID 39384574",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39384574&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "PubMed 39384574",
+     "https://pubmed.ncbi.nlm.nih.gov/39384574/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "À vérifier"
+  },
+  {
+   "id": "uro1210-2",
+   "ty": "Médicament",
+   "dom": "Urologie & santé masculine",
+   "n": 1,
+   "dt": "2025-09",
+   "des": "Dysfonction érectile : la revue systématique AFU/SFMS refonde le choix des IPDE5",
+   "tag": "inhibiteurs PDE5 · sildénafil · tadalafil · dysfonction érectile",
+   "res": "Revue systématique française AFU/SFMS (French Journal of Urology/Prog Urol, PMID 40915356, DOI 10.1016/j.fjurol.2025.102962, firstPublicationDate 2025-09-05 lu sur Europe PMC) sur les traitements oraux de la dysfonction érectile : sur 87 travaux analysés (littérature 1999-2023), l'efficacité des IPDE5 disponibles en France (sildénafil, tadalafil, vardénafil, avanafil) est confirmée sur l'IIEF et le profil SEP, et le choix doit être individualisé selon les besoins, les comorbidités et le mode de vie du patient. Complète la RECO EAU santé sexuelle masculine 2025-05 (en base) : référentiel français centré sur le choix des IPDE5 et leur usage réel au comptoir. En officine : au comptoir, différencier sildénafil/avanafil « à la demande » et tadalafil à demi-vie longue (~36 h, prise quotidienne possible), rappeler la nécessité d'une stimulation sexuelle, de 4 à 8 essais avant de conclure à un échec, et déconseiller fermement les achats d'IPDE5 sans ordonnance (internet) — dosages inconnus et interactions nitrates dangereuses.",
+   "src": [
+    [
+     "Europe PMC – fiche PMID 40915356",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40915356&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "PubMed 40915356",
+     "https://pubmed.ncbi.nlm.nih.gov/40915356/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "À vérifier"
+  },
+  {
+   "id": "uro1210-3",
+   "ty": "Médicament",
+   "dom": "Urologie & santé masculine",
+   "n": 1,
+   "dt": "2026-11",
+   "des": "Desmopressine et nycturie de l'adulte : efficacité réelle mais modeste, hyponatrémie à respecter",
+   "tag": "desmopressine · nycturie · polyurie nocturne",
+   "res": "Revue systématique et méta-analyse actualisée (Frontiers in Medicine, DOI 10.3389/fmed.2026.1978467, publié en ligne 19/11/2026 vérifié via Crossref) : 17 essais randomisés, 2 689 adultes ; la desmopressine réduit les mictions nocturnes de 0,60 en moyenne (IC 95 % −0,85 à −0,36, hétérogénéité élevée I² 83 %), mais la formulation orodispersible (ODT) passe sous le seuil d'amélioration cliniquement pertinente dans l'analyse par formulation ; le risque d'hyponatrémie est augmenté, avec une estimation instable (dominée par une seule étude, petits effectifs) — revue exploratoire à certitude limitée. DISTINCTE de la revue de classification nycturie (Neurourol Urodyn, 2026-10, en base) : ici focus médicament (desmopressine) et risque d'hyponatrémie chiffré. En officine : nycturie = symptôme multifactoriel (vesical, cardiaque, prostatique, boissons du soir) à explorer avant tout traitement ; pour les patients sous desmopressine, rappeler la restriction hydrique le soir et le contrôle de la natrémie — jamais d'automédication ni de complément « anti-nocturie ».",
+   "src": [
+    [
+     "Frontiers in Medicine – article ouvert",
+     "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1978467/full"
+    ],
+    [
+     "Crossref – DOI 10.3389/fmed.2026.1978467",
+     "https://api.crossref.org/works/10.3389/fmed.2026.1978467"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "À vérifier"
+  },
+  {
+   "id": "uro1210-4",
+   "ty": "Alimentation",
+   "dom": "Néphrologie",
+   "n": 3,
+   "dt": "2026-05",
+   "des": "Sels potassiques dans la maladie rénale avancée : petit essai croisé, le chlorure fait monter la tension",
+   "tag": "sel substitué · potassium · maladie rénale chronique · sels de potassium",
+   "res": "Essai croisé randomisé néerlandais (Kidney International Reports, PMID 42381762, PMC13315686, firstPublicationDate 2026-05-26 lu sur Europe PMC) chez 31 patients en MRC avancée (DFG moyen 29 mL/min, âge moyen 69 ans) : les sels CHLORURÉS (chlorure de potassium, chlorure de sodium) augmentent la pression artérielle systolique et la chlorémie, tandis que les sels potassiques font monter la kaliémie quelle que soit leur anion ; seules les formes bicarbonate/gluconate alcalinisent (bicarbonates plasmatiques 27-28 vs 25 mmol/L, citraturie augmentée) — petit n (31), cross-over, single-center, certitude limitée. En officine : les sels de substitution « riches en potassium » recommandés pour la population générale ne conviennent PAS à l'insuffisant rénal : rediriger ces patients vers leur néphrologue, et ne jamais conseiller de chlorure de potassium libre en automédication chez un patient sous IEC/ARA2 ou diurétique épargneur de potassium.",
+   "src": [
+    [
+     "Europe PMC – fiche PMID 42381762",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42381762&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "PMC – texte intégral PMC13315686",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13315686/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "À vérifier"
+  },
+  {
+   "id": "uro1210-5",
+   "ty": "Médicament",
+   "dom": "Néphrologie",
+   "n": 4,
+   "dt": "2025-06",
+   "des": "Hyperuricémie du patient rénal : traiter la goutte, pas le chiffre",
+   "tag": "acide urique · goutte · allopurinol · fébuxostat · maladie rénale chronique",
+   "res": "Revue narrative (Nefrologia, PMID 40783303, DOI 10.1016/j.nefroe.2025.501334, firstPublicationDate 2025-06-01 lu sur Europe PMC) sur l'hyperuricémie du patient en maladie rénale chronique : toute première crise de goutte justifie un traitement hypouricémiant (objectif < 6 mg/dL, < 5 si tophus), allopurinol ou fébuxostat à faible dose initiale puis titration progressive selon la tolérance ; en revanche, l'hyperuricémie ASYMPTOMATIQUE expose à un risque cardiovasculaire et rénal accru mais aucun essai clinique ne supporte son traitement médicamenteux — revue narrative, pas de méta-analyse, à certitude faible. En officine : recadrer les demandes de compléments « drainage acide urique » : sans crise de goutte documentée, pas de traitement à visée hypouricémiante ; chez le goutteux rénal, vérifier la titration progressive de l'allopurinol (dose de départ basse en cas d'insuffisance rénale) et la couverture de la crise à l'instauration.",
+   "src": [
+    [
+     "Europe PMC – fiche PMID 40783303",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40783303&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "PubMed 40783303",
+     "https://pubmed.ncbi.nlm.nih.gov/40783303/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "À vérifier"
+  }
+ ],
+ "recos": [
+  {
+   "id": "reco1210-1",
+   "spe": "Urologie & santé masculine · Gynécologie & Ménopause",
+   "org": "HAS (geo:fr)",
+   "dt": "2025-10",
+   "titre": "Note de cadrage HAS – Traitement de l'hyperactivité vésicale et de l'incontinence urinaire non neurologique par urgenturie de la femme",
+   "res": "Note de cadrage OUVERTE ET LUE sur has-sante.fr (PDF, adoptée par le Collège de la HAS le 8 octobre 2025, publiée en octobre 2025) : saisine conjointe AFU/CNGOF pour une recommandation labellisée HAS sur le traitement de l'hyperactivité vésicale et de l'incontinence par urgenturie NON neurologique de la femme ; revue de littérature menée d'octobre 2025 à février 2026, recommandation finale attendue après juin 2026 — document de cadrage (périmètre et questions), pas encore la reco complète. En officine : signaler aux patientes que la prise en charge française de la vessie hyperactive va être refondée (règles d'arrêt des anticholinergiques, place du mirabégron, rééducation) ; en attendant, favoriser la rééducation périnéale et la gestion des boissons, et redouter la cumulation anticholinergique chez la femme âgée (cf. entrée démence 2025-12 de la base).",
+   "src": [
+    [
+     "HAS – Note de cadrage (PDF)",
+     "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/label_-_traitement_de_lhyperactivite_vesicale_et_de_lincontinence_urinaire_non_neurologique_par_urgenturie_de_la_femme_-_not.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "reco1210-2",
+   "spe": "Néphrologie · Nutrition & Compléments",
+   "org": "OMS",
+   "dt": "2025-01",
+   "titre": "Directive OMS – Remplacer le sel de table par des sels substitués plus pauvres en sodium et enrichis en potassium",
+   "res": "Directive OMS lancée le 27 janvier 2025 (page événement who.int OUVERTE ET LUE : « Join us for the launch event on Monday, 27 January 2025 » ; résumé de la directive sur iris.who.int et NBK612035 vus en recherche) : l'OMS recommande conditionnellement de remplacer le sel de table par des sels substitués à plus faible teneur en sodium contenant du potassium, dans le cadre des stratégies de réduction sodée (1,9 million de décès/an attribuables à un sodium élevé) ; le résumé OMS met en garde : l'apport accru en potassium exige des précautions chez les personnes atteintes d'insuffisance rénale ou de troubles de l'excrétion du potassium — recommandation conditionnelle, population générale. En officine : le sel substitué est un vrai levier tension pour l'adulte en bonne santé ou hypertendu sans maladie rénale, MAIS contre-indication de fait chez l'insuffisant rénal et prudence sous IEC/ARA2, spironolactone ou épargneurs de potassium : demander le statut rénal avant de conseiller, et renvoyer au médecin traitant en cas de doute.",
+   "src": [
+    [
+     "OMS – page de lancement 27/01/2025",
+     "https://www.who.int/news-room/events/detail/2025/01/27/default-calendar/launch-of-the-who-guideline-on-the-use-of-lower-sodium-salt-substitutes"
+    ],
+    [
+     "OMS – résumé de la directive (IRIS)",
+     "https://iris.who.int/handle/10665/381064"
+    ]
+   ]
+  }
+ ]
+}
