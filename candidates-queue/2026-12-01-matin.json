@@ -1,0 +1,148 @@
+{
+ "revues": [
+  {
+   "id": "Douleur & Mi-2026-10-1",
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 1,
+   "dt": "2026-10",
+   "des": "Traitements médicamenteux de la fibromyalgie : revue systématique et méta-analyse en réseau des essais randomisés — quels médicaments ont un effet, avec quel niveau de certitude",
+   "tag": "Fibromyalgie — pharmacothérapie comparée (NMA)",
+   "res": "SR/NMA (Medline, Embase, AMED, PsycInfo, CINAHL, Cochrane CENTRAL jusqu'au 13/01/2025) incluant 151 essais randomisés (32 592 participants), y compris des vitamines et suppléments (mélatonine, vitamine D, B6, oméga-3). Résultats lus : à certitude FAIBLE, le sodium oxybate, les NRI (inhibiteurs de recapture de la noradrénaline), les IRSN et les gabapentinoïdes augmentent la probabilité d'amélioration ressentie significative (différence de risque : 105 à 283 patients de plus sur 1 000) ; sur le questionnaire d'impact de la fibromyalgie (FIQ), sodium oxybate (DM −8,81, IC95 % −11,78 à −5,84) et ISRS (DM −8,02) ressortent ; aucun médicament n'augmentait le risque d'arrêt pour effet indésirable ni d'événement grave dans les données poolées. En officine : cadrage utile face aux demandes de compléments « anti-fibromyalgie » — cohérent avec la RBP HAS 2025-07 déjà en base (pas d'intérêt démontré des compléments hors carences) ; les médicaments qui « marchent un peu » restent des antidépresseurs/antiépileptiques à faible dose, initiés médicalement ; aucun traitement de comptoir à ajouter.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42851751, abstract complet lu, date 2026-10-05",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42851751&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1136/bmjmed-2026-002902"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Soins primai-2025-11-2",
+   "ty": "Officine",
+   "dom": "Soins primaires & Officine",
+   "n": 1,
+   "dt": "2025-11",
+   "des": "Contention veineuse : compression PROGRESSIVE vs compression GRADUÉE dans les troubles veineux chroniques — méta-analyse de 5 ECR (874 patients)",
+   "tag": "Bas de contention — compression progressive vs graduée",
+   "res": "MA (PubMed/EMBASE/Cochrane jusqu'au 23/11/2024 ; modèle à effets aléatoires) de 5 ECR, 874 patients comparant bas à compression progressive (PECS, pression plus forte à la cheville qu'en haut… inversée par rapport au modèle gradué) et bas gradués classiques (GECS) : les PECS montrent des taux d'amélioration clinique significativement supérieurs (critère = disparition ou amélioration franche de la sensation de fatigue/lourdeur, échelles validées) ; critères secondaires lus dans l'abstract : pression d'interface, fraction d'éjection, tolérance/facilité d'enfilage, événements indésirables (résultats détaillés non lus, abstract tronqué — NE PAS chiffrer). En officine : le conseil « bas de contention » du comptoir (jambes lourdes, insuffisance veineuse, post-phlébite) repose sur la taille et la CLASSE de pression, mais le modèle de tricot (gradué vs progressif) peut aussi compter sur le ressenti — un bas « inconfortable et jamais porté » protège moins qu'un bas un peu moins pressant mais réellement porté ; essai et enfilage à la pharmacie = clé de l'observance.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 41356898, abstract lu (complet jusqu'à troncature), date 2025-11-05",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41356898&format=json&resultType=core&pageSize=1"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Pneumologie-2026-04-3",
+   "ty": "Médicament",
+   "dom": "Pneumologie",
+   "n": 4,
+   "dt": "2026-04",
+   "des": "Diagnostic et traitement de la toux chronique réfractaire de l'adulte : consensus d'experts de l'American Broncho-Esophagological Association — 27 déclarations structurées en 9 catégories",
+   "tag": "Toux chronique réfractaire — consensus ABEA",
+   "res": "Consensus d'experts (méthode Delphi modifiée, 3 cycles de vote avec tours de discussion ; toux réfractaire = > 8 semaines après prise en charge standard des étiologies pulmonaires, digestives, rhino-sinusiennes et médicamenteuses). 27 déclarations ont atteint le consensus, 6 ne l'ont pas atteint ; les déclarations cliniques sont regroupées en 9 catégories : définition opérationnelle, physiopathologie, évaluation du bilan déjà réalisé, phénoménologie/symptomatologie, et QUATRE catégories thérapeutiques (neuromodulateurs, blocs du nerf laryngé supérieur, rééducation comportementale de la toux, traitements émergents) plus l'approche globale. En officine : pour le patient qui tousse depuis des mois « malgré tout », l'entrée rappelle qu'il existe des voies spécialisées (ORL, centres de la toux) avec des traitements spécifiques non antitussifs banals — orientation plutôt que sirop supplémentaire ; vérifier d'abord les causes iatrogènes classiques au comptoir (IEC, AIS inhibitoriels déjà documentés en base) avant de conclure à l'« irrationalité » du symptôme.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42049642, abstract complet lu, date 2026-04-28",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42049642&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1002/lary.70598"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Santé du voy-2025-04-4",
+   "ty": "Officine",
+   "dom": "Santé du voyageur",
+   "n": 4,
+   "dt": "2025-04",
+   "des": "Voyager avec une ou plusieurs maladies chroniques : préparation, gestion des traitements pendant le voyage — chapitre de référence du CDC Yellow Book édition 2026",
+   "tag": "Voyageur avec maladie chronique — gestion des traitements (CDC Yellow Book 2026)",
+   "res": "Message clé lu sur la page : les professionnels de santé doivent éduquer les voyageurs sur la GESTION de leurs maladies chroniques pendant le voyage et S'ASSURER QUE LES MÉDICAMENTS SONT DISPONIBLES pendant toute la durée du séjour. Chiffres lus dans l'introduction : 6 adultes américains sur 10 vivent avec une maladie chronique, 4 sur 10 avec au moins deux ; environ 40 % des enfants ont une condition chronique (allergies, asthme, diabète, épilepsie…). Avoir une ou plusieurs maladies chroniques ne signifie généralement PAS « ne partez pas » — mais voyageur et soignants doivent s'assurer que la/les condition(s) sont contrôlées et optimalement prises en charge avant le départ. En officine : le conseil concret de comptoir avant un départ à l'étranger — réserve de médicaments HABITUELS suffisante pour toute la durée + une marge (retards, pertes), documents justificatifs (ordonnance, carte de vigilance/résumé de traitement), continuité des prises malgré le décalage horaire (traitement chronique ≠ horaire d'avion), trousse de secours adaptée ; c'est le pharmacien qui voit la liste réelle des traitements — l'occasion de repérer le voyageur diabétique, transplanté, anticoagulé ou épileptique qui part « sans y avoir pensé ».",
+   "src": [
+    [
+     "CDC Yellow Book — page OUVERTE ET LUE cette nuit, chapitre « Travelers with Chronic Illnesses », édition 2026, takeaway + introduction lus",
+     "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html"
+    ],
+    [
+     "Europe PMC REST — fiche PMID 41818521, chapitre référencé, date 2025-04-23",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41818521&format=json&resultType=core&pageSize=1"
+    ]
+   ],
+   "coi": "Indépendant (agence fédérale US)",
+   "fin": "public"
+  },
+  {
+   "id": "Gynécologie -2025-11-5",
+   "ty": "Médicament",
+   "dom": "Gynécologie & Ménopause",
+   "n": 3,
+   "dt": "2025-11",
+   "des": "Contraceptifs oraux combinés et risque de thrombose : revue des mécanismes — pourquoi TOUTES les COC concernent le risque veineux, quelle que soit leur composition",
+   "tag": "Contraceptifs oraux combinés — mécanismes prothrombotiques",
+   "res": "Revue narrative (n:3 assumé) des mécanismes prothrombotiques des COC lus dans l'abstract : augmentation de facteurs de coagulation, baisse de l'antithrombine et de la protéine S, résistance acquise à la protéine C activée, réduction de l'inhibiteur de la voie du facteur tissulaire (TFPI), activation endothéliale indirecte, inhibition de la fibrinolyse endogène, déséquilibre homocystéinique par diminution de la réabsorption intestinale des folates et de la B12, réduction de la biodisponibilité du monoxyde d'azote, pression artérielle plus élevée, rétention hydrosodée, insulinorésistance, augmentation de la CRP pro-inflammatoire, adhésivité plaquettaire et agrégation induite par l'ADP. Les auteurs concluent : évaluer les facteurs de risque INDIVIDUELS de chaque patiente et surveiller régulièrement. En officine : l'entretien de délivrance retrouve ici son socle physiologique — tabac après 35 ans, migraine AVEC aura, antécédent personnel ou familial de TEV, longue immobilisation ou chirurgie programmée = points à repérer systématiquement ; « même la pilule de 3e/4e génération » n'est pas « sans risque veineux » (angle épidémiologique chiffré déjà couvert par la cohorte danoise JAMA 2025-04 en base — ici c'est le COMMENT/POURQUOI) ; toute plainte de douleur du mollet, dyspnée ou céphalée inhabituelle sous COC = orientation médicale immédiate.",
+   "src": [
+    [
+     "MDPI — page OUVERTE ET LUE, abstract complet, IJMS 26(22):11010",
+     "https://www.mdpi.com/1422-0067/26/22/11010"
+    ],
+    [
+     "Europe PMC REST — fiche PMID 41303494, date 2025-11-14",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41303494&format=json&resultType=lite&pageSize=1"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Santé publiq-2026-06-6",
+   "ty": "Vaccin",
+   "dom": "Santé publique",
+   "n": 1,
+   "dt": "2026-06",
+   "des": "Hésitation vaccinale parentale pour les vaccinations de l'enfant en région européenne : revue systématique — la CONFIANCE dans les soignants ressort comme facteur clé",
+   "tag": "Hésitation vaccinale parentale — Europe (modèle 3C)",
+   "res": "SR (MEDLINE/PubMed + Web of Science, recherche au 05/02/2025 ; 49 articles, janvier 2015-décembre 2024, anglais/néerlandais/français, région OMS Europe ; vaccinations de l'enfant hors HPV et grippe) : via le modèle « 3C » de l'OMS (confiance, commodité, complaisance), la confiance dans les professionnels de santé émerge comme facteur clé ; la peur des effets secondaires, les barrières logistiques et le faible risque perçu de la maladie influencent négativement les décisions ; les déterminants démographiques ne sont PAS généralisables d'un pays à l'autre (différences méthodologiques, culturelles, socio-économiques et de système de santé) — les auteurs appellent des stratégies adaptées pays par pays. En officine : pour le comptoir, le message central est actionnable — la relation de confiance avec le soignant de proximité est CE QUI COMPTE ; face à un parent hésitant : écouter sans juger, répondre factuellement aux craintes d'effets secondaires, rappeler la gravité des maladies évitées (rougeole UK 2026-01 en base), et faciliter l'accès (rappel des rappels, orientation vers le médecin traitant/pédiatre) plutôt que d'imposer.",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 42246489, abstract complet lu, date 2026-06-05",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42246489&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1080/21645515.2026.2677834"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "id": "Urologie & s-2025-12-7",
+   "ty": "Médicament",
+   "dom": "Urologie & santé masculine",
+   "n": 3,
+   "dt": "2025-12",
+   "des": "Traitement par testostérone chez l'homme adulte hypogonadique : revue des preuves — bénéfices réels, cibles de taux et calendrier de surveillance",
+   "tag": "Testostérone — traitement substitutif : bénéfices et surveillance",
+   "res": "Revue NON systématique (n:3 assumé) : le déficit en testostérone se présente par des symptômes modérés et peu spécifiques (dysfonction sexuelle, fatigue, humeur, masse musculaire et osseuse réduites) ; le diagnostic exige une évaluation clinique + testostéronémie TOTALE BASSE confirmée (cohérent avec la déclaration Endocrine Society 2026-07 déjà en base : jamais les symptômes seuls, 2 dosages matinaux). Résultats lus : le traitement substitutif améliore la fonction sexuelle, la composition corporelle, le profil métabolique et la densité minérale osseuse SANS augmentation du risque d'événements cardiovasculaires majeurs ni de cancer de la prostate selon les preuves disponibles ; les guidelines citées visent une testostéronémie dans la zone moyenne normale (450-600 ng/dL, lu) avec surveillance de l'hématocrite, du PSA et des paramètres métaboliques ; suivi à 3 mois puis tous les 6-12 mois, ajustements individualisés. En officine : traitement médicalisé avec surveillance biologique programmée — à l'observance du gel/injections s'ajoute la compréhension du suivi (hématocrite, PSA) ; face aux « boosters de testostérone » du rayon compléments : aucun ne remplace un diagnostic confirmé (tribulus déjà débouté en base) ; la perte de poids reste la 1re ligne si surpoids (Endocrine Society, en base).",
+   "src": [
+    [
+     "Europe PMC REST — fiche PMID 41448986, abstract complet lu, date 2025-12-24",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41448986&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "DOI lu dans la fiche",
+     "https://doi.org/10.1016/j.eururo.2025.12.015"
+    ]
+   ],
+   "coi": "À vérifier (revue signée Boeri/Salonia — équipe urologique académique, sponsors non lus)"
+  }
+ ]
+}
