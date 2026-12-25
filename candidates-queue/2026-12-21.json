@@ -1,0 +1,167 @@
+{
+ "revues": [
+  {
+   "id": "21-1",
+   "ty": "Officine",
+   "dom": "Tabacologie",
+   "n": 3,
+   "dt": "2025-05",
+   "des": "Smoking, Obesity, and Post-Cessation Weight Gain: Neurobiological Intersection and Treatment Recommendations",
+   "tag": "tabac · sevrage · prise de poids",
+   "res": "Revue (Journal of Multidisciplinary Healthcare 2025;18:2889-2900, PMID 40438565, DOI 10.2147/JMDH.S509971; Crossref API LUE : online 2025-05; page Taylor & Francis VUE en recherche : « Published online: 24 May 2025 » + « Received 07 Dec 2024, Accepted 08 May 2025 » LUS; PDF Dovepress VU en recherche). Extraits repris : la prise de poids post-arrêt = barrière substantielle au sevrage et au maintien de l'abstinence; elle est associée à une augmentation de l'hypertension et du diabète de type 2; l'obésité centrale prédit mieux le risque cardiovasculaire que l'IMC; la revue croise les neurobiologies de la nicotine et de l'obésité et formule des recommandations de traitement. Étude associée : analyses secondaires des essais ZESCA, EVITA et E3 (Int J Environ Res Public Health 2025;22(12):1819, PMID 41464453, DOI 10.3390/ijerph22121819; fiche EPMC REST LUE : fpd 2025-12-04 + abstract intégral LU) — les abstinents prennent significativement plus de poids que les fumeurs persistants à 52 semaines (ZESCA : 4,8 kg vs 2,0 kg intermittent vs 3,0 kg persistant; EVITA : 4,8 vs 2,0 vs −0,7 kg); la cigarette électronique nicotinique = ~3 kg dans les premiers mois d'abstinence, signal d'atténuation possible vs pharmacothérapie standard (dit tel quel, analyses post hoc).",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40438565/"
+    ],
+    [
+     "Taylor & Francis",
+     "https://www.tandfonline.com/doi/full/10.2147/JMDH.S509971"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.2147/JMDH.S509971"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732817/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "prendre 3 à 5 kilos en arrêtant de fumer, c'est fréquent, et ça se gère (repas, activité, suivi). Ça n'efface jamais le bénéfice d'arrêter pour le cœur et les poumons. Si la peur de grossir vous freine, on en parle AVANT l'arrêt, pas après."
+  },
+  {
+   "id": "21-2",
+   "ty": "Officine",
+   "dom": "Tabacologie",
+   "n": 3,
+   "dt": "2025-08",
+   "des": "Nicotine pouches: a narrative review of the existing literature",
+   "tag": "pouches de nicotine · sans tabac · risques",
+   "res": "Revue narrative (Frontiers in Public Health 2025;13:1641308, PMID 40933411, DOI 10.3389/fpubh.2025.1641308; Crossref API LUE : print + online 2025-08-26; abstract intégral LU via EPMC REST; citation « 2025 Aug 26:13:1641308 » PubMed VUE). Extraits repris : produits oraux SANS tabac, nicotine délivrée par la gencive, commercialisés comme alternatives plus sûres; teneurs en nicotine très variables (1 à 47 mg/pochon), pH élevé (médiane 8,8) qui augmente la biodisponibilité par la muqueuse; moins de substances nocives que le tabac combustible MAIS certains contiennent formaldéhyde, chrome et nitrosamines spécifiques du tabac; exposition aux toxicants réduite vs tabac combustible (études préliminaires limitées), effets sanitaires à long terme INCONNUS; la notoriété/connaissance varie fortement selon les études. Étude associée : SR bucco-dentaire « What is the impact of nicotine pouches on oral health » (BMC Oral Health 2024;24:889, PMID 39097712, DOI 10.1186/s12903-024-04598-8; Crossref API LUE : 2024-08-03 + funder Mahidol University) — effets buccaux à court et long terme à considérer avant usage.",
+   "src": [
+    [
+     "Frontiers",
+     "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1641308/full"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40933411/"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.3389/fpubh.2025.1641308"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39097712/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "ces petites pochettes sans tabac évitent la fumée, mais elles restent de la nicotine, parfois très dosée, et on ne connaît pas encore leurs effets à long terme. Pour arrêter de fumer, il y a des traitements éprouvés ; la pochette n'en est pas un à ce jour. Si vous ne fumez pas, n'en commencez pas."
+  },
+  {
+   "id": "21-3",
+   "ty": "Alerte",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 3,
+   "dt": "2025-08",
+   "des": "The acute adverse health effects of kratom: an evaluation of case reports",
+   "tag": "kratom · mitragynine · toxicité",
+   "res": "Évaluation systématique des cas publiés (Frontiers in Pharmacology 2025;16:1620601, PMID 40949154, DOI 10.3389/fphar.2025.1620601; PAGE FRONTIERS OUVERTE ET LUE (abstract intégral) + Crossref API LUE : print + online 2025-08-29). Extraits repris : recherche PubMed systématique des cas d'effets indésirables aigus liés au kratom (Mitragyna speciosa), plante aux effets stimulants ET opioïdes populaire aux USA; 95 patients analysés, mitragynine confirmée toxicologiquement dans 55 cas (35 décédés : 3,5 à 7 500 ng/mL; 20 vivants : 5 à 340 ng/mL); effets rapportés : pulmonaires, cardiovasculaires, cérébraux, hépatiques, rénaux, gastro-intestinaux, convulsions, perte de connaissance, altération de l'état mental; MAIS des substances confondantes présentes dans 32 cas décédés et 7 cas vivants (p = 0,0002) alors que beaucoup d'effets étaient attribués au seul kratom — l'attribution causale doit rester prudente (dit tel quel).",
+   "src": [
+    [
+     "Frontiers",
+     "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1620601/full"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.3389/fphar.2025.1620601"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le kratom est une plante vendue comme « naturelle » mais qui agit sur les mêmes récepteurs que les opioïdes. Des cas graves existent, même si d'autres produits sont souvent en cause. Si vous en prenez pour gérer une douleur ou un sevrage, parlez-en plutôt à un professionnel : il existe des solutions encadrées."
+  },
+  {
+   "id": "21-4",
+   "ty": "Alerte",
+   "dom": "Santé publique & Addictologie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "From \"Laughing Gas\" to \"Galaxy Gas\": An Updated Review on the Neurological, Pathologic, and Psychiatric Sequelae of Nitrous Oxide Abuse",
+   "tag": "protoxyde d'azote · N2O · neurotoxicité · vitamine B12",
+   "res": "Revue (Cureus 2025, PMID 41179075, DOI 10.7759/cureus.93608, PMC12575818; fiche EPMC REST LUE : fpd 2025-09-30 + abstract intégral LU; page PMC VUE en recherche). Extraits repris : hausse mondiale de l'usage récréatif du N₂O, facilitée par des cartouches grand volume aromatisées vendues comme aides culinaires (la vague « Galaxy Gas ») et par TikTok/YouTube; recherche systématique PubMed, Embase, Scopus, Web of Science, PsycINFO (01/2015 → 03/02/2025), 13 études (cohortes rétrospectives, séries de cas, enquêtes); usage maximal chez les 16-30 ans; conséquences neuropsychiatriques et physiques sévères via le déficit fonctionnel en vitamine B12 (mécanisme repris). Étude associée : cohorte rétrospective de Francfort (Neurological Research and Practice 2025, PMID 40319266, DOI 10.1186/s42466-025-00385-0; fiche EPMC REST LUE : fpd 2025-05-04 + abstract LU) : patients adultes admis 2020-2024 pour déficits neurologiques liés au N₂O récréatif — spectre des déficits, imagerie et biologie analysés.",
+   "src": [
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12575818/"
+    ],
+    [
+     "Europe PMC",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMC12575818&resultType=core&format=json"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12049779/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le « gaz rigolo » des cartouches de chantilly peut abîmer durablement les nerfs en vidant les réserves de vitamine B12. Fourmillements dans les mains ou les pieds, jambes qui faiblissent après des usages répétés = consultation rapide, c'est réversible si on prend ça à temps."
+  },
+  {
+   "id": "21-5",
+   "ty": "Officine",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "Focus on Cognitive Enhancement: A Narrative Overview of Nootropics and \"Smart Drug\" Use and Misuse",
+   "tag": "nootropique · smart drug · mésusage",
+   "res": "Revue narrative (Biology (MDPI) 2025;14(9):1244, DOI 10.3390/biology14091244, PMC12466949; PAGE MDPI OUVERTE ET LUE : « Published: 11 September 2025 » + DOI lu sur la page + abstract intégral LU; section « Pharmacology and Toxicology » VUE). Auteurs : Schifano et al. (groupe nutrapharmacologie connu, Université de Hertfordshire — affiliation VUE sur la page). Extraits repris : les « nootropiques » visent à l'origine les troubles cognitifs médicaux, alors que l'utilisateur sain de « smart drugs » ingère une palette de molécules pour booster sa performance mentale; en neurodégénératif, la variation méthodologique est majeure et l'utilité de ces produits comme adjuvants doit être mieux établie avant toute recommandation; panorama des smart drugs les plus populaires auto-administrées (fin d'abstract non extraite → ne pas lister les molécules au-delà de ce qui est lu).",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/2079-7737/14/9/1244"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12466949/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "il n'existe pas de complément « intelligent » prouvé pour booster le cerveau d'une personne saine. Les médicaments détournés pour réviser ne sont pas anodins (cœur, anxiété, dépendance). Sommeil, activité physique et consultation en cas de vraies difficultés de concentration valent mieux."
+  },
+  {
+   "id": "21-6",
+   "ty": "Alerte",
+   "dom": "Pharmacovigilance",
+   "n": 4,
+   "dt": "2025-05",
+   "des": "From 'traditional' remedies to 'modern' supplements: a systematic review and meta-analysis of pharmaceutical adulteration in weight-loss natural products",
+   "tag": "adultérant · sibutramine · produits amincissants",
+   "res": "SR/MA (Frontiers in Pharmacology 2025;16, PMID 40444036, DOI 10.3389/fphar.2025.1594975, PMC12119603; Crossref API LUE : print + online 2025-05-15; snippet Frontiers VU en recherche : « Front. Pharmacol., 15 May 2025 » + « sibutramine as the most common adulterant »; abstract intro LU via EPMC REST). Extraits repris : la commercialisation massive des produits « minceur naturels » s'accompagne d'une adultération fréquente par des principes pharmaceutiques de synthèse non déclarés pour renforcer l'efficacité perçue; objectifs de la SR/MA : (1) estimer la prévalence de l'adultération dans les produits amincissants naturels, (2) caractériser les adultérants. étude associée FRANÇAISE : série de cas du CRPV Marseille (Clinical Toxicology 2025, PMID 39868602, DOI 10.1080/15563650.2025.2452297; fiche EPMC REST LUE : fpd 2025-01-27 + abstract intégral LU) : 12 échantillons de compléments « minceur » (gélules, thés, dosettes de café) analysés en LC-HRMS — TOUS contenaient de la sibutramine (7,5 à 15,4 mg/unité, dose pleine d'un médicament retiré du marché) ET du sildénafil (1,7 à 4,8 mg); 29 utilisateurs : perte moyenne de 7,5 kg en 37 jours, anorexie (n = 15), tachycardie (n = 13), insomnie (suite de l'abstract non extraite).",
+   "src": [
+    [
+     "Frontiers",
+     "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1594975/full"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.3389/fphar.2025.1594975"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39868602/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "méfiez-vous des gélules, thés et cafés « minceur » achetés en ligne. Des analyses en France en ont trouvé contenant un ancien médicament interdit, à dose pleine, parfois caché avec du sildénafil. Palpitations, insomnie, perte d'appétit sous ces produits = arrêtez et consultez."
+  }
+ ],
+ "recos": []
+}
