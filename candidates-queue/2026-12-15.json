@@ -1,0 +1,159 @@
+{
+ "revues": [
+  {
+   "ty": "Alimentation",
+   "dom": "Pédiatrie officinale",
+   "n": 2,
+   "dt": "2026-03",
+   "des": "Coliques du nourrisson : les laits extensivement hydrolysés à l'épreuve de la méta-analyse",
+   "tag": "coliques du nourrisson · laits extensivement hydrolysés · OR 4,8",
+   "res": "SR/MA (Dodos K, Kalamara TV, Xinias S et al., World J Clin Pediatr 2026;15(1):111066, DOI 10.5409/wjcp.v15.i1.111066): les coliques du nourrisson = condition commune, auto-limitée, marquée par des pleurs excessifs inexpliqués; les preuves sur les formules extensivement hydrolysées (eHF) comme intervention diététique restaient fragmentées. Recherche MEDLINE/Cochrane/Web of Science 1980-2025, essais randomisés et cross-over, nourrissons ≤ 6 mois diagnostiqués selon Wessel ou Rome III, régime partiellement ou exclusivement au biberon. 6 études incluses, 340 nourrissons: dans toutes, l'eHF réduisait la durée des pleurs et les symptômes vs formule standard ou dicyclomine; OR poolé 4,8 (IC 95 % 2,53-9,11, p < 0,05); critères secondaires (consistance des selles, qualité de vie parentale) rapportés de façon variable mais tendant à favoriser l'eHF. Conclusion des auteurs: eHF = intervention diététique VIABLE, mais des essais plus larges et mieux contrôlés sont nécessaires.",
+   "src": [
+    [
+     "Europe PMC",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41884042&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41884042/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non dans la fiche (WJCP/Baishideng) →",
+   "off": "En officine: « il pleure tous les soirs » ne se règle pas en changeant de lait à la chaîne. D'abord: le rassurer, vérifier la tétée et la courbe de croissance. Si le médecin propose un lait « hypoallergénique », c'est un lait hydrolysé, à essai encadré, pas un lait « confort » de comptoir. Aucun médicament contre les coliques du nourrisson."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 2,
+   "dt": "2025-12",
+   "des": "Bégaiement : la revue systématique des traitements pharmacologiques et diététiques",
+   "tag": "bégaiement · pharmacologie · atomoxétine · orthophonie",
+   "res": "SR (Horton SE, Forbes EJ, Scheffer IE et al., Neuroscience & Biobehavioral Reviews 2025;179:106427) : 39 études examinant 17 classes médicamenteuses et 4 traitements diététiques inclus ; la plupart des études (87 %) portaient sur des adolescents/adultes au bégaiement persistant ; seulement 7 des 19 ECR ont été jugés à risque de biais faible/intermédiaire (dit tel quel) ; les antipsychotiques récents ont montré des résultats « prometteurs » avec une meilleure tolérance que les antipsychotiques classiques ; l'atomoxétine combinée à l'orthophonie a montré de meilleurs résultats.",
+   "src": [
+    [
+     "Crossref",
+     "https://api.crossref.org/works?query.title=Pharmacological%20and%20dietary%20treatments%20for%20developmental%20stuttering&rows=3"
+    ],
+    [
+     "ScienceDirect",
+     "https://www.sciencedirect.com/science/article/abs/pii/S0149763425004282"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "NHMRC (National Health and Medical Research Council, Australie) sur la fiche Crossref (3 subventions : 1105008, 1195955, 2015727)",
+   "off": "En officine: un enfant qui bégaie doit être orienté vers l'orthophoniste, tôt — aucun médicament ni complément n'a fait ses preuves. Et si un adulte se met soudain à bégaier, ce n'est pas du stress: consultez rapidement."
+  },
+  {
+   "ty": "Officine",
+   "dom": "Santé publique",
+   "n": 3,
+   "dt": "2026-04",
+   "des": "Piqûres de punaises de lit : la synthèse systématique mondiale des manifestations cliniques",
+   "tag": "punaises de lit · piqûres · manifestations cliniques · désinsectisation",
+   "res": "SR de cas (Porras-Villamil JF, DeVries ZC, PLOS One 2026;21(4):e0341398, DOI 10.1371/journal.pone.0341398): PRISMA, PubMed/Scopus, 84 patients inclus (C. lectularius 90,5 %, C. hemipterus 9,5 %); lésions surtout sur les zones découvertes: bras 71,4 %, jambes 59,5 %, tronc 34,5 %; patterns dermatologiques VARIABLES, pouvant être confondus avec les piqûres d'autres arthropodes; symptômes psychologiques rapportés dans une minorité de cas (anxiété 9,5 %, stress 9,5 %, sentiment d'impuissance 9,5 %); symptômes systémiques RARES, généralement une anémie liée aux infestations sévères de patients négligés; pas de transmission de maladie connue (dit dans l'introduction de la page).",
+   "src": [
+    [
+     "PLOS One",
+     "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341398"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/PMC13127920/"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "NIH (Director's Early Independence Award DP5-OD028155) + USDA/NIFA + Bill Gatton Foundation, « Competing interests: None » sur la page",
+   "off": "En officine: des boutons alignés le matin sur les bras ou les jambes, ça ressemble à des punaises de lit. Bonne nouvelle: elles ne transmettent pas de maladie. Mauvaise nouvelle: il faut une désinsectisation professionnelle et laver tout le linge en machine à 60° — les bombes grand public ne suffisent pas."
+  },
+  {
+   "ty": "Officine",
+   "dom": "Obésité & Métabolisme",
+   "n": 2,
+   "dt": "2026-01",
+   "des": "Lipœdème : la revue systématique qui distingue enfin la « graisse douloureuse » de l'obésité",
+   "tag": "lipœdème · graisse douloureuse · compression · liposuccion",
+   "res": "SR (International Journal of Dermatology 2026;65(9)) : le lipœdème = maladie adipose chronique SOUS-DIAGNOSTIQUÉE, marquée par une accumulation de graisse DISPROPORTIONNÉE (jambes/bras, épargne des pieds et du haut du corps), douleur et mobilité réduite ; le mésusage en « simple obésité » ou « lymphœdème » retarde la prise en charge (repris tel quel). Recherche PubMed janvier 2025 (1950-janvier 2023), 339 articles → 61 inclus, majoritairement cohortes observationnelles, séries de cas et consensus d'experts, PEU d'essais randomisés (dit tel quel) ; thérapies conservatrices (diète cétogène ou RAD, compression, exercice aquatique) associées à une réduction de douleur et œdème (Grade 2A-2B) ; la liposuccion tumescente montre les preuves les plus solides d'amélioration durable (Grade 1, qualité de preuve 2-3).",
+   "src": [
+    [
+     "Europe PMC",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41498193&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41498193/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non dans la fiche →",
+   "off": "En officine: « je grossis des jambes alors que je mange peu, et ça fait mal au toucher »: ça peut être un lipœdème, pas un manque de volonté. Ce n'est pas les régimes qui le font fondre; parlez-en à votre médecin, il existe des solutions (compression, activité aquatique, et des traitements spécialisés)."
+  },
+  {
+   "ty": "Officine",
+   "dom": "Gynécologie & Ménopause",
+   "n": 2,
+   "dt": "2025-07",
+   "des": "Crevasses et douleurs du mamelon pendant l'allaitement : la méta-analyse des interventions",
+   "tag": "crevasses du mamelon · allaitement · interventions · OR 0,366",
+   "res": "MA: la douleur/lésion du mamelon = une des premières causes d'arrêt de l'allaitement (26 % des arrêts précoces < 24 semaines dans une étude US citée); 9 bases interrogées, 18 études incluses; distinction clé: interventions « SPÉCIALISÉES » (procédures standardisées ciblant le résultat, ex. soutien professionnel de l'allaitement) vs « NON SPÉCIFIQUES »; les interventions spécialisées réduisent: l'incidence de la douleur OR 0,366 (IC 95 % 0,155-0,862, p = 0,021), les scores de douleur SMD −0,451 (−0,748 à −0,154, p = 0,003), l'incidence des lésions OR 0,316 (0,231-0,433, p < 0,001), l'intensité des lésions SMD −0,964 (−1,404 à −0,525, p < 0,001); conclusion des auteurs: les mesures PRÉVENTIVES lancées AVANT l'apparition de la douleur sont plus efficaces que les interventions après la douleur.",
+   "src": [
+    [
+     "Frontiers",
+     "https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2025.1507723/full"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12283698/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à contrôler au bas de la page Frontiers avant push",
+   "off": "En officine: des crevasses, ça ne se soigne pas qu'avec une crème. Ce qui marche le mieux: faire corriger la position du bébé par une consultante en lactation ou une sage-femme, et s'y prendre AVANT que ça devienne douloureux. Ne restez pas seule avec la douleur: c'est la première cause d'arrêt de l'allaitement."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gastro-entérologie & Hépatologie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "Prurit anal : la revue clinique qui remet l'hygiène et le cycle grattage au centre",
+   "tag": "prurit anal · hygiène anorectale · cycle grattage",
+   "res": "Revue clinique: le prurit anal = démangeaison parfois sévère de la peau périanale, intermittent ou chronique; dans 75 % des cas une cause sous-jacente est identifiée et sa correction améliore souvent nettement les symptômes; le traitement = corriger la cause, éduquer sur l'hygiène anorectale (l'excès de nettoyage et les lingettes/ savons parfumés aggravent), identifier et éviter les déclencheurs (mots-clés: déclencheurs ALIMENTAIRES, dermocorticoïdes topiques, tacrolimus, bleu de méthylène, cycle grattage-démangeaison), et gestion symptomômatique; discussion précoce et fréquente des attentes pour protéger la relation soignant-patient.",
+   "src": [
+    [
+     "Europe PMC",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41241451&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41241451/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non dans la fiche →",
+   "off": "En officine: une démangeaison anale qui dure, ce n'est pas « rien »: dans 3 cas sur 4 on en trouve la cause. Évitez les lingettes et savons parfumés (ça irrite plus que ça nettoie), lavez à l'eau, séchez doucement, et ne vous grattez pas — plus on gratte, plus ça gratte. Si ça persiste, il faut un examen."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Soins primaires & Officine",
+   "n": 2,
+   "dt": "2025-11",
+   "des": "Hoquet persistant en soins palliatifs : la synthèse qui replace les traitements au niveau de leurs preuves",
+   "tag": "hoquet persistant · soins palliatifs · preuves faibles",
+   "res": "SR mixte + umbrella review (Das A, Halpin S, Kondasinghe JS et al., Journal of Pain and Symptom Management 2026;71(3):e336-e358, DOI 10.1016/j.jpainsymman.2025.11.010): protocole enregistré, PRISMA + SWiM; conclusion des auteurs; les objectifs cliniques devraient être RECADRÉS de la « guérison » vers le « contrôle palliatif », en privilégiant l'amélioration fonctionnelle et la réduction du fardeau symptomatique.",
+   "src": [
+    [
+     "Crossref",
+     "https://api.crossref.org/works?query.title=Pharmacotherapy%20Chronic%20Intractable%20Hiccups%20Palliative%20Care%20Mixed%20Methods%20Systematic%20Umbrella%20Review&rows=3"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41274322/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non (CC-BY Elsevier) →.com de jour",
+   "off": "En officine: un hoquet qui dure plusieurs jours, ce n'est pas normal — il faut en parler au médecin, surtout si vous prenez de la cortisone ou des calmants forts. Les traitements existent mais aucun n'est garanti: l'objectif, c'est d'être moins gêné, pas de faire disparaître le hoquet à coup sûr."
+  }
+ ],
+ "recos": []
+}
