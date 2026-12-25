@@ -1,0 +1,159 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 2,
+   "dt": "2025-12",
+   "des": "Mélasme : traitements et qualité de vie à l'épreuve de la méta-analyse",
+   "tag": "mélasme · MASI · MELASQoL · traitement oral · peelings",
+   "res": "SR/MA (Pharmaceutics 2025;17(12):1619, DOI 10.3390/pharmaceutics17121619): le mélasme = hyperpigmentation chronique avec impact émotionnel significatif sur la qualité de vie; PRISMA, PubMed/Scopus/Embase; 1 296 notices triées → 41 papiers en analyse qualitative, dont 23 papiers / 34 études dans la méta-analyse; critères = MASI (sévérité) + MELASQoL (qualité de vie). Résultat: baisse des scores MASI ET MELASQoL après traitement ORAL ou TOPIQUE, ainsi que peeling chimique (fin d'abstract tronquée sur ce point, non complétée). AUCUNE comparaison directe entre modalités → ne pas hiérarchiser oral vs topique vs peel.",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/1999-4923/17/12/1619"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41471132/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non sur la page MDPI →",
+   "off": "En officine: le masque de grossesse ne part pas avec une crème « anti-taches » achetée vite fait. Le socle, c'est la protection solaire tous les jours, même en hiver, même derrière une vitre. Les traitements qui marchent vraiment passent par le dermatologue — et la patience: au moindre soleil, les taches reviennent."
+  },
+  {
+   "ty": "Officine",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-03",
+   "des": "Bromhidrose (odeur corporelle excessive) : de la microbiologie aux traitements",
+   "tag": "bromhidrose · odeur corporelle · microbiote cutané · VOC",
+   "res": "Revue (Addissouky TA et al., Arch Dermatol Res 2025;317(1):539, DOI 10.1007/s00403-025-03929-1): la bromhidrose cutanée (« body odor ») = dégradation MICROBIENNE de la sueur en composés organiques volatils (VOC) malodorants; odeur = conséquence naturelle de la sueur, MAIS odeur excessive/persistante = signal à prendre en charge; la revue couvre « diagnostics innovants → traitements de pointe → technologies émergentes »; résultats non détaillés ici, aucun chiffre.",
+   "src": [
+    [
+     "Springer",
+     "https://link.springer.com/article/10.1007/s00403-025-03929-1"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40056222"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: transpirer est normal; sentir la sueur, c'est les bactéries de la peau qui la transforment. Savon antibactérien, antitranspirant appliqué le soir, vêtements en coton lavés à 60°: la base. Si l'odeur résiste à une bonne hygiène, ce n'est pas une question de propreté: le dermatologue a des solutions (toxine botulique, micro-ondes)."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 2,
+   "dt": "2026-09",
+   "des": "Parasomnies du sommeil lent (somnambulisme, terreurs nocturnes) : la revue systématique des traitements",
+   "tag": "parasomnies NREM · somnambulisme · terreurs nocturnes · interventions",
+   "res": "SR (Sleep Medicine Reviews 2026;90:102376, identifiant =): parasomnies NREM = comportements anormaux involontaires lors des réveils partiels du sommeil lent profond; liste: confusions nocturnes, somnambulisme, terreurs nocturnes, sexsomnie, alimentation nocturne liée au sommeil; fréquentes dans l'enfance avec rémission habituelle, MAIS un sous-groupe persiste ou émerge à l'âge adulte avec retentissement; recherche Ovid/Embase, Cochrane, PubMed, janvier 2003 → 25 février 2026; « la plupart des interventions suggèrent un bénéfice, MAIS… » (extrait TRONQUÉ à cet endroit → niveau de preuve et réserves NON évalués ici,; aucun chiffre inventé).",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42772083/"
+    ],
+    [
+     "ScienceDirect",
+     "https://www.sciencedirect.com/science/article/pii/S1087079226001486"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: un adulte qui se lève la nuit et agit sans s'en souvenir, ce n'est pas « juste du stress » — parlez-en à votre médecin. En attendant: on sécurise la chambre (verrous, objets dangereux rangés), on régularise les horaires de sommeil, et on revoit les somnifères: certains, comme le zolpidem, peuvent déclencher ces épisodes."
+  },
+  {
+   "ty": "Officine",
+   "dom": "Soins primaires & Officine",
+   "n": 2,
+   "dt": "2026-02",
+   "des": "Crampes nocturnes des jambes : l'essai à trois bras qui refait le comptoir",
+   "tag": "crampes nocturnes · bas de compression · magnésium · essai randomisé",
+   "res": "ECR 3 bras (Trials, DOI 10.1186/s13063-025-09370-z, NCT04694417): Finlande, recrutement national; 121 randomisés (109 complétés, 90,1 %; âge moyen 65,8 ans, 71,9 % femmes; ≥ 2 crampes/semaine); bas de compression médicale mi-mollet vs chlorhydrate de magnésium vs placebo, 4 semaines d'utilisation quotidienne; critère principal = variation de la fréquence des crampes à S8. RÉSULTATS: bas de compression −1,43 crampes/semaine vs placebo (IC 95 % −2,36 à −0,50; P = 0,001); magnésium −0,20 (IC 95 % −1,49 à 1,09; P = 0,929) = AUCUN effet vs placebo; 4 participants ont arrêté les bas pour réactions indésirables; aucun EI grave. Conclusion des auteurs: les bas de compression réduisent fréquence, intensité douloureuse et réveils nocturnes.",
+   "src": [
+    [
+     "Springer Trials",
+     "https://link.springer.com/article/10.1186/s13063-025-09370-z"
+    ],
+    [
+     "ClinicalTrials.gov",
+     "https://clinicaltrials.gov/study/NCT04694417"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "section Funding non extraite de la page →",
+   "off": "En officine: des crampes qui vous réveillent la nuit ? L'essai le plus récent est clair: le magnésium en comprimé ne fait pas mieux que le placebo. Ce qui a marché: des bas de compression médicale portés le jour. Et jamais de quinine pour ça — c'est interdit pour ce motif."
+  },
+  {
+   "ty": "Officine",
+   "dom": "ORL & stomatologie",
+   "n": 3,
+   "dt": "2026-02",
+   "des": "Halitose : le consensus international diagnostic + traitement",
+   "tag": "halitose · consensus international · FDI · étiologie",
+   "res": "CPG/consensus (International Dental Journal 2026, identifiant =; ScienceDirect): consensus fondé sur les preuves actuelles et la pratique; prévalence et classification de l'halitose, étiologie et pathogenèse, puis stratégies de traitement TAILLÉES aux facteurs étiologiques; but = standardisation, précision et optimisation du diagnostic et du traitement. Détail des recommandations.",
+   "src": [
+    [
+     "Europe PMC",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41678945&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41678945/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: 9 fois sur 10, la mauvaise haleine vient de la bouche, pas de l'estomac: enduit sur la langue, plaque, caries. Brosse à dents + brosse de langue + fil dentaire. Si ça persiste avec une bonne hygiène, c'est le dentiste qu'il faut voir — pas un spray qui masque l'odeur."
+  },
+  {
+   "ty": "Officine",
+   "dom": "ORL & stomatologie",
+   "n": 3,
+   "dt": "2026-04",
+   "des": "Bouchon de cérumen : l'état des recommandations mondiales pour l'OMS",
+   "tag": "bouchon de cérumen · CPG · perte auditive · irrigation",
+   "res": "SR de CPG (Kfoury P, Shah K et al., BMC Prim Care 2026;27:170): le bouchon de cérumen = cause FRÉQUENTE et ÉVITABLE de perte auditive, jusqu'à 30 % de la population mondiale concernée; les pratiques de prise en charge VARIENT fortement; SR menée pour éclairer le paquet OMS « ear and hearing care interventions »; Résultat : seules 2 CPG ont passé le seuil qualité prédéfini (score moyen ≥ 3 sur 4 items clés ET total ≥ 45) → la base de recommandations mondiale est MINCE (anti-survente directe, repris tel quel). Contenu des recommandations.",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42045995/"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13130458/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: un bouchon de cérumen, c'est banal — jusqu'à 30 % des gens en connaissent un jour. Surtout pas de coton-tige: ça enfonce le bouchon. Des gouttes céruménolytiques quelques jours, ou un lavage. Si l'oreille a déjà été perforée ou opérée, l'avis du médecin avant tout."
+  },
+  {
+   "ty": "Officine",
+   "dom": "ORL & stomatologie",
+   "n": 2,
+   "dt": "2025-12",
+   "des": "Xérostomie du senior : les topiques à l'épreuve de la méta-analyse",
+   "tag": "xérostomie · bouche sèche · substituts salivaires · OGT · interchangeables",
+   "res": "SR/MA (Spirig L, Srisanoi K, Kamnoedboon P, Srinivasan M, J Dent 2025;163:106188, epub 2025-10-23) : efficacité des applications TOPICALES vs placebo ou autres traitements pour la xérostomie du senior (gériatrie dentaire) ; Résultat : spray d'oxygénated glycerol triester (OGT) vs autres produits OTC = AUCUNE différence (Z = 0,32 ; p = 0,75 ; I² = 68,0 % ; 2 études).",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41138999/"
+    ],
+    [
+     "ScienceDirect",
+     "https://www.sciencedirect.com/science/article/pii/S0300571225006347"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: bouche sèche à cause des médicaments ? Les sprays et gels de salive artificielle se valent à peu près — inutile de payer plus pour une marque: prenez le goût et le format qui vous convient. Et voyez le dentiste régulièrement: la bouche sèche abîme les dents."
+  }
+ ],
+ "recos": []
+}
