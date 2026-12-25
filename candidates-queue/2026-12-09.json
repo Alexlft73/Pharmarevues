@@ -1,0 +1,140 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 1,
+   "dt": "2026-11",
+   "des": "TOC : la clomipramine la plus efficace mais la moins bien tolérée, les ISRS restent le socle",
+   "tag": "TOC · trouble obsessionnel-compulsif · clomipramine · ISRS · NMA",
+   "res": "SR/NMA (MEDLINE, Embase, PsycInfo, Cochrane Central jusqu'au 11/03/2026; ECR en double aveugle, critères 8-16 semaines, sans limite d'âge): 52 ECR, 7 316 participants (43 ECR adultes N=6 494; 9 ECR enfants/ados N=822). Adultes — tous supérieurs au placebo: clomipramine SMD −0,71 (confiance HAUTE), fluvoxamine −0,63 (haute), paroxétine −0,51, sertraline −0,49, escitalopram −0,43, fluoxétine −0,37 (modérée); clomipramine supérieure à la fluoxétine (−0,34, confiance faible). MAIS tolérabilité: clomipramine la moins bien tolérée (arrêt pour événement indésirable OR 4,65 vs placebo; moins tolérable que tous les comparateurs actifs sauf fluoxétine et venlafaxine). Enfants/ados: clomipramine −1,19 vs placebo (confiance basse), sertraline/fluoxétine/fluvoxamine aussi supérieures au placebo. Interprétation des auteurs: la clomipramine a l'efficacité estimée la plus large MAIS une tolérabilité inférieure aux ISRS; sa supériorité sur les ISRS individuels est plus marquée chez l'enfant/ado. En officine: le TOC (obsessions + compulsions, troubles anxieux fréquents et sous-traités) se traite par ISRS en première ligne pharmacologique — doses souvent plus élevées que dans la dépression et évaluation sur 10-12 semaines → observance régulière et patience au comptoir, pas de « si douleur »; la clomipramine = réservée aux formes résistantes sous suivi spécialisé (effets anticholinergiques et cardiaques); associer l'orientation vers la TCC (exposition avec prévention de la réponse); ne jamais survendre les plantes « anti-stress » face à un trouble caractérisé.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43014332&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/43014332/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-11",
+   "des": "Troubles du comportement alimentaire : 15 ans d'essais pharmacologiques, des options qui restent limitées",
+   "tag": "troubles des conduites alimentaires · anorexie · boulimie · pharmacologie",
+   "res": "Revue (essais cliniques de médicaments du 01/01/2010 au 01/01/2025 + littérature pertinente; recherche systématique sur ClinicalTrials.gov: 43 essais phase I-IV éligibles): les TCA = conditions psychiatriques complexes (troubles des comportements alimentaires, préoccupations de l'image du corps, conséquences médicales et psychosociales profondes), prévalence mondiale significative avec morbi-mortalité élevée; les options pharmacologiques restent LIMITÉES; synthèse du paysage actuel et du pipeline émergent (le scepticisme des auteurs est dans le titre — « 15 ans de progrès (ou l'absence de progrès) » — repris tel quel). En officine: anorexie mentale, boulimie, hyperphagie boulimique = motifs réels de comptoir (achats répétés de laxatifs/diurétiques, compléments « brûle-graisse », perte de poids inexpliquée, isolat social); PAS de complément ni de médicament OTC à survendre — la psychothérapie et la prise en charge nutritionnelle restent le socle, les médicaments sont des appoints; vigilance sur l'usage détourné de laxatifs; question simple et sans jugement (« comment mangez-vous en ce moment ? ») puis orientation médicale précoce.",
+   "src": [
+    [
+     "Springer",
+     "https://link.springer.com/article/10.1007/s40263-025-01248-7"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1007/s40263-025-01248-7"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gynécologie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "Herpès génital : PCR au diagnostic, suppressif au long cours, pas de dépistage des asymptomatiques",
+   "tag": "herpès génital · PCR · traitement suppressif · dépistage",
+   "res": "Mini-revue du panel EAU (infections urologiques): infection fréquente, À VIE, à transmission sexuelle (HSV-1 et HSV-2); diagnostic difficile (présentations atypiques), la PCR = test diagnostique de référence; la prise en charge repose sur les analogues nucléosidiques, nouvelles thérapies en investigation; le traitement suppressif réduit les récidives ET la transmission; le dépistage systématique des individus asymptomatiques n'est PAS recommandé; le counseling et la notification des partenaires = critiques. En officine: lésion génitale récidivante ou atypique = orientation pour PCR, jamais d'automédication antivirale au hasard; le patient sous traitement suppressif quotidien (valaciclovir) = outil valide, rassurer (infection fréquente, gérable, ne pas interrompre en cours de poussée), observance = clé de la réduction de transmission; pas de sérologie « de sécurité » sans symptôme; parler des partenaires sans tabou; grossesse + herpès = orientation immédiate (risque néonatal).",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40987714&format=json&resultType=core"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40987714/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Officine",
+   "dom": "Santé du voyageur",
+   "n": 3,
+   "dt": "2025-04",
+   "des": "Mal aigu des montagnes : la prévention se joue à l'itinéraire, pas à la pharmacie",
+   "tag": "mal aigu des montagnes · altitude · acétazolamide · itinéraire progressif",
+   "res": "Chapitre d'agence (n:3 assumé): la montée progressive = la protection majeure contre le mal aigu des montagnes (AMS) — éviter une première nuit de sommeil au-dessus de 2 750 m en un seul jour, ne pas gagner plus de 500 m d'altitude de sommeil par nuit au-dessus de 3 000 m, + 1 nuit d'acclimatation supplémentaire tous les 1 000 m (recommandations Wilderness Medical Society citées); acétazolamide pour accélérer l'acclimatation si la montée abrupte est inévitable (prophylaxie selon le profil de risque, à faire prescrire); éviter l'alcool les 48 premières heures en altitude; poursuivre sa caféine habituelle (une céphalée de sevrage tromperait le diagnostic); AMS légère = NE PAS MONTER, rester à l'altitude actuelle, auto-traitement par antalgiques non opioïdes (ibuprofène 600 mg ou paracétamol 500 mg toutes les 8 h) + antiémétique (ex. ondanséron 4 mg); emporter l'acétazolamide (prévention/traitement) et la dexaméthasone pour usage d'urgence selon le risque. En officine: le conseil trek/trekking = D'ABORD l'itinéraire (nuits d'altitude), PUIS l'hygiène de vie (alcool 48 h, caféine), PUIS la trousse (ibuprofène, antiémétique, acétazolamide sur prescription); signaux d'alerte à faire connaître (ataxie, dyspnée de repos, confusion = descente immédiate); les recommandations « raisonnables » restent trop rapides pour certains voyageurs et trop lentes pour d'autres.",
+   "src": [
+    [
+     "CDC Yellow Book",
+     "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41818531&format=json&resultType=core"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "public (CDC)"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 1,
+   "dt": "2025-08",
+   "des": "Sciatalgie chronique : soulagement à court terme possible, mais des preuves de très faible confiance",
+   "tag": "sciatalgie · douleur sciatique · preuves faibles · conservateur",
+   "res": "SR/NMA (EMBASE, MEDLINE, Cochrane Library, CINAHL jusqu'au 07/06/2024; ECR, adultes ≥ 18 ans, sciatique chronique ≥ 3 mois; critère principal = douleur de la jambe): certains traitements non chirurgicaux apportent un soulagement de la douleur de jambe À COURT TERME, MAIS la confiance dans les preuves est TRÈS FAIBLE → les auteurs appellent à des essais rigoureux à grande échelle pour mieux guider la clinique. En officine: la sciatique chronique = motif fréquent au comptoir; message honnête = pas de médicament miracle, les preuves des non-chirurgicaux sont fragiles; soutenir court avec des antalgiques simples, rester actif, éducation, chaleur; orientation kiné/médecin; signaux d'alerte = déficit moteur, troubles sphinctériens, sciatique hyperalgique ou rebelle → orientation immédiate.",
+   "src": [
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1016/j.jpain.2025.105431"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie",
+   "n": 3,
+   "dt": "2026-02",
+   "des": "Impétigo : diagnostic clinique, topiques en première intention",
+   "tag": "impétigo · diagnostic clinique · mupirocine · topiques",
+   "res": "Revue rapide de pratique (n:3 assumé, agence professionnelle américaine): plus de 3 millions de cas d'impétigo par an; forme non bulleuse (70 %) vs bulleuse (30 %), agents = streptocoque du groupe A et Staphylococcus aureus; diagnostic CLINIQUE (papules érythémateuses → vésicules/bulles rompues, croûtes « miel »); première intention des formes LÉGÈRES (non bulleuses ET bulleuses): mupirocine 2 % ou rétapamuline 1 % en topique; antibiotiques ORAUX (dicloxacilline, céphalexine — équivalents français En officine: les « croûtes de l'enfant » = topique d'abord, nettoyage doux, pas d'antibio oral vendu sans avis; hygiène de contagion (serviette/linge dédiés, ongles courts, lavage des mains), lésion étendue/fiévreuse/œil atteint ou immunité fragile = orientation médicale; recouvre (sans doublonner) les doses PEDI mg/kg. clavulanique impétigo étendu/grave de l'enfant).",
+   "src": [
+    [
+     "American Family Physician",
+     "https://www.aafp.org/afp/2026/0200/impetigo"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie",
+   "n": 1,
+   "dt": "2025-03",
+   "des": "Ozénoxacine 1 % dans l'impétigo : la méta-analyse des ECR vs placebo et mupirocine",
+   "tag": "ozénoxacine · impétigo · méta-analyse · mupirocine",
+   "res": "SR/MA (PubMed, Embase, Cochrane Library, ClinicalTrials.gov ; modèle à effets aléatoires, hétérogénéité I²) : 4 ECR, 754 patients ; vs placebo : succès clinique RR 1,14 (IC95 1,04-1,26, I² = 0 %), échec clinique RR 0,54 (0,39-0,75), succès microbiologique RR 1,31 (1,05-1,58), échec microbiologique RR 0,31 (0,21-0,46) ; vs mupirocine : efficacité SIMILAIRE, estimations moins précises. Étiquettes : MA modeste (4 ECR), topique non disponible en France à ce jour. En officine : l'ozénoxacine n'ajoute rien au conseil de comptoir en France — la mupirocine reste la référence topique ; l'intérêt de cette MA = documenter que les topiques actuels restent efficaces ; ne pas survendre d'alternative « nouvelle génération ».",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/2077-0383/14/7/2157"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  }
+ ],
+ "recos": []
+}
