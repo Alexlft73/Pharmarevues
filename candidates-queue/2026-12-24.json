@@ -1,0 +1,151 @@
+{
+ "revues": [
+  {
+   "id": "24-1",
+   "ty": "Alerte",
+   "dom": "Pharmacovigilance",
+   "n": 3,
+   "dt": "2026-03",
+   "des": "Recommendations from the Clinical Toxicology Recommendations Collaborative on the administration of activated charcoal in acute oral overdose",
+   "tag": "charbon activé · intoxication aiguë · décontamination digestive",
+   "res": "Recommandations formelles par consensus (Clinical Toxicology 2026;64(6):419-475, DOI 10.1080/15563650.2025.2609807, PMID 41906697; fiche EPMC REST LUE fpd 2026-03-30 + abstract intégral avec RÉSULTATS LUS; snippet T&F VU « Published online: 30 Mar 2026, pages 419-475 »). Extraits repris : le Activated Charcoal in Clinical Toxicology Workgroup (créé par trois sociétés internationales de toxicologie clinique) a produit des recommandations sur l'administration du charbon activé pour la décontamination digestive et l'élimination renforcée; revue systématique, 43 poisons ou catégories de poisons évalués, consensus par méthode Delphi modifiée en 2 tours (RAND/UCLA). Résultats lus : AUCUN rôle du charbon dans les intoxications par arsenic, césium, cuivre, éthanol, méthanol, éthylène glycol, fer, plomb, lithium et metformine; charbon approprié après ingestion d'antiarythmiques, bêtabloquants, bupropion, inhibiteurs calciques, carbamazépine, digitaliques, chloroquine, cocaïne, colchicine, cyanure, dapsone, diphenhydramine, ibuprofène, isoniazide, lamotrigine, méthotrexate, opioïdes, insecticides organophosphorés, paracétamol, paraquat, phénobarbital, phénytoïne, salicylés, ISRS, sulfamides hypoglycémiants, théophylline, tricycliques, acide valproïque, venlafaxine, warfarine (liste non exhaustive, dite telle quelle); dose additionnelle appropriée pour 9 poisons à diffusion lente (carbamazépine, paracétamol, paraquat, phénobarbital, salicylés, thallium, théophylline, valproate, vérapamil); fenêtre ≤ 6 h post-ingestion pour de nombreux poisons, au-delà de 6 h seulement si absorption persistante suspectée (pharmacobézoar, formes à libération modifiée).",
+   "src": [
+    [
+     "Taylor & Francis Clinical Toxicology",
+     "https://www.tandfonline.com/doi/full/10.1080/15563650.2025.2609807"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41906697"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le charbon activé sert aux urgences, pour certaines intoxications seulement, et c'est le centre antipoison qui décide. Le charbon des cures « détox » n'élimine rien : ni les excès de fête, ni les métaux. En cas d'ingestion accidentelle ou de surdose de médicament : appelez le 15 tout de suite, ne faites rien boire."
+  },
+  {
+   "id": "24-2",
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 2,
+   "dt": "2024-11",
+   "des": "Effects of Arnica Phytotherapeutic and Homeopathic Formulations on Traumatic Injuries and Inflammatory Conditions: A Systematic Review",
+   "tag": "arnica · traumatisme · phytothérapie topique",
+   "res": "SR (Toma, Marrelli, Puticiu, Conforti, Statti; Plants 2024;13(21):3112, DOI 10.3390/plants13213112; PAGE MDPI OUVERTE ET LUE « Published: 4 November 2024 » + abstract intégral LU + fin d'abstract LUE « reporting both positive and negative outcomes, thus providing perspectives for future research »). Extraits repris : revue systématique des études sur les produits d'Arnica (formulations phytothérapiques ET homéopathiques) dans la douleur et les signes inflammatoires des traumatismes sportifs, interventions chirurgicales, arthrite et autres conditions inflammatoires; recherche Scopus, Web of Science, PubMed; 42 articles éligibles retenus (Arnica seule et mélanges d'extraits de plantes); seuls des manuscrits de revues « mainstream » inclus. Étude associée : A Systematic Review of Arnica montana in Postoperative Recovery Across Surgical Specialties (Cureus 2026, fpd 2026-08-04, PMID 42698408, PMC13541414; fiche EPMC REST LUE + abstract intégral LU; Cureus = journal mineur ÉTIQUETÉ) : supplément populaire pour limiter ecchymoses, œdème et gêne postopératoires, mais « evidence of its efficacy remains inconsistent across surgical specialties » (repris tel quel); recherche PRISMA sur PubMed, Embase, Cochrane, Trip, ClinicalTrials.gov au 13/06/2025.",
+   "src": [
+    [
+     "MDPI Plants",
+     "https://www.mdpi.com/2223-7747/13/21/3112"
+    ],
+    [
+     "Cureus",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541414/"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42698408"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le gel d'arnica sur un bleu, on ne peut pas dire que ça ne marche pas — mais les études se contredisent, alors ne comptez pas dessus comme sur un médicament éprouvé. Le froid juste après le choc et, si besoin, un antalgique simple restent la base. Sur une plaie ouverte : rien d'autre qu'un antiseptique adapté et un pansement."
+  },
+  {
+   "id": "24-3",
+   "ty": "Médicament",
+   "dom": "Pédiatrie officinale",
+   "n": 2,
+   "dt": "2026-03",
+   "des": "Efficacy and Safety of Oral Herbal Medicine Combined with Diosmectite for Pediatric Rotavirus Gastroenteritis: A Systematic Review and Meta-Analysis",
+   "tag": "smectite · diosmectite · gastro-entérite · rotavirus",
+   "res": "SR/MA (Healthcare, MDPI, 2026;14(6):711, DOI 10.3390/healthcare14060711; PAGE MDPI OUVERTE ET LUE « Published: 11 March 2026 » + abstract intégral avec RÉSULTATS LUS). Extraits repris : 12 bases de données jusqu'au 10/12/2025; ECR comparant phytothérapie orale (HM) + diosmectite vs diosmectite seule chez l'enfant avec gastro-entérite à rotavirus; 26 ECR, 2 876 enfants; vs diosmectite seule, l'association réduit la durée de diarrhée (SMD −1,31; IC95 % −1,63 à −0,99), augmente le taux d'efficacité globale (RR 1,25; 1,19-1,31), diminue les événements indésirables (RR 0,24; 0,06-0,92) et raccourcit l'hospitalisation (MD −1,53 j; −1,73 à −1,33); certitude des preuves MODÉRÉE à TRÈS FAIBLE (GRADE, reprise telle quelle); conclusion des auteurs : l'association « peut offrir une thérapie adjuvante potentielle », preuves plus robustes requises.",
+   "src": [
+    [
+     "MDPI Healthcare",
+     "https://www.mdpi.com/2227-9032/14/6/711"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/healthcare14060711"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "pour la diarrhée du petit, le plus important reste la réhydratation (SRO), à donner par petites quantités souvent. La smectite peut soulager en plus, elle ne remplace jamais le SRO. Et si la diarrhée dure, si l'enfant vomit tout ou est très abattu : il faut le faire voir rapidement."
+  },
+  {
+   "id": "24-4",
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-11",
+   "des": "An Update of Phytotherapeutic Advances of Marigold (Calendula officinalis L.) in Wound Healing",
+   "tag": "calendula · souci · cicatrisation",
+   "res": "Revue de la littérature (Plants, MDPI, 2025;14(22):3497, DOI 10.3390/plants14223497, PMID 41304647, PMC12656484; PAGE MDPI OUVERTE ET LUE + DOI lu sur la page + fiche EPMC REST LUE fpd 2025-11-16 + abstract intégral LU; revue narrative ÉTIQUETÉE). Extraits repris : consolidation et évaluation critique des données expérimentales et cliniques récentes (études publiées entre 2020 et 2025) sur le potentiel cicatrisant du souci, en régénération cutanée et gestion des plaies; pour chaque publication retenue : type de formulation, stratégie d'intervention, dosage et critères de résultat (taux de cicatrisation, prolifération cellulaire, marqueurs inflammatoires) résumés. Étude associée : Herbal Medicine for the Management of Wounds: A Systematic Review of Clinical Studies (Infectious Disorders Drug Targets 2025, PMID 39757623; fiche EPMC REST LUE fpd 2025-01-01 + abstract LU; snippet PubMed VU « 26 formulations, 45 espèces végétales distinctes, 35 aux attributs cicatrisants »; journal Bentham ÉTIQUETÉ) : SR PRISMA des formulations végétales à visée cicatrisante testées cliniquement, calendula parmi les espèces.",
+   "src": [
+    [
+     "MDPI Plants",
+     "https://www.mdpi.com/2223-7747/14/22/3497"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41304647"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39757623/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les crèmes au souci (calendula) sont douces et bien tolérées pour la peau saine ou irritée, mais on ne peut pas dire qu'elles font cicatriser mieux : les études sont encore trop dispersées. Sur une plaie, elles ne remplacent pas le nettoyage et le pansement. Et une plaie qui traîne ou qui s'infecte doit être vue par un soignant."
+  },
+  {
+   "id": "24-5",
+   "ty": "Officine",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-08",
+   "des": "Smartphone dependence and its influence on physical and mental health",
+   "tag": "smartphone · usage problématique · santé mentale",
+   "res": "Revue narrative (Frontiers in Psychiatry 2025, DOI 10.3389/fpsyt.2025.1281841, PMID 40904566; fiche EPMC REST LUE fpd 2025-08-19 + abstract intégral LU; page Frontiers OUVERTE (contenu JS non parsé, dit tel quel); revue narrative ÉTIQUETÉE). Extraits repris : les smartphones sont devenus partie intégrante de la vie d'un nombre croissant de personnes; l'usage excessif peut causer non seulement un inconfort physique mais aussi des sentiments de solitude, d'anxiété et de dépression; la revue fait le tour des effets négatifs de l'usage excessif sur la santé physique et mentale, et des mesures pour les contrer : contrôler son usage, renforcer l'auto-contrôle et pratiquer une activité physique.",
+   "src": [
+    [
+     "Frontiers in Psychiatry",
+     "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1281841/full"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40904566"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "trop de téléphone, c'est du sommeil en moins et parfois plus d'anxiété ou de solitude. Trois leviers simples qui marchent : fixer des limites d'usage, remettre le téléphone hors de la chambre le soir, et bouger. Si vous vous sentez déprimé ou trop seul, parlons-en : il existe des prises en charge, ce n'est pas « rien »."
+  },
+  {
+   "id": "24-6",
+   "ty": "Officine",
+   "dom": "Santé publique & Addictologie",
+   "n": 3,
+   "dt": "2024-02",
+   "des": "Barriers and facilitators experienced in delivering alcohol screening and brief interventions in community pharmacy: a qualitative evidence synthesis",
+   "tag": "alcool · dépistage · intervention brève · officine",
+   "res": "Synthèse qualitative de preuves (International Journal of Pharmacy Practice 2024;32(1):5-20, DOI 10.1093/ijpp/riad071, PMID 37936557; fiche EPMC REST LUE fpd 2024-02-01 + abstract intégral LU; snippet OUP VU « Volume 32, Issue 1, January 2024, Pages 5-20 »). Extraits repris : après la hausse des décès liés à l'alcool pendant la pandémie, l'officine est un cadre prometteur pour le dépistage et l'intervention brève (SBI); recherche systématique MEDLINE/EMBASE/CINAHL/PsycINFO (octobre 2021); 2 210 articles triés, 9 études incluses (7 Royaume-Uni, 2 Australie); synthèse par cadre COM-B : les barrières et facilitateurs couvrent TOUS les composants du modèle. Facilitateurs lus : communication non conflictuelle, intégration du SBI aux services existants de l'officine, légitimité du rôle du pharmacien. Barrières lues : multiplicité des sollicitations du personnel, manque d'expérience des outils de dépistage, crainte d'offenser le patient. Les auteurs proposent 5 éléments d'un SBI officinal via le Behavior Change Wheel pour lever les barrières identifiées; recherche officinale encore LIMITÉE vs autres cadres de soins (dit tel quel).",
+   "src": [
+    [
+     "Oxford Academic IJPP",
+     "https://academic.oup.com/ijpp/article/32/1/5/7344695"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37936557"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "parler de l'alcool sans juger, c'est possible et utile : les études montrent que ça marche mieux quand c'est amené naturellement, dans le cadre d'un conseil habituel. Si votre consommation vous questionne ou celle d'un proche, on peut en parler simplement, et il existe des repères et des aides gratuites (Alcool Info Service)."
+  }
+ ],
+ "recos": []
+}
