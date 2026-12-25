@@ -1,0 +1,155 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 1,
+   "dt": "2026-01",
+   "des": "Céphalée de tension chronique : la méta-analyse en réseau des prophylaxies médicamenteuses place l'amitriptyline en tête",
+   "tag": "céphalée de tension · prophylaxie · amitriptyline · méta-analyse en réseau",
+   "res": "SR/NMA bayésienne (reçu 04/11/2025, accepté 10/01/2026). Critère principal = jours de céphalées par mois. 35 ECR inc, dont 33 (88,6 %) sur la céphalée de tension CHRONIQUE, 24 ECR avec données exploitables; modèle bayésien à effets aléatoires. Amitriptyline 100 mg: réduction des jours de céphalées/mois vs placebo à 4 et 8 semaines (4 semaines: MD −6,59, 95 % CrI −11… [tronqué dans l'extrait: pas complété]). Étiquette: auteurs du Chengdu University of Traditional Chinese Medicine; cohérence des CrI",
+   "src": [
+    [
+     "tandfonline (page vue)",
+     "https://www.tandfonline.com/doi/abs/10.1080/07853890.2026.2616972"
+    ],
+    [
+     "PMC (snippet résultats)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12818289"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41548075/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "off": "« En officine: la céphalée de tension chronique est la céphalée la plus fréquente; si votre médecin a prescrit une prophylaxie (souvent de l'amitriptyline à faible dose), elle se prend tous les jours, pas « au moment de la crise »; par ailleurs, attention à la surconsommation d'antalgiques (risque de céphalée par abus de médicaments): plus de 10-15 jours d'antalgiques par semaine, il faut en parler. »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gastro-entérologie & Hépatologie",
+   "n": 1,
+   "dt": "2026-09",
+   "des": "SIBO (pullulation bactérienne de l'intestin grêle) : les recommandations diététiques mondiales restent hétérogènes",
+   "tag": "SIBO · pullulation bactérienne · recommandations diététiques · récidive",
+   "res": "Revue systématique. Documents publiés entre janvier 2016 et janvier 2026: 26 documents (guidelines, consensus, revues d'experts) analysés et comparés. Messages: l'antibiothérapie reste le socle du traitement MAIS taux de récidive élevé; les interventions diététiques sont de plus en plus utilisées en ADJUVANT; les recommandations internationales diététiques « remain heterogeneous and lack standardization ». Étiquette: équipe de diététique d'un institut de santé publique polonais; type Médicament vs Alimentation",
+   "src": [
+    [
+     "Frontiers (page ouverte et lue)",
+     "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1952995/full"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "à vérifier sur la page",
+   "off": "« En officine: le SIBO récidive souvent après l'antibiotique; aucun régime standardisé ne fait consensus — méfiance envers les régimes « anti-SIBO » restrictifs vendus en ligne; réintroduction progressive et suivi médical plutôt qu'exclusions prolongées. »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gynécologie & Ménopause",
+   "n": 3,
+   "dt": "2026-06",
+   "des": "Nausées et vomissements de la grossesse : vitamine B6 ± doxylamine en première intention (revue AFP)",
+   "tag": "nausées et vomissements de la grossesse · vitamine B6 · doxylamine · métoclopramide · ondansétron",
+   "res": "Revue clinique American Family Physician 2026;113(6):559-565 (auteur sans conflit déclaré « No relevant financial relationships »).; mesures conservatoires = gingembre, acupression P6, changements alimentaires (recommandations de guideline fondées sur des preuves limitées/faibles, dit tel quel); si inefficace ou intoléré → autres antihistaminiques ou antagonistes dopaminergiques; métoclopramide et ondansétron = 2e ligne pour symptômes persistants; corriger déshydratation et troubles ioniques (hospitalisation si prise orale impossible). n:3 assumé (revue rapide de première ligne).",
+   "src": [
+    [
+     "AFP (page ouverte et lue)",
+     "https://www.aafp.org/afp/2026/0600/nausea-vomiting-during-pregnancy"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "AFP (revue professionnelle, pas de sponsor)",
+   "off": "« En officine: les nausées de début de grossesse se traitent d'abord par la vitamine B6, éventuellement associée à la doxylamine (somnifère sans ordonnance); gingembre et prises fractionnées aident; si vomissements importants, perte de poids ou impossibilité de boire → consulter sans attendre, ne pas rester à l'automédication. »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 1,
+   "dt": "2025-07",
+   "des": "Douleurs post-zostériennes : la prégabaline domine la comparaison des médicaments (NMA, 38 essais)",
+   "tag": "douleur post-zostérienne · prégabaline · capsaïcine · hydromorphone · méta-analyse en réseau",
+   "res": "NMA. 38 ECR / 8 621 participants (essais 2001-2024). Résultats: prégabaline = probabilité de supériorité clinique la plus élevée (SUCRA 0,92); opioïdes = incidence d'effets indésirables la plus élevée (SUCRA 0,87); conclusion des auteurs: patchs de capsaïcine et hydromorphone significatifs sur le soulagement; biais: 9 essais (24 %) à haut risque, 15 (39 %) avec réserves, 14 (37 %) à faible risque (RoB 2.0) — dit tel quel. Distinct des lignes zona de la base (vaccins): ici le TRAITEMENT de la douleur installée.",
+   "src": [
+    [
+     "Frontiers (page ouverte et lue)",
+     "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1614587/full"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à lire sur la page",
+   "off": "« En officine: après un zona, la douleur qui persiste plus de 3 mois se traite par des médicaments spécifiques de la douleur nerveuse (prégabaline en tête) — les antalgiques ordinaires ne suffisent pas; c'est aussi la meilleure raison de se faire vacciner contre le zona après 50 ans. »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-04",
+   "des": "Engelures : prévention d'abord, nifédipine si nécessaire — la revue fondée sur les preuves (Int J Dermatol)",
+   "tag": "engelures · perniosis · nifédipine · phénomène de Raynaud · prévention",
+   "res": "Revue fondée sur les preuves., fondée sur études observationnelles, séries de cas et essais sur conditions voisines (phénomène de Raynaud); rôle de la toxine botulique « under investigation » (sans promesse); contexte (SR 2021 hors fenêtre, non candidate): nifédipine orale = 1re intention pharmacologique quand les mesures préventives seules ne suffisent pas. Pas de chiffre d'efficacité → rien inventé.",
+   "src": [
+    [
+     "Wiley (citation + extraits lus)",
+     "https://onlinelibrary.wiley.com/doi/10.1111/ijd.17812"
+    ],
+    [
+     "Crossref API (dates lues)",
+     "https://api.crossref.org/works/10.1111/ijd.17812"
+    ]
+   ],
+   "coi": "À vérifier",
+   "off": "« En officine: contre les engelures, la base reste le chaud et le sec — chaussettes et gants adaptés, séchage soigneux, pas de source de chaleur directe sur les lésions; si les lésions douloureuses récidivent chaque hiver, le médecin peut prescrire un vasodilatateur (nifédipine); attention aux engelures qui ne guérissent pas: faire examiner (cause secondaire possible). »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "ORL & stomatologie",
+   "n": 3,
+   "dt": "2025-04",
+   "des": "Maladie de Ménière : la scoping review des traitements confirme l'absence de gold standard",
+   "tag": "maladie de Ménière · vertige · traitement · preuves limitées",
+   "res": "Scoping review (European Archives of Oto-Rhino-Laryngology, DOI 10.1007/s00405-025-09329-5; Purpose). Messages: prise en charge de la MD unilatérale de l'adulte controversée, aucun gold standard établi; preuves LIMITÉES soutenant les traitements actuels, besoin d'essais contre placebo de haute qualité, avec stratification par biomarqueurs.",
+   "src": [
+    [
+     "Springer (Purpose vu)",
+     "https://link.springer.com/article/10.1007/s00405-025-09329-5"
+    ],
+    [
+     "PubMed (conclusion lue)",
+     "https://pubmed.ncbi.nlm.nih.gov/40204985/"
+    ],
+    [
+     "Crossref API (dates lues)",
+     "https://api.crossref.org/works/10.1007/s00405-025-09329-5"
+    ]
+   ],
+   "coi": "À vérifier",
+   "off": "« En officine: la maladie de Ménière provoque des crises de vertige avec bourdonnements d'oreille; les traitements (régime pauvre en sel, diurétiques, bétagistine…) reposent sur des preuves limitées — pas de complément « miracle », et en crise de vertige, ne pas conduire. »"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Infectiologie & Vaccins",
+   "n": 1,
+   "dt": "2025-11",
+   "des": "Trichomonase : 15 % de résistance au métronidazole dans le monde (SR/MA) — à l'officine, l'échec de traitement n'est pas rare",
+   "tag": "trichomonase · Trichomonas vaginalis · métronidazole · tinidazole · résistance 5-nitroimidazoles",
+   "res": "SR/MA. Résultats,8 % (IC 95 %: 7,8-26,2), I² = 94,87 % (hétérogénéité majeure, dite telle quelle). Message officinal: après échec d'un traitement bien conduit, ne pas répéter le même schéma en aveugle → orientation médicale (cultures + tests de sensibilité). Étiquette: journal Bentham = MINEUR; hétérogénéité I² > 90 %; garder ou recaler",
+   "src": [
+    [
+     "PubMed (résultats lus)",
+     "https://pubmed.ncbi.nlm.nih.gov/41185508/"
+    ],
+    [
+     "StatPearls (citation epub lue)",
+     "https://www.ncbi.nlm.nih.gov/books/NBK534826/"
+    ],
+    [
+     "Crossref API (dates lues)",
+     "https://api.crossref.org/works?query.title=Global%20Prevalence%20of%205-nitroimidazole%20Resistance%20in%20Trichomonas%20vaginalis&rows=2"
+    ]
+   ],
+   "coi": "À vérifier",
+   "off": "« En officine: la trichomonase se traite par métronidazole ou tinidazole; si les symptômes persistent après un traitement complet et bien pris (pas d'alcool sous nitroimidazoles !), ce n'est pas « dans la tête »: environ une infection sur sept dans le monde résiste au métronidazole → retourner voir le médecin pour un autre schéma. »"
+  }
+ ],
+ "recos": []
+}
