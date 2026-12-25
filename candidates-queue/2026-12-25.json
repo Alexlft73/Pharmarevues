@@ -1,0 +1,143 @@
+{
+ "revues": [
+  {
+   "id": "25-1",
+   "ty": "Alerte",
+   "dom": "Autorisations & Sécurité",
+   "n": 3,
+   "dt": "2025-05",
+   "des": "Independent Panel Evaluates Safety of Talc in Everyday Products to Protect Public Health",
+   "tag": "talc · amiante · cancer de l'ovaire · FDA",
+   "res": "Actualité réglementaire FDA (PAGE fda.gov OUVERTE ET LUE, roundtable du 20 mai 2025 lu sur la page, signée Monique Richards). Extraits repris : le commissaire FDA Martin A. Makary a mené une discussion ronde, première du genre, avec un panel indépendant d'experts scientifiques du monde entier pour évaluer la sécurité et la nécessité du talc comme additif dans les produits alimentaires, médicamenteux et cosmétiques; le talc se trouve dans des aliments (chewing-gums, bonbons), des cosmétiques et des médicaments; sous sa forme la plus pure il est généralement considéré comme sûr, MAIS il peut être contaminé par l'amiante, substance cancérogène connue; le panel a cité des décennies d'études épidémiologiques reliant l'utilisation du talc dans les cosmétiques à un risque accru de cancer de l'ovaire; il a aussi exploré les liens entre exposition prolongée et problèmes de santé au-delà du cancer (inflammation, maladies chroniques); l'Office of Human Food Inspectorate de la FDA inspecte les produits contenant du talc; l'événement était ouvert au public. Aucune conclusion réglementaire finale lue → ne pas survendre, c'est une évaluation en cours.",
+   "src": [
+    [
+     "FDA — Regulatory News",
+     "https://www.fda.gov/about-fda/regulatory-news-stories-and-features/independent-panel-evaluates-safety-talc-everyday-products-protect-public-health"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le talc pur n'est pas un poison, mais il peut être contaminé par l'amiante et la FDA cite un lien avec le cancer de l'ovaire pour les poudres cosmétiques. Pour un bébé ou si vous préférez éviter : il existe des poudres à l'amidon de maïs. Ne pas en mettre près du visage (à inhaler) ni sur une plaie."
+  },
+  {
+   "id": "25-2",
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 2,
+   "dt": "2025-04",
+   "des": "Safety of Petroleum-Based Emollients in Pediatric Atopic Dermatitis",
+   "tag": "pétrolatum · vaseline · émollient · dermatite atopique",
+   "res": "Revue (Ghali H, Krenitsky A, Albers SE; Clinical Pediatrics 2025, DOI 10.1177/00099228251331443, PMID 40170321; fiche EPMC REST LUE fpd 2025-04-01 + abstract intégral LU; fiche Crossref API LUE (Clinical Pediatrics, 2025-04) Extraits repris de l'abstract LU : la dermatite atopique (DA) est une maladie inflammatoire chronique qui altère sévèrement la qualité de vie; la prise en charge passe par le traitement des poussées, l'évitement des triggers et la préservation de l'homéostasie de la barrière cutanée par les émollients; les émollients à base de pétrolatum sont des agents occlusifs abordables qui préviennent la perte d'hydratation et créent une couche protectrice favorisant la cicatrisation; des craintes, souvent nées d'informations de sécurité circulant sur les réseaux sociaux et les applications mobiles d'évaluation de produits, entraînent une réticence croissante des parents à utiliser ces produits pour la DA de leur enfant; la revue consolide la littérature sur la sécurité des émollients pétrolatum et la compare aux informations des applis populaires de contrôle de sécurité.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1177/00099228251331443%22"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1177/00099228251331443"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "la vaseline est un soin de base abordable et sûr pour la peau sèche ou l'eczéma de l'enfant. Les applis et les réseaux sociaux la « rougissent », mais la littérature ne montre pas le danger qu'elles racontent. Appliquez-la généreusement après le bain, sur une peau encore humide."
+  },
+  {
+   "id": "25-3",
+   "ty": "Alerte",
+   "dom": "Pharmacovigilance",
+   "n": 2,
+   "dt": "2024-05",
+   "des": "Is Camphor the Future in Supporting Therapy for Skin Infections?",
+   "tag": "camphre · intoxication · convulsions · nourrisson",
+   "res": "Revue (Pharmaceuticals, MDPI, 2024;17(6):715, DOI 10.3390/ph17060715, PMID 38931382; PAGE MDPI OUVERTE ET LUE « Published: 31 May 2024 » + abstract intégral LU). Extraits repris : le camphre, cétone monoterpénique bicyclique, est présenté pour son potentiel de prévention des infections cutanées : propriétés anti-inflammatoires, antibactériennes, antifongiques, anti-acné, anesthésiantes et réchauffantes documentées; la revue couvre structure, propriétés physico-chimiques, obtention naturelle et par synthèse, métabolisme, interactions médicamenteuses et activité contre les bactéries et champignons impliqués dans les maladies de peau, y compris résistants. Revue de potentiel : PAS de données cliniques standardisées lues → ne pas survendre l'usage dermatologique. Étude associée : case report (BMC Pediatrics 2025;25:121, DOI 10.1186/s12887-025-05488-w, PMID 39979814, PMC11841334; fiche EPMC REST LUE fpd 2025-02-20 + abstract intégral LU; page BMC = échec réseau, dit tel quel) : nourrisson de 1 an admis à l'hôpital pédiatrique Dr. Hugo Mendoza (Saint-Domingue) après ingestion de comprimés de camphre (remède culturel), état post-critique après convulsions tonico-cloniques généralisées à domicile, nouvelles convulsions à l'hôpital, contrôle par diazépam IV, scanner cérébral sans anomalie significative, lévétiracétam et soins de support, surveillance en réanimation pédiatrique, évolution favorable; les auteurs soulignent que même de petites doses ingérées peuvent engager le pronostic vital chez l'enfant et appellent à penser intoxication au camphre devant des convulsions inexpliquées. Snippet UpToDate VU en recherche (≈ 9 000-11 000 expositions/an signalées aux centres antipoison US; source tertiaire, étiquetée telle quelle).",
+   "src": [
+    [
+     "MDPI Pharmaceuticals",
+     "https://www.mdpi.com/1424-8247/17/6/715"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1186/s12887-025-05488-w%22"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841334/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les pommades au camphre ne vont JAMAIS sur un bébé, ni près de sa bouche ou de son nez, et ne se mettent jamais dans la bouche : chez le petit, l'ingestion peut provoquer des convulsions. Si un enfant en avale : appelez le 15 tout de suite, même s'il a l'air normal. Chez l'adulte : OK sur le torse pour le rhume, pas sur le visage."
+  },
+  {
+   "id": "25-4",
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 2,
+   "dt": "2026-08",
+   "des": "Clay Therapy in Wound Care: A Scientific Review of Bentonite and Kaolinite Clays and Their Antimicrobial Potentials",
+   "tag": "argile · bentonite · kaolinite · plaies",
+   "res": "Revue (Journal of Integrative Dermatology, DOI 10.64550/joid.24e4zd41, ISSN 3143-0260; PAGE OUVERTE ET LUE « 17 Aug 2026 » + abstract intégral LU; Parga, Mendoza-Leon, Ganga; revue relue par Margaret Hammond et Peter Lio, lisible sur la page; JOURNAL NOUVEAU/MINEUR ÉTIQUETÉ). Extraits repris : les argiles minérales (bentonite, kaolinite) sont utilisées depuis des siècles par les communautés autochtones pour la cicatrisation et la gestion des infections; la recherche contemporaine valide de plus en plus ces pratiques : activité antimicrobienne à large spectre, notamment contre Staphylococcus aureus et Pseudomonas aeruginosa résistants aux antibiotiques; mécanismes : libération d'ions métalliques bioactifs (fer, cuivre, zinc), modulation du pH, adsorption des toxines, génération d'espèces réactives de l'oxygène.",
+   "src": [
+    [
+     "Journal of Integrative Dermatology",
+     "https://jintegrativederm.org/doi/10.64550/joid.24e4zd41"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "l'argile sur une plaie, non. Les études montrent des effets antimicrobiens en éprouvette, mais aucune étude clinique sérieuse ne valide l'usage sur une plaie, et la composition varie d'un produit à l'autre. Nettoyer, protéger avec un pansement, surveiller : c'est la base qui marche."
+  },
+  {
+   "id": "25-5",
+   "ty": "Officine",
+   "dom": "ORL & stomatologie",
+   "n": 2,
+   "dt": "2025-11",
+   "des": "Efficacy of different nasal irrigation treatments versus placebo in allergic rhinitis: a systematic review and network meta-analysis",
+   "tag": "lavage nasal · irrigation saline · rhinite allergique",
+   "res": "SR/NMA (Frontiers in Pharmacology, publié le 10 November 2025, volume 16, DOI 10.3389/fphar.2025.1670372, PROSPERO CRD 420251054166 LU sur la page; PAGE OUVERTE ET LUE + abstract intégral avec RÉSULTATS LUS; section Ethnopharmacology, auteurs chinois, 7 bases dont CNKI/CBM, recherche jusqu'au 29/03/2025, outil NIH, dit tel quel). Extraits repris : 23 études, 3 584 patients, rhinite allergique (RA); vs placebo, plusieurs agents d'irrigation nasale sont supérieurs sur les symptômes (TNSS) et la qualité de vie (RQLQ); hiérarchie SUCRA lue telle quelle : resvératrol le plus efficace sur les symptômes (MD −7,7; CrI95 % −14,0 à −1,1; SUCRA 92,08 %), budésonide également significatif (MD −5,6; −10,0 à −0,99; SUCRA 83,39 %); sur la qualité de vie : écorce de cannelle la mieux classée (MD −1,3; SUCRA 95,78 %), eau hydrogénée et fluticasone aussi significatives vs placebo. Les agents les mieux classés sont botaniques et hétérogènes (resvératrol, cannelle) : repris tels quels, PAS transposables au comptoir; le sérum physiologique simple reste le socle officinal, et la NMA ne le teste pas isolément. Étude associée : analyse de fragilité statistique des RCT d'irrigation nasale saline à gros volume dans la rhinosinusite (The Laryngoscope, DOI 10.1002/lary.70601, PMID 42053165; fiche EPMC REST LUE fpd 2026-04-29 + abstract intégral LU; recherche mai 1976-janvier 2026, PRISMA) : 8 RCT, 38 critères dichotomiques, 8 (21,1 %) statistiquement significatifs, indice de fragilité (FI) médian global 5 (fragilité quotient 0,062) → fragilité statistique modérée-à-élevée : un petit nombre d'inversions d'événements peut renverser les conclusions (repris tel quel = garde-fou anti-survente).",
+   "src": [
+    [
+     "Frontiers in Pharmacology",
+     "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1670372/full"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42053165"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "laver le nez au sérum physiologique ou à l'eau de mer, c'est simple, pas cher et bien toléré : ça dégage et ça hydrate la muqueuse, en plus des traitements, pas à la place. Utilisez une solution saline prête à l'emploi ou préparée selon la notice, et lavez/séchez bien le matériel entre deux usages."
+  },
+  {
+   "id": "25-6",
+   "ty": "Alerte",
+   "dom": "Santé publique & Addictologie",
+   "n": 2,
+   "dt": "2025-01",
+   "des": "An Update on Deaths in the United Kingdom from 'Poppers' (Alkyl Nitrites), with a Particular Focus on 'Swallowing' Fatalities",
+   "tag": "poppers · nitrites d'alkyle · décès · ingestion",
+   "res": "Étude de mortalité pour l'Advisory Council on the Misuse of Drugs (ACMD, conseil du gouvernement britannique) (Journal of Clinical Medicine, MDPI, 2025;14(2):427, DOI 10.3390/jcm14020427, PMID 39860433, PMC11765549; fiche EPMC REST LUE fpd 2025-01-10 + abstract intégral LU; reçue 2024-11-18, acceptée 2025-01-08, collection janvier 2025, lisible dans la fiche PMC). Extraits repris : les nitrites d'alkyle (« poppers ») sont une classe d'inhalants à usage récréatif depuis le milieu des années 1960 (effets « rush », euphorie); effets indésirables lus : tachycardie, céphalées migraineuses, malaises et vertiges, fibrillation ventriculaire; la mort peut survenir par inhalation OU ingestion; dans le cadre de sa mise à jour des conseils au gouvernement UK, l'ACMD a cherché une estimation précise des décès : données de bases de mortalité spécialisées collationnées et analysées (caractéristiques des décédés et des incidents fatals, mode d'utilisation, noms chimiques des nitrites); résultat lu : au moins 42 décès entre 1987 et 2018, avec attention particulière aux décès par INGESTION (le titre lui-même : « Swallowing Fatalities » — confusion flacon/comprimé). Étude associée : « Alkyl Nitrite (\"Poppers\") Exposures in the US » (JAMA Network Open, fpd 2025-07-01, PMID 40720127, DOI 10.1001/jamanetworkopen.2025.23408; fiche EPMC REST LUE (titre + auteurs Kerester, Bloom, Schwartz, Mercurio-Zappala, Palamar, Su).",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22poppers%22%20AND%20%22United%20Kingdom%22%20AND%20deaths"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765549/"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Alkyl%20Nitrite%20Poppers%20Exposures%20in%20the%20US%22"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les « poppers » s'utilisent uniquement en inhalation. En avaler peut tuer : c'est documenté. Et jamais en même temps qu'un médicament type Viagra ou Cialis : le mélange peut faire chuter la tension dangereusement. Gardez le flacon loin des enfants, et si l'usage devient envahissant, il existe des consultations pour en parler sans jugement."
+  }
+ ],
+ "recos": []
+}
