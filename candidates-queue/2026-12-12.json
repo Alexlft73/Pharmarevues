@@ -1,0 +1,123 @@
+{
+ "revues": [
+  {
+   "ty": "Officine",
+   "dom": "Diabète & Endocrinologie",
+   "n": 2,
+   "dt": "2025-03",
+   "des": "Pied diabétique : les soins cutanés du pied, chaîne peau sèche → fissure → ulcère",
+   "tag": "pied diabétique · soins cutanés · xérose · fissures · prévention ulcère",
+   "res": "Scoping review. Aim: la neuropathie autonome réduit la sudation plantaire → peau sèche → fissures → progression vers l'ulcère du pied diabétique; constat des auteurs: il n'existe PAS de guideline détaillée de soins cutanés du pied pour prévenir l'ulcère; la revue clarifie la littérature et propose des soins cutanés optimaux. Résultats détaillés non reproduits ici. En officine: le pied du diabétique = conseil de comptoir négligé: hydratation quotidienne des pieds secs (émollient, JAMAIS entre les orteils), pas de bain prolongé, pas de cors à couper soi-même, chaussures adaptées, inspection régulière (miroir si besoin); orienter toute fissure profonde ou plaie torpide vers médecin/ podologue. Cette revue explicite la chaîne peau sèche → fissure → ulcère que le comptoir peut interrompre.",
+   "src": [
+    [
+     "Diabetology International",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209484/"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Diabète & Endocrinologie",
+   "n": 2,
+   "dt": "2026-03",
+   "des": "Diabète induit par les corticoïdes (GIDM) : le repérage iatrogénique de comptoir",
+   "tag": "diabète induit par les corticoïdes · GIDM · iatrogénie · repérage officinal",
+   "res": "Revue narrative. Mécanismes: gluconéogenèse augmentée, sensibilité à l'insuline réduite, fonction β-cellulaire altérée, adipokines et signal hypothalamique; les corticoïdes ORAUX portent le risque le plus élevé, MAIS les injections intra-articulaires et intramusculaires peuvent aussi provoquer une dysglycémie; facteurs de risque: âge, IMC/adiposité centrale, hypertriglycéridémie, antécédents familiaux de diabète, dose et durée des GC (en rhumatologie: > 10 mg/j prednisone-équivalent et durées prolongées), activité de la maladie; incidence du GIDM 15-52 % hors maladies auto-immunes, 10-26 % dans le lupus; l'hydroxychloroquine semble protectrice. En officine: patient sous corticoïdes (oral OU injection intra-articulaire récente): signaler les signes de glycémie élevée (soif, urines abondantes, fatigue, flou visuel), rappeler que le risque monte avec dose et durée, ne JAMAIS arrêter un corticoïde soi-même; le pharmacien voit les ordonnances répétées de corticoïdes: c'est un repérage iatrogénique de comptoir.",
+   "src": [
+    [
+     "Rheumatology International",
+     "https://link.springer.com/article/10.1007/s00296-026-06099-z"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à vérifier (section Funding non extraite)"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Allergologie",
+   "n": 2,
+   "dt": "2025-10",
+   "des": "Dermatite de contact allergique : la réaction rapide des réexpositions, à distinguer du test allergique",
+   "tag": "dermatite de contact allergique · eczéma de contact · nickel · réactions rapides",
+   "res": "Revue (Université de Copenhague, LEO Foundation Skin Immunology Research Center + Université de Zurich). La DAC = hypersensibilité retardée (type IV) médiée par les T cellules spécifiques d'allergènes, pic 48-72 h; MAIS dans la vie réelle et certains contextes professionnels, l'allergique fait souvent des réactions RAPIDES (érythème prurigineux, œdème, vésicules en quelques heures) aux seuls sites déjà exposés — à distinguer de la réaction retardée vue au patch test (insight central); la revue résume l'immunopathologie des réactions rapides vs retardées et les opportunités thérapeutiques (modulation des cytokines, des T cellules…) avec leurs limites actuelles. En officine: l'eczéma de contact (nickel, parfums, conservateurs, produits d'entretien, henné noir) est un motif récurrent du comptoir: une réaction en quelques heures après ré-exposition ne veut pas dire « allergie qui change »; conseils = éviter l'allergène identifié (identification = patch test médical), dermocorticoïde court sur les poussées, jamais en continu; orienter vers allergologue/dermato si récidives sans cause; méfiance envers les crèmes « apaisantes » parfumées sur peau lésée.",
+   "src": [
+    [
+     "J Clin Med",
+     "https://www.mdpi.com/2077-0383/14/20/7175"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "issue de l'industrie pharmaceutique) · fin :"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Obésité & Métabolisme",
+   "n": 1,
+   "dt": "2025-02",
+   "des": "Obésité de l'adolescent : la NMA des pharmacothérapies place sémaglutide et phentermine/topiramate en tête",
+   "tag": "obésité de l'adolescent · pharmacothérapies · sémaglutide · phentermine · NMA",
+   "res": "SR/NMA (recherche jusqu'au 03/01/2024; 30 articles, 3 822 participants). Phentermine/ topiramate et sémaglutide dominent: PHEN/TPM supérieure à exénatide, liraglutide, metformine, fluoxétine, topiramate, orlistat et sibutramine sur l'IMC (MD −10,29 à −1,28); sémaglutide supérieure aux autres AOM (MD −8,28 à −1,24), y compris vs exénatide sur le % de variation d'IMC (MD −12,43, IC 95 % −23,95 à −0,30); certitude des preuves de très faible à modérée (dite telle quelle = anti-survente). Étiquettes: phentermine/topiramate NON commercialisée en France, sibutramine retirée, orlistat pédiatrique = cadre strict; en France la prise en charge reste médicale et spécialisée. En officine: aucun de ces médicaments n'est un produit de comptoir; face aux parents demandant un « traitement » pour un adolescent en surpoids: pas d'automédication, pas de compléments « brûle-graisse », orientation vers le médecin ou une consultation spécialisée; la base de preuve existe mais reste de certitude faible à modérée et les molécules leaders ne sont pas disponibles en France.",
+   "src": [
+    [
+     "PLOS ONE",
+     "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0314787"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à vérifier"
+  },
+  {
+   "ty": "Alimentation",
+   "dom": "Obésité & Métabolisme",
+   "n": 3,
+   "dt": "2026-10",
+   "des": "Obésité de l'adolescent : le socle reste le traitement familial multicomposant (revue narrative)",
+   "tag": "obésité de l'adolescent · traitement familial multicomposant · comportemental",
+   "res": "Revue narrative (Université de Turin, littérature 2010 → août 2026). Le traitement comportemental multicomposant intensif FAMILIAL reste le socle le mieux soutenu par les preuves; comorbidités psychiatriques hétérogènes: alimentation avec perte de contrôle, symptômes émotionnels, TDAH et difficultés des fonctions exécutives peuvent altérer l'engagement — un TDAH non traité est associé à une réponse d'IMC plus lente; les résultats psychologiques sont peu évalués dans les essais. Angle COMPLÉMENTAIRE de la n°4 (mode de vie/famille vs pharmacologie): PAIRE En officine: l'obésité de l'adolescent est une maladie chronique FAMILIALE: le « régime » solo ne marche pas, c'est l'accompagnement familial multicomposant qui est soutenu; repérer les signes d'alimentation compulsive ou de TDAH non traité qui freinent la prise en charge; jamais de commentaire sur le poids au comptoir — orienter.",
+   "src": [
+    [
+     "Nutrients",
+     "https://www.mdpi.com/2072-6643/18/20/3449"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à vérifier"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Santé publique & Addictologie",
+   "n": 1,
+   "dt": "2025-11",
+   "des": "Arrêter le vapotage : la revue Cochrane vivante tranche (varénicline possible, SMS chez les jeunes)",
+   "tag": "vapotage · arrêt du vapotage · varénicline · Cochrane vivante · SMS",
+   "res": "Revue systématique VIVANTE (recherche jusqu'au 01/07/2025, mises à jour mensuelles prévues). Varénicline: PEUT aider à arrêter le vapotage (certitude FAIBLE, dite telle quelle); interventions par SMS: RR 1,32 (IC 95 % 1,19-1,47; 2 ECR, 4 091 participants, 13-24 ans spécifiquement, certitude faible) = le seul signal comportemental clair, chez les jeunes; NRT combinée et cytisine = INCONCLUSIFS (données insuffisantes, dit tel quel); réduction programmée du vapotage: 1 seul ECR de 17 participants, rien de concluant; EI graves: aucun signal (0 événement dans la plupart des études), mais données insuffisantes pour conclure; effet sur le tabagisme combustible = très incertain. Financement: Cancer Research UK + NIHR (public/charité). En officine: de plus en plus de jeunes (et de parents) demandent comment arrêter le vapotage: la varénicline existe sur prescription (comme pour le tabac), les programmes SMS ont un signal chez les 13-24 ans; l'essentiel = ne pas basculer vers le tabac fumé (données très incertaines, à suivre); revue VIVANTE → re-vérifier avant tout conseil ferme.",
+   "src": [
+    [
+     "Cochrane Library",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645533/"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "public/charité"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Urologie & santé masculine",
+   "n": 2,
+   "dt": "2025-03",
+   "des": "Cystites récidivantes de la femme : l'algorithme global de prévention, enfin une revue d'ensemble",
+   "tag": "cystites récidivantes · prévention · canneberge · méthénamine · œstrogènes",
+   "res": "Revue de la littérature (Microbiology Research 2025;16(3):66, recherche décembre 2024, 27 articles retenus). Mesures comportementales : hygiène génitale correcte, ne pas repousser miction/défécation, uriner après les rapports, boire 1,5-2 L d'eau/jour ; la canneberge réduit le risque d'IU symptomatiques confirmées par culture chez les femmes avec cystites récidivantes ; la méthénamine hippurate = alternative aux antibiotiques ; les œstrogènes réduisent les récidives ; D-mannose, probiotiques et vaccins cités parmi les mesures générales. En officine : la femme aux cystites à répétition = motif récurrent du comptoir : hydratation 1,5-2 L/j, miction post-coïtale, ne pas se retenir ; canneberge/méthénamine = à discuter avec le médecin (la méthénamine n'est pas de l'automédication) ; orienter en urgence si fièvre/douleur lombaire (pyélonéphrite).",
+   "src": [
+    [
+     "Microbiology Research",
+     "https://www.mdpi.com/2036-7481/16/3/66"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "à vérifier"
+  }
+ ],
+ "recos": []
+}
