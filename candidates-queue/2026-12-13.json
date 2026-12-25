@@ -1,0 +1,142 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-11",
+   "des": "Dermatite péri-orificielle : enfin une revue de référence, et zéro traitement approuvé",
+   "tag": "dermatite péri-orificielle · périorale · zéro traitement approuvé",
+   "res": "Revue: la dermatite péri-orificielle est une dermatite faciale papulo-pustuleuse CHRONIQUE, fréquente en pratique, avec un retentissement significatif sur la qualité de vie; étiologie incomplètement comprise (facteurs déclenchants, dysfonction de la barrière cutanée, inflammation, microbiome); la revue détaille les critères diagnostiques et les mimiques cliniques à distinguer; AUCUNE thérapie n'est spécifiquement approuvée par la FDA (tout est hors AMM); traitement = soins de peau (skincare), topiques et systémiques. En officine: les boutons rouges qui reviennent autour de la bouche ou du nez chez une utilisatrice de crèmes = motif de comptoir classique: le message n°1 = arrêter les dermocorticoïdes faciaux et les produits occlusifs/agressifs (facteurs déclenchants); aucune « crème miracle » à vendre: aucune spécialité approuvée spécifiquement pour cette indication, les topiques/systémiques se décident sur avis dermatologique; distinguer de l'acné et de la rosacée avant tout conseil.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41197738&resultType=core&format=json"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41197738/"
+    ],
+    [
+     "ScienceDirect",
+     "https://www.sciencedirect.com/science/article/abs/pii/S019096222503138X"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "ORL & stomatologie",
+   "n": 3,
+   "dt": "2025-08",
+   "des": "Lichen plan oral : la revue qui chiffre le risque de transformation et remet la surveillance au centre",
+   "tag": "lichen plan oral · surveillance · risque de transformation maligne",
+   "res": "Revue narrative: le lichen plan oral (OLP) est un trouble inflammatoire chronique T-médié (CD4+/CD8+) classé « oral potentially malignant disorder » (OPMD) en raison d'un risque de progression vers le carcinome épidermoïde oral jusqu'à 5 %; nature multifactorielle (génétique, infections, dysrégulation immunitaire, allergènes, stress, maladies auto-immunes, médicaments); corticoïdes topiques = thérapie de 1re ligne; suivi régulier et intervention précoce indispensables vu le potentiel malin; thérapies émergentes « prometteuses » citées SANS détail. En officine: des lésions blanches réticulées ou des érosions douloureuses de la bouche qui traînent = pas « une aphte qui dure »: à montrer à un dentiste/médecin, d'autant que le lichen plan oral justifie un suivi régulier (lésion précancéreuse potentielle); éviter le tabac/alcool et les facteurs irritatifs locaux; les corticoïdes topiques restent le socle, sur prescription. Étiquette: journal de tête et cou (Head & Neck, oncologie) pour une revue stomatologique — à noter dans l'entrée.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40854011&resultType=core&format=json"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40854011/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gynécologie & Ménopause",
+   "n": 3,
+   "dt": "2024-08",
+   "des": "Mastite lactationnelle : le paradigme change, l'attente conservatrice d'abord",
+   "tag": "mastite lactationnelle · attente conservatrice · allaitement",
+   "res": "Revue rapide d'éléments probants: la mastite représente un SPECTRUM de conditions inflammatoires; la mastite lactationnelle est la plus fréquente (incidence ~10 % aux États-Unis), typiquement dans les 3 premiers mois post-partum; diagnostic CLINIQUE (fièvre, malaise, sensibilité focale, érythème/hyperpigmentation) sans bilan biologique ni imagerie; culture de lait à considérer pour guider les antibiotiques; échographie pour chercher un abcès si immunodépression, aggravation ou récidives; la plupart des cas relèvent de l'INFLAMMATION et non d'une vraie infection → un essai de 1 à 2 jours de mesures conservatrices (AINS, glace, tétée directe du nourrisson au sein, limiter le pompage) est souvent suffisant; si pas d'amélioration → antibiotiques à spectre étroit. Éditorial associé. En officine: sein douloureux + fièvre chez une femme qui allaite = motif de comptoir: continuer à allaiter (la mastite bactérienne n'est PAS une contre-indication), AINS + glace + repos, et ne pas se précipiter sur les antibiotiques (1-2 jours conservateurs d'abord); si aucun mieux en 24-48 h, fièvre tenace ou masse suspecte → avis médical (abcès à éliminer); vérifier la prise au sein et limiter le pompage.",
+   "src": [
+    [
+     "AFP",
+     "https://www.aafp.org/pubs/afp/issues/2024/0800/mastitis.html"
+    ],
+    [
+     "AFP",
+     "https://www.aafp.org/afp/2024/0800/mastitis.pdf"
+    ]
+   ],
+   "coi": "À vérifier"
+  },
+  {
+   "ty": "Officine",
+   "dom": "Santé publique",
+   "n": 1,
+   "dt": "2025-03",
+   "des": "Solitude : ce qui marche vraiment, enfin chiffré (101 interventions)",
+   "tag": "solitude · isolement social · interventions · santé publique",
+   "res": "Revue systématique rapide avec méta-analyses: 95 études / 101 interventions, MA à effets aléatoires (SMD pré-post): les interventions PSYCHOLOGIQUES ont le plus grand effet (n=23: SMD −0,79 [IC 95 % −1,19 à −0,38]), puis les interventions fondées sur l'INTERACTION SOCIALE (n=23: −0,50 [−0,78 à −0,17]), puis le soutien social (n=46: −0,34 [−0,45 à −0,22]), enfin les interventions multi-thèmes (n=9); les auteurs soulignent les lacunes méthodologiques (peu de designs randomisés) et appellent à prioriser les stratégies psychologiques et de lien social. En officine: la solitude = déterminant de santé documenté, pas un « état d'âme »; ce qui marche le mieux = les approches psychologiques structurées et les vraies interactions sociales, pas seulement « proposer un groupe »; le pharmacien voit les personnes isolées aux renouvellements (veuves, retraités récents, patients sans accompagnant): repérer et orienter vers les dispositifs de lien social et vers une aide psychologique quand la solitude s'installe.",
+   "src": [
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1057/s41271-025-00561-1"
+    ],
+    [
+     "Dépôt LSHTM Research Online",
+     "https://researchonline.lshtm.ac.uk/id/eprint/4676999/"
+    ],
+    [
+     "Springer Nature",
+     "https://link.springer.com/article/10.1057/s41271-025-00561-1"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "funder UK DCMS"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-01",
+   "des": "Cauchemars de l'adulte : le consensus d'experts standardise la TCC des cauchemars",
+   "tag": "cauchemars de l'adulte · TCC · imagery rehearsal therapy · consensus",
+   "res": "Consensus d'experts: la TCC des cauchemars (CBT-N) est soutenue par la recherche mais la nomenclature non standardisée des composants crée de la confusion → un panel d'experts a passé en revue les manuels de traitement testés en ECR et émet des recommandations de mise en œuvre standardisée: durée de séance, entraînement à la relaxation, contrôle du stimu, entraînement à l'efficacité du sommeil, hygiène du sommeil, exposition au cauchemar, rescripting (réécriture) du cauchemar, répétition d'imagerie du rêve réécrit; but = un manuel de traitement consensuel pour disséminer la TCC-N. En officine: des cauchemars fréquents (plusieurs par semaine, réveils en sursaut, retentissement diurne) = un trouble qui se TRAITE (TCC spécifique avec réécriture du cauchemar), pas seulement « le stress »; le pharmacien voit ces patients aux demandes de somnifères: écouter, repérer les contextes, rappeler qu'une TCC ciblée existe et vaut mieux qu'une benzodiazépine au long cours; pas de médicament des cauchemars à survendre.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39815631&resultType=core&format=json"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1080/15402002.2024.2437634"
+    ],
+    [
+     "tandfonline",
+     "https://www.tandfonline.com/doi/full/10.1080/15402002.2024.2437634"
+    ]
+   ],
+   "coi": "À vérifier"
+  }
+ ],
+ "recos": [
+  {
+   "spe": "Urologie & santé masculine",
+   "org": "AUA/SUFU (American Urological Association + SUFU)",
+   "dt": "2025-02",
+   "titre": "Hématurie microscopique : la guideline AUA/SUFU actualisée en 2025",
+   "res": "Guideline (mise à jour 2025 de la guideline AUA/SUFU initialement publiée en 2020): l'hématurie = un des diagnostics urologiques les plus fréquents, estimée à plus de 20 % des évaluations urologiques; les patients avec hématurie microscopique forment une population hétérogène avec un large spectre de risque de malignité génito-urinaire; les caractéristiques propres au patient modifient le risque → base de la stratification de risque; pour l'hématurie macroscopique, les experts convergent: cystoscopie + imagerie des voies supérieures + cytologie urinaire. Le détail des recommandations 2025 (niveaux de risque, intensité d'évaluation) n'a PAS été lisible cette nuit → AUCUNE recommandation précise inventée,org/auajournals.org. En officine: du sang visible dans les urines = jamais banal, consultation obligatoire (bilan complet); une bandelette positive sans cause évidente (règles, effort intense, infection urinaire en cours) = à faire évaluer, l'intensité du bilan dépend de la stratification (tabac, âge); ne pas rassurer à tort un fumeur.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1097/JU.0000000000004490%22&resultType=lite&format=json"
+    ],
+    [
+     "LWW / Journal of Urology",
+     "https://journals.lww.com/auajuro/abstract/10.1097/ju.0000000000004490~updates-to-microhematuria-auasufu-guideline-2025"
+    ],
+    [
+     "AUA",
+     "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria"
+    ]
+   ],
+   "coi": "À vérifier"
+  }
+ ]
+}
