@@ -1,0 +1,171 @@
+{
+ "revues": [
+  {
+   "id": "22-1",
+   "ty": "Médicament",
+   "dom": "Tabacologie",
+   "n": 2,
+   "dt": "2026-11",
+   "des": "Efficacy and Safety of Pharmacotherapy for Smoking Cessation During Pregnancy: Systematic Review and Practice Recommendations",
+   "tag": "tabac · grossesse · pharmacothérapie du sevrage",
+   "res": "Revue systématique (Healthcare, MDPI, 2026;14(22):3941, PMID 43089249, DOI 10.3390/healthcare14223941; PAGE MDPI OUVERTE ET LUE « Published: 17 November 2026 » + abstract intégral AVEC RÉSULTATS LUS). Extraits repris : le tabagisme pendant la grossesse touche ~5 % des personnes enceintes; les interventions comportementales = traitement de première ligne; la SR évalue NRT, bupropion et varénicline sur 12 études (10 ECR + 2 cohortes, 5 083 participantes enceintes) : arrêt avec la NRT modeste et incohérent entre études, certaines rapportant une gestation plus longue et un poids de naissance plus élevé; le bupropion n'améliore pas significativement l'arrêt vs placebo; preuves sur la varénicline limitées, sans bénéfice d'arrêt; aucun effet fœtal ou néonatal indésirable significatif identifié pour les trois molécules dans les études incluses. Étude associée : scoping review bupropion et arrêt du tabac pendant la grossesse (Cureus 2026;18(10):e118111, PMID 42899303, fpd 2026-10-18; Cureus = journal mineur ÉTIQUETÉ; le conseil comportemental reste en première ligne, la pharmacothérapie à considérer si le conseil seul suffit pas — concordant).",
+   "src": [
+    [
+     "MDPI Healthcare",
+     "https://www.mdpi.com/2227-9032/14/22/3941"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/43089249/"
+    ],
+    [
+     "Cureus",
+     "https://pubmed.ncbi.nlm.nih.gov/42899303/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "arrêter de fumer pendant la grossesse, c'est d'abord un accompagnement (consultations, suivi). Les patchs de nicotine sont l'option médicamenteuse la plus étudiée : bénéfice modeste, sans danger retrouvé pour le bébé dans les études. D'autres médicaments n'ont pas fait la preuve d'une aide dans ce cas précis. On en parle ensemble et avec votre sage-femme ou médecin, sans culpabiliser."
+  },
+  {
+   "id": "22-2",
+   "ty": "Médicament",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 2,
+   "dt": "2026-07",
+   "des": "Efficacy and safety of pharmacological interventions for the treatment of cocaine use disorder: a systematic review and network meta-analysis",
+   "tag": "cocaïne · trouble de l'usage · pharmacothérapies",
+   "res": "SR/NMA (Paterson et al., Addiction 2026;121(11):2897-2958, PMID 42483790, DOI 10.1111/add.70486; Crossref API LUE : online 2026-07-22 + print 2026-11; fiche EPMC REST LUE : fpd 2026-07-22 + abstract intégral LU; conclusion PubMed VUE). Extraits repris : 218 rapports de 163 études (14 871 participants), 89 médicaments uniques groupés en 8 catégories (agonistes/substitution, antidépresseurs et sérotoninergiques, modulateurs du glutamate, anticonvulsivants/GABAergiques, antagonistes, agonistes et antagonistes opioïdes, combinaisons, autres); la plupart des études à risque de biais élevé ou incertain, preuves très faible certitude interprétées avec prudence; AUCUN type de traitement n'a montré d'effets bénéfiques constants sur les critères d'efficacité (abstinence continue, abstinence ponctuelle, abandon, événements indésirables graves); « no convincing evidence for the effectiveness of any pharmacological treatments for cocaine use disorder » (conclusion des auteurs, reprise telle quelle); aucun médicament licencié pour ce trouble.",
+   "src": [
+    [
+     "Wiley Addiction",
+     "https://onlinelibrary.wiley.com/doi/10.1111/add.70486"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42483790/"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1111/add.70486"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "il n'existe pas aujourd'hui de médicament qui traite la dépendance à la cocaïne — c'est la plus grande synthèse d'essais qui le dit. Ce qui aide, c'est un accompagnement spécialisé (consultations addictologie, psychothérapie). Si vous voulez réduire ou arrêter, on vous oriente, et c'est un vrai parcours de soins, pas une honte."
+  },
+  {
+   "id": "22-3",
+   "ty": "Officine",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 3,
+   "dt": "2025-01",
+   "des": "Mind the G(ap): bridging prevention needs and approaches for GHB/GBL users and their social environment",
+   "tag": "GHB · GBL · chemsex · réduction des risques",
+   "res": "Étude mixte longitudinale à deux vagues (Bendau et al., Harm Reduction Journal 2025;22:5, PMID 39794781, DOI 10.1186/s12954-025-01152-9; Crossref API LUE : online 2025-01-10 + funder « Medical Scientist Program of the Charité – Universitätsmedizin Berlin » (public) LU; fiche EPMC REST LUE : fpd 2025-01-10 + abstract intégral LU; protocole pré-enregistré DRKS00030608 le 28/10/2022 LU). Extraits repris : le GHB et ses précurseurs GBL et 1,4-butanediol = préoccupation croissante pour l'usage récréatif et les hauts risques associés (overdose, dépendance, syndromes de sevrage engageant le pronostic vital); échantillon de convenance adulte N = 2 196 (n = 240 au suivi), scène nightlife berlinoise, utilisateurs ET leur entourage non-utilisateur; résultats : éducation, stratégies de réduction des risques et offres d'aide spécialisée bienvenues des deux côtés, approches restrictives mal perçues, surtout chez les gros consommateurs; beaucoup souhaitent réduire leur consommation (santé, risques immédiats, dépendance) MAIS peu ont déjà accédé à des services de prévention ou de soins; conclusion des auteurs : stratégies intégratives de prévention et de traitement, réduction des risques priorisée sur les restrictions.",
+   "src": [
+    [
+     "Harm Reduction Journal",
+     "https://harmreductionjournal.biomedcentral.com/articles/10.1186/s12954-025-01152-9"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39794781/"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1186/s12954-025-01152-9"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le G (« GHB ») est un produit festif à la frontière très mince entre la dose et l'overdose. Jamais avec l'alcool, jamais seul, et un sommeil profond qui ne se réveille pas = appeler le 15. Si vous voulez réduire ou arrêter, le sevrage se fait accompagné médicalement, jamais seul — on vous oriente."
+  },
+  {
+   "id": "22-4",
+   "ty": "Alerte",
+   "dom": "Pharmacovigilance",
+   "n": 3,
+   "dt": "2025-05",
+   "des": "Nitazenes: review of comparative pharmacology and antagonist action",
+   "tag": "nitazènes · opioïdes de synthèse · naloxone",
+   "res": "Revue (Clinical Toxicology 2025;63(6):393-406, PMID 40422647, DOI 10.1080/15563650.2025.2504133; Crossref API LUE : online 2025-05-27 + print 2025-06-03 + funders publics norvégiens (Haukeland/Oslo University Hospital, NTNU) LUS; fiche EPMC REST LUE : fpd 2025-05-27 + abstract intégral LU; snippet PubMed LU : « While naloxone is effective in reversing nitazene poisoning… »). Extraits repris : les nitazènes = classe d'opioïdes de synthèse puissants émergents sur les marchés illicites, identifiés en combinaison avec d'autres opioïdes dans des intoxications et décès; développés dans les années 1950 puis abandonnés pour leur haute toxicité et leur index thérapeutique défavorable; certaines molécules dépassent la puissance du fentanyl; la revue synthétise pharmacologie, toxicité et action antagoniste, notamment la réponse à la naloxone — la naloxone reste efficace pour réverser l'intoxication aux nitazènes (snippet PubMed, repris tel quel). Étude associée : « The emergence of nitazenes: a new chapter in the synthetic opioid crisis » (Archives of Toxicology 2025, DOI 10.1007/s00204-025-04102-3; Crossref API LUE : online 2025-06-09 + print 2025-10).",
+   "src": [
+    [
+     "Taylor & Francis Clinical Toxicology",
+     "https://www.tandfonline.com/doi/full/10.1080/15563650.2025.2504133"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40422647/"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1080/15563650.2025.2504133"
+    ],
+    [
+     "Springer Archives of Toxicology",
+     "https://link.springer.com/article/10.1007/s00204-025-04102-3"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "de nouveaux opioïdes de synthèse, plus puissants que le fentanyl, circulent dans des produits illicites sans que leur acheteur le sache. En cas d'overdose : naloxone immédiatement (elle fonctionne aussi sur ces produits) et le 15. Si vous avez de la naloxone à la maison, vérifiez sa date — et n'hésitez pas à nous demander comment l'utiliser."
+  },
+  {
+   "id": "22-5",
+   "ty": "Alerte",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 3,
+   "dt": "2024-08",
+   "des": "Phenibut: A drug with one too many \"buts\"",
+   "tag": "phénibut · sevrage · toxicité",
+   "res": "Revue (Gurley et al., Basic & Clinical Pharmacology & Toxicology 2024, DOI 10.1111/bcpt.14075; Crossref API LUE : online 2024-08-28 + print 2024-10; fiche EPMC REST LUE : abstract intégral LU). Extraits repris : dérivé GABAergique actif sur les récepteurs GABA-B, GABA-A et β-phényléthylamine, développé en URSS comme anxiolytique pour le personnel militaire; depuis une décennie, vendu en ligne en Europe et aux USA pour des propriétés « nootropiques » alléguées; la littérature documente des effets indésirables d'intoxication, de sevrage et d'addiction, certains engageant le pronostic vital (hospitalisations, interventions thérapeutiques); la prise en charge compliquée par le manque de connaissance de sa toxicologie; co-consommation fréquente avec d'autres substances; le contrôle du marketing en ligne semblant illusoire aux auteurs, ceux-ci appellent à l'ajout du phénibut aux listes de substances contrôlées. Étude associée : « A Systematic Review of Phenibut Withdrawals » (Cureus 2024;16(9):e68775, PMID 39376891, fpd 2024-09-06; Cureus = journal mineur ÉTIQUETÉ, SR concordante sur les sevrages).",
+   "src": [
+    [
+     "Wiley BCPT",
+     "https://onlinelibrary.wiley.com/doi/10.1111/bcpt.14075"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1111/bcpt.14075"
+    ],
+    [
+     "Cureus",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456982/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le phénibut vendu sur internet comme « calmant naturel » n'est pas un médicament autorisé en France. Pris régulièrement, il crée une dépendance et son arrêt brutal peut être dangereux. Si vous en prenez, parlez-en avant d'arrêter : l'arrêt se fait accompagné, jamais seul."
+  },
+  {
+   "id": "22-6",
+   "ty": "Officine",
+   "dom": "Santé publique & Addictologie",
+   "n": 3,
+   "dt": "2025-11",
+   "des": "Das Cannabinoid Hyperemesis Syndrom: Ein Scoping Review (Cannabinoid Hyperemesis Syndrome: A Scoping Review)",
+   "tag": "hyperémèse cannabinique · CHS · abstinence",
+   "res": "Scoping review (Fortschritte der Neurologie · Psychiatrie, online 2025-11-12, PMID 41224199, DOI 10.1055/a-2704-5465; Crossref API LUE : online 2025-11-12; fiche EPMC REST LUE : fpd 2025-11-12 + abstract intégral ANGLAIS LU — revue en langue allemande, abstract anglais intégral lu via EPMC, contexte : attente d'une hausse des cas en Allemagne après la légalisation partielle). Extraits repris : le syndrome d'hyperémèse cannabinique (CHS) = vomissements cycliques liés à l'usage chronique de cannabis, désormais individualisé dans les critères ROME-IV; prévalence en hausse alarmante aux urgences depuis la légalisation nord-américaine et le cannabis haute puissance; jeunes adultes souvent touchés; la différenciation fiable avec le syndrome vomissements cycliques (CVS, dont 30 % des patients consomment aussi du cannabis) n'est possible que par la rémission après au moins 6 mois d'abstinence; aux urgences, les formes mixtes peuvent masquer des comorbidités engageant le pronostic vital; les antiémétiques courants sont souvent inefficaces; bains/douches chauds (critère diagnostique secondaire ROME-IV) et halopéridol (jusqu'à 5 mg IM) soulagent aiguë; capsaïcine en crème 0,075-0,1 % en application abdominale aide aussi, moins rapidement; après plusieurs cycles, le seuil de récidive baisse (chronification) et les rechutes, même à faible dose, donnent des crises plus fortes et longues (sensibilisation); la rémission complète et la guérison ne passent que par l'abstinence durable de cannabis. Étude associée : revue narrative concordante (Cureus 2025;17(2):e78958, PMID 40091958, fpd 2025-02-13; Cureus = journal mineur ÉTIQUETÉ).",
+   "src": [
+    [
+     "Thieme Fortschritte der Neurologie · Psychiatrie",
+     "https://pubmed.ncbi.nlm.nih.gov/41224199/"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1055/a-2704-5465"
+    ],
+    [
+     "Cureus",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11910202/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "des vomissements en cyclones qui reviennent, chez un consommateur régulier de cannabis, et le soulagement seulement sous la douche brûlante : c'est un vrai syndrome (hyperémèse cannabinique). Les médicaments anti-vomissements marchent souvent mal ; seule l'arrêt du cannabis coupe le cycle à terme. On vous oriente vers un accompagnement, sans jugement."
+  }
+ ],
+ "recos": []
+}
