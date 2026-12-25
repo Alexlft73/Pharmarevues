@@ -1,0 +1,151 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "Douleur & Migraine",
+   "n": 3,
+   "dt": "2026-04",
+   "des": "Canal carpien : chirurgie ou conservateur ? la revue systématique qui met à jour les essais récents",
+   "tag": "canal carpien · chirurgie vs conservateur · RR 1,36 · PENS",
+   "res": "SR de RCTs (Brain Sciences 2026;16(4):399): 6 bases interrogées (CENTRAL, MEDLINE, Embase, registre neuromusculaire Cochrane, ClinicalTrials.gov, ICTRP OMS), RCTs publiés entre novembre 2022 et janvier 2025; biais RoB 2.0, certitude GRADE; hétérogénéité clinique → synthèse NARRATIVE assumée. 4 RCTs inclus (n = 1 158). RÉSULTATS: l'infiltration de corticoïde et la stimulation électrique nerveuse percutanée (PENS) donnent un soulagement PLUS RAPIDE que la chirurgie à court terme; MAIS la chirurgie est associée à une probabilité plus élevée de rétablissement DURABLE à 12-18 mois (RR 1,36; IC 95 % 1,19-1,56); preuve PENS limitée à UN essai femmes uniquement → généralisabilité restreinte; certitude MODÉRÉE pour les résultats à long terme, FAIBLE à court terme et pour la sécurité (dite telle quelle).",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/2076-3425/16/4/399"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "section Funding de la page MDPI non extraite →",
+   "off": "En officine: le canal carpien, ce sont ces fourmillements nocturnes qui réveillent. Les infiltrations soulagent plus vite, mais c'est la chirurgie qui donne le résultat qui tient dans la durée. Le choix se fait avec votre médecin — en attendant, l'attelle du soir et la pause du poignet restent les gestes de base."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Cardiologie",
+   "n": 3,
+   "dt": "2026-09",
+   "des": "Syncope vasovagale : des mécanismes à la prise en charge, la revue intégrative",
+   "tag": "syncope vasovagale · tilt-test · marqueurs labo · tilt training",
+   "res": "Revue intégrative NARRATIVE (J Clin Med 2026;15(19):7360): PubMed + ClinicalTrials.gov de l'inception à juin 2026, priorité aux ECR, méta-analyses, guidelines et déclarations multisociétés; PAS de synthèse quantitative formelle. Mécanisme: échec DYNAMIQUE de la compensation cardiovasculaire au stress orthostatique, avec contributions variables d'un support vasoconstricteur altéré et d'une cardioinhibition; les marqueurs hémodynamiques/autonomiques de laboratoire peuvent anticiper le résultat du tilt-test MAIS cela ne se confond PAS avec la prédiction des récidives spontanées (nuance reprise); le tilt training peut modifier la réserve vasoconstrictrice et les indices baroréflexes, MAIS efficacité clinique VARIABLE selon le protocole et l'adhérence.",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/2077-0383/15/19/7360"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "section Funding de la page MDPI non extraite →",
+   "off": "En officine: le malaise vagal, c'est la tension qui chute d'un coup: pâleur, sueurs, vision qui se trouble. On s'allonge, jambes surélevées. Si ça arrive presque à chaque piqûre, dites-le: on s'installe allongé. Mais des malaises qui reviennent ou qui tombent sans prévenir ne se banalisent pas: un avis cardiaque s'impose."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-02",
+   "des": "Eczéma chronique des mains (dont dyshidrose) : le dupilumab à l'épreuve de la revue systématique",
+   "tag": "eczéma des mains · dyshidrose · dupilumab · SR",
+   "res": "SR (Archives of Dermatological Research 2025;317(1):441, DOI 10.1007/s00403-025-03947-z): l'eczéma chronique des mains (CHE) = impact significatif sur la qualité de vie, problème thérapeutique persistant (début d'abstract PubMed); cette SR évalue l'efficacité et la sécurité du dupilumab dans le CHE; résultats détaillés,; 2e SR/MA Dermatitis 2024 =.",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39976781/"
+    ],
+    [
+     "Springer",
+     "https://link.springer.com/article/10.1007/s00403-025-03947-z"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: l'eczéma des mains qui résiste aux crèmes, c'est souvent le métier qui l'entretient. Émollient après chaque lavage, gants de coton sous gants étanches au travail. Si les dermocorticoïdes ne suffisent p, il existe maintenant des traitements spécialisés comme le dupilumab — c'est une discussion dermatologue, pas une crème en rayon."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Pédiatrie officinale",
+   "n": 3,
+   "dt": "2025-04",
+   "des": "Pied d'athlète de l'enfant : la revue systématique de prévalence et la terbinafine topique en première ligne",
+   "tag": "pied d'athlète · tinea pedis · enfant · terbinafine · prévalence",
+   "res": "SR (Pediatric Dermatology 2025, DOI 10.1111/pde.15947): SR de la PRÉVALENCE du tinea pedis chez l'enfant; chiffres de prévalence;, la TERBINAFINE crème = traitement de 1re ligne, bien tolérée chez l'enfant de plus de 2 ans.",
+   "src": [
+    [
+     "Wiley LWW",
+     "https://journals.lww.com/00006602-202505000-00016"
+    ],
+    [
+     "AAP",
+     "https://publications.aap.org/aapgrandrounds/article/54/4/40/204370/Tinea-Pedis-in-Children-A-Systematic-Review"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non (Wiley refusé) →",
+   "off": "En officine: les démangeaisons entre les orteils de votre enfant, surtout après la piscine: c'est souvent le pied d'athlète. La terbinafine en crème est le traitement de référence dès 2 ans — mais on va au bout des semaines indiquées, sinon ça revient. Et jamais de crème à la cortisone sur une mycose: ça la fait pousser."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2026-05",
+   "des": "Phobie du sang-injection-aiguilles (BII) : la revue qui rappelle de ne pas la manquer",
+   "tag": "phobie des aiguilles · BII · réaction vagale · vaccination",
+   "res": "Revue narrative (A & A Practice 2026;20(5):e02216, PMID 42172480) : la revue couvre caractéristiques, épidémiologie, pathogenèse, signification clinique et stratégies de prise en charge de la phobie de type sang-injection-lassion, sans hiérarchiser les techniques. Angle distinctif classique : la BII phobie peut se manifester par une RÉACTION VAGALE (syncope) plutôt que la réaction sympathique des autres phobies → paire naturelle avec la syncope vasovagale.",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42172480/"
+    ],
+    [
+     "LWW",
+     "https://journals.lww.com/aacr/fulltext/10.1213/xaa.0000000000002216~understanding-bloodinjectioninjury-phobia-do-not-miss-the"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: avoir peur des aiguilles au point d'éviter vaccins et prises de sang, ce n'est pas un caprice: c'est une phobie reconnue, qui peut faire s'évanouir. Dites-le nous: on peut vous installer allongé, prévoir de l'eau, aller doucement. Et ça se soigne, avec des thérapies courtes."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "Trichotillomanie : le tour d'horizon actualisé des traitements",
+   "tag": "trichotillomanie · arrachage des cheveux · traitements · experts",
+   "res": "Revue (Expert Review of Neurotherapeutics 2025, DOI 10.1080/14737175.2025.2557395): la trichotillomanie = trouble du contrôle des impulsions caractérisé par l'arrachage répété des cheveux (débuts d'abstract VUS via Semantic Scholar/PubMed); la revue = tour d'horizon des développements récents du traitement + recommandations d'experts; détail des traitements et recommandations, aucun chiffre.",
+   "src": [
+    [
+     "Taylor & Francis",
+     "https://www.tandfonline.com/doi/full/10.1080/14737175.2025.2557395"
+    ],
+    [
+     "Semantic Scholar",
+     "https://www.semanticscholar.org/paper/8f5a86559e0724c7d907f62c4c64fea4f4dbf2"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: s'arracher les cheveux, les cils ou les sourcils sans pouvoir s'en empêcher, ça a un nom: trichotillomanie. Ce n'est pas un défaut de caractère, et les compléments « pour les cheveux » n'y feront rien. Ça se traite, par des thérapies comportementales — parlez-en à votre médecin."
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "Onychophagie (se ronger les ongles) : la revue systématique « complète » prévalence + traitements",
+   "tag": "onychophagie · ronger les ongles · prévalence · traitements",
+   "res": "SR (Journal of Cutaneous Medicine and Surgery 2025, DOI 10.1177/12034754251375054): SR « complète » de la PRÉVALENCE et des MODALITÉS DE TRAITEMENT de l'onychophagie, angle psychocutané/psychodermatologique; résultats non détaillés ici, aucun traitement hiérarchisé.",
+   "src": [
+    [
+     "SAGE",
+     "https://doi.org/10.1177/12034754251375054"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40916966/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non →",
+   "off": "En officine: se ronger les ongles, ce n'est pas qu'une mauvaise habitude d'enfant: ça abîme les ongles, la peau autour et parfois les dents. Il existe des vernis amers en pharmacie qui aident à prendre conscience du geste; si c'est plus fort que vous, des thérapies courtes marchent bien."
+  }
+ ],
+ "recos": []
+}
