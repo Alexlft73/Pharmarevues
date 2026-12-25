@@ -1,0 +1,168 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 1,
+   "dt": "2025-12",
+   "des": "Phobie sociale : les ISRS en première ligne quand la TCC est indisponible",
+   "tag": "phobie sociale · anxiété sociale · ISRS · TCC · cannabidiol",
+   "res": "SR (PRISMA, PubMed/Scopus/Web of Science/PsycINFO, biais Cochrane, ECR ≥ 2015): 18 ECR inc; les ISRS = intervention pharmacologique la plus étudiée, en monothérapie ou EN COMBINAISON avec la TCC; les traitements plus récents aux résultats prometteurs = cannabidiol et d-cycloserine (dit « prometteurs », pas validés); conclusion des auteurs: « lorsque la TCC est indisponible, les ISRS sont le traitement pharmacologique de première ligne », MAIS les taux de réponse varient substantiellement → approche personnalisée incluant préférence du patient et accessibilité. En officine: la phobie sociale (peur marquée/persistante des situations sociales, évitement) est fréquente et sous-traitée; le patient sous ISRS = rappeler le délai d'action de plusieurs semaines et l'observance régulière (≠ prise à la demande); ne jamais survendre les plantes « anti-stress » face à un trouble caractérisé; la TCC reste la référence non médicamenteuse à encourager.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41388755&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41388755/"
+    ],
+    [
+     "Taylor & Francis",
+     "https://www.tandfonline.com/doi/full/10.1080/14737175.2025.2604303"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "SNC & psychiatrie",
+   "n": 3,
+   "dt": "2025-09",
+   "des": "ESPT et ESPT complexe : panorama des traitements actuels et des débats",
+   "tag": "ESPT · trouble de stress post-traumatique · ESPT complexe · psychothérapies",
+   "res": "Revue des revues (niveau synthétique) : état des lieux des traitements actuels du trouble de stress post-traumatique, incluant la distinction ESPT vs ESPT COMPLEXE, et des débats en cours (approches psychothérapeutiques et pharmacologiques). En officine : l'ESPT = trouble sous-reconnu (exposition à un événement traumatique, reviviscences/évitement/hyperéveil) ; le message utile au comptoir = le trouble SE SOIGNE (psychothérapies structurées = pierre angulaire, médicaments en appoint), orientation médicale plutôt qu'automédication ; vigilance sur les demandes de benzodiazépines au long cours (répétition de prescriptions = signe d'appel).",
+   "src": [
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1093/bmb/ldaf015"
+    ],
+    [
+     "Oxford Academic",
+     "https://academic.oup.com/bmb/article-pdf/doi/10.1093/bmb/ldaf015/64415290/ldaf015.pdf"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gastro-entérologie & Hépatologie",
+   "n": 1,
+   "dt": "2025-07",
+   "des": "Hémorroïdes : la méta-analyse chirurgie vs conservateur",
+   "tag": "hémorroïdes · chirurgie vs conservateur · OR 2,96 · méta-analyse",
+   "res": "MA (PubMed/Embase/Cochrane/Web of Science jusqu'au 25/09/2024, 7 études, 760 patients) : la chirurgie obtient davantage de résolutions complètes des symptômes que le traitement conservateur (OR = 2,96, IC95 1,66-5,28, p < 0,001) ; les scores globaux de douleur sont également en faveur de la chirurgie ; comparaison = traitements chirurgicaux vs conservateurs NON invasifs. En officine : le conseil hémorroïdaire reste socle (hygiène, règlement du transit, traitements topiques) ; le message NUANCÉ de cette MA = si les symptômes persistent malgré le conservateur bien conduit, une procédure/chirurgie donne de meilleurs résultats complets → encourager à ne pas rester des années en automédication, orientation médicale ; MA modeste (7 études) à étiqueter.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40596934&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "Springer",
+     "https://link.springer.com/article/10.1186/s12876-025-04089-2"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12211330/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gastro-entérologie & Hépatologie",
+   "n": 3,
+   "dt": "2025-08",
+   "des": "IPP : indications appropriées, harmes et déprescription",
+   "tag": "IPP · inhibiteurs de la pompe à protons · indications · harms · déprescription",
+   "res": "Revue basée sur les preuves : les IPP restent efficaces et indispensables dans leurs indications validées (RGO, ulcère, éradication H. pylori, dyspepsie fonctionnelle, gastroprotection à haut risque) ; l'usage au-delà des indications approuvées est de plus en plus fréquent et soulève des inquiétudes ; les études observationnelles associent l'usage chronique à infections entériques (C. difficile), carences (magnésium, B12), fractures ostéoporotiques, maladie rénale chronique, démence, cancers gastriques et colorectaux — MAIS la CAUSALITÉ n'est pas établie ; cadre de déprescription structuré présenté. En officine : message d'équilibre = ne pas effrayer le patient sous IPP pour une indication valide, ne pas banaliser la poursuite sans indication ; carence B12/magnésium = pistes de conseil.",
+   "src": [
+    [
+     "MDPI Medicina",
+     "https://www.mdpi.com/1648-9144/61/9/1569"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-10",
+   "des": "Pellicules et dermatite séborrhéique du cuir chevelu : Malassezia au centre",
+   "tag": "pellicules · dermatite séborrhéique · Malassezia · kétoconazole · cuir chevelu",
+   "res": "Revue narrative (Gupta, Landells, Talukder et al.): pellicules (DF) et dermatite séborrhéique (SD) = deux formes de gravité différente d'un même continuum du cuir chevelu — DF = forme légère (desquamation, prurit, SANS inflammation visible), SD = forme plus sévère (lésions rouges, squameuses, inflammées); rôle central des espèces Malassezia dans la physiopathologie des deux conditions, avec influence génétique, environnementale et microbienne; prévalence élevée, retentissement psychologique et qualité de vie souvent significatifs; présentations cliniques diverses selon les ethnies. Étiquette honnête: perspective canadienne assumée par les auteurs (épidémiologie/gestion au Canada limitées). En officine: la demande « pellicules » = une des plus fréquentes du rayon shampoings; message = les antifongiques topiques (kétoconazole/zinc pyrithione) ciblent le mécanisme (Malassezia), les shampoings « cosmétiques » traitent l'apparence; persistance/inflammation = orienter (SD ≠ simple pellicules). Angle DISTINCT de la ligne algorithme JDD (prise en charge générale de la dermite séborrhéique): ici le FOCUS CUIR CHEVELU/pellicules —",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41133934&format=json&resultType=core&pageSize=1"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1177/12034754251368845"
+    ],
+    [
+     "SAGE",
+     "https://journals.sagepub.com/doi/full/10.1177/12034754251368845"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2026-02",
+   "des": "Prurit chronique d'origine inconnue : la démarche du soins primaires",
+   "tag": "prurit chronique · prurit sans dermatose · démarche étiologique · BJGP",
+   "res": "Revue clinique BJGP : le prurit chronique SANS dermatose (démangeaisons persistant > 6 semaines sans éruption) = présentation diagnostiquement difficile et fréquente en soins primaires ; démarche étiologique systématique quand aucune cause n'est identifiée — causes systémiques, neurologiques et psychogènes listées dans l'article : sclérose en plaques, lésions cérébrales, infarctus, prurit brachioradial/notalgie paresthésique, névralgie post-zostérienne ; psychogène = dépression, troubles anxieux, troubles obsessionnels-compulsifs, excoriations ; prise en charge symptomatique et surveillance continue quand aucune cause n'est trouvée. En officine : le patient « je gratte partout, rien sur la peau » = motif réel de comptoir : ne pas survendre les antihistaminiques OTC comme réponse universelle (le prurit sans urticaire répond mal), vérifier les médicaments (opioïdes, AINS), orientation si prurit persistant/chutes de poids/signes systémiques.",
+   "src": [
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC13044206/"
+    ],
+    [
+     "BJGP",
+     "https://bjgp.org/content/76/763/90"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41617392/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "ORL & stomatologie",
+   "n": 3,
+   "dt": "2026-11",
+   "des": "Halitose : étiologie, classification, diagnostic et prise en charge",
+   "tag": "halitose · mauvaise haleine · hygiène bucco-dentaire · nettoyage lingual",
+   "res": "Revue narrative à visée clinique (PubMed/MEDLINE + Scopus) pour la pratique dentaire contemporaine : étiologie, classification, diagnostic et stratégies de prise en charge de l'halitose. En officine : l'halitose = motif de comptoir récurrent et embarrassant ; l'angle étiologique (l'origine INTRA-ORALE domine classiquement : langue, parodonte) guide le conseil : hygiène bucco-dentaire et nettoyage lingual AVANT les produits masquants ; persistance malgré une bonne hygiène = orientation dentaire/médicale (causes ORL/digestives/systémiques).",
+   "src": [
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1038/s41415-026-0181-y"
+    ],
+    [
+     "Nature BDJ",
+     "https://www.nature.com/articles/s41415-026-0181-y"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/43104042"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  }
+ ],
+ "recos": []
+}
