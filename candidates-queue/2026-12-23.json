@@ -1,0 +1,159 @@
+{
+ "revues": [
+  {
+   "id": "23-1",
+   "ty": "Alerte",
+   "dom": "Tabacologie",
+   "n": 2,
+   "dt": "2025-08",
+   "des": "The Health Effects of Heated Tobacco Product Use—A Narrative Review",
+   "tag": "tabac chauffé · HTP · IQOS · risque cardiovasculaire",
+   "res": "Revue narrative (Healthcare, MDPI, 2025;13(16):2042, DOI 10.3390/healthcare13162042; PAGE MDPI OUVERTE ET LUE « Published: 18 August 2025 » + abstract intégral LU). Extraits repris : le HTP chauffe nicotine et autres substances chimiques en aérosol inhalable; recherche Web of Science, Scopus, ClinicalKey, PubMed; 55 études sur humains et cellules humaines in vitro (majoritairement INDÉPENDANTES, i.e. non financées par l'industrie du tabac), publiées de février 2021 à mai 2025; les études cardiovasculaires indiquent une augmentation de la pression artérielle, de la fréquence cardiaque et de la formation de caillots plaquettaires chez les utilisateurs de HTP. Étude associée : Heated Tobacco Products: Emerging Health Outcomes and Insights into Oxidative Stress and Pro-Inflammatory-Driving Mechanisms (Antioxidants, MDPI, DOI 10.3390/antiox15010008, PMID 41596067, fiche EPMC REST LUE fpd 2025-12-20 + abstract intégral LU) : l'aérosol du HTP libère nettement moins de toxiques que la cigarette MAIS un nombre croissant d'études montre un stress oxydatif accru et des changements pro-inflammatoires mirrorant les mécanismes cellulaires documentés chez le fumeur.",
+   "src": [
+    [
+     "MDPI Healthcare",
+     "https://www.mdpi.com/2227-9032/13/16/2042"
+    ],
+    [
+     "MDPI Antioxidants",
+     "https://www.mdpi.com/2076-3924/15/1/8"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41596067"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "le tabac chauffé expose à moins de toxiques que la cigarette, c'est vrai. Mais les études indépendantes récentes montrent quand même des effets sur le cœur et les vaisseaux. Ce n'est pas un arrêt du tabac : la nicotine reste là, la dépendance reste là. Si l'objectif est d'arrêter, il existe des aides validées — on en parle."
+  },
+  {
+   "id": "23-2",
+   "ty": "Alerte",
+   "dom": "Pharmacovigilance",
+   "n": 2,
+   "dt": "2025-12",
+   "des": "First-Generation Antihistamine Use in Geriatric Emergency Department Patients: Retrospective Review",
+   "tag": "antihistaminique H1 sédatif · diphenhydramine · senior · iatrogénie",
+   "res": "Étude rétrospective mono-centrique (Killen et al., West J Emerg Med 2026;27(1):219, PMID 41554167, PMC12815559, DOI 10.5811/westjem.47491; fiche EPMC REST LUE fpd 2025-12-31 + abstract intégral avec RÉSULTATS LUS; volume « January 2026 » VU sur le PDF). Extraits repris : adultes ≥ 65 ans ayant reçu un antihistaminique de 1re génération aux urgences d'un centre académique urbain, du 1er janvier au 31 décembre 2022; 261 encounters (3 % des passages gériatriques), âge médian 71 ans (65-107), 60,5 % de femmes; effets indésirables médicamenteux dans 15 % des encounters : délire (7,7 %) et rétention urinaire (4,2 %) en tête; en analyse multivariée, âge ≥ 85 ans RR 5,5 (IC95 % 2,7-11,4), antécédent de trouble cognitif RR 3,1 (1,8-5,4), doses multiples RR 1,9 (1,1-3,6); 92 % des indications classées potentiellement inappropriées; diphenhydramine surtout pour céphalées (30,1 % des doses) et antécédent de réaction au produit de contraste iodé (26,1 %), hydroxyzine surtout pour l'anxiété (60 % des doses); kappa inter-abstracteurs 0,84. Limite dite telle quelle : mono-centrique, rétrospectif, milieu urgentiste américain (généralisation prudente).",
+   "src": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41554167/"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815559/"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41554167"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les anciens antihistaminiques (type diphenhydramine) donnent sommeil, mais chez la personne âgée ils provoquent surtout confusion et rétention d'urine — dans cette étude, 1 patient sur 6 a eu un effet indésirable. Pour une allergie, il existe des antihistaminiques modernes non somnifères ; pour dormir, ce n'est pas une solution, surtout après 80 ans ou en cas de troubles de la mémoire."
+  },
+  {
+   "id": "23-3",
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 2,
+   "dt": "2024-07",
+   "des": "Efficacy and Safety of Honey Dressings in the Management of Chronic Wounds: An Updated Systematic Review and Meta-Analysis",
+   "tag": "miel médical · pansement · plaies chroniques",
+   "res": "SR/MA (Tang, Chen, Ran; Nutrients 2024;16(15):2455, DOI 10.3390/nu16152455; PAGE MDPI OUVERTE ET LUE « Published: 28 July 2024 » + abstract intégral avec RÉSULTATS LUS). Extraits repris : 9 bases de données, études publiées avant le 22 mars 2024; 8 études, 906 individus; le miel en pansement accélère le temps de cicatrisation (MD −17,13 jours, IC95 % −26,37 à −7,89, p = 0,0003) et augmente le pourcentage de cicatrisation (MD +18,31, IC95 % 8,86 à 27,76, p = 0,0001); PAS de différence significative sur le taux de guérison complet (RR 2,00, IC95 % 0,78-5,10, p = 0,15), le délai de clairance bactérienne ni la durée d'hospitalisation; le miel pourrait diminuer le score EVA mais augmenter l'inconfort douloureux pendant le traitement; conclusion des auteurs : approche topique efficace MAIS « qualité of the evidence was very low » (risque de biais, incohérence, biais de publication) → nécessité d'ECR de grande puissance.",
+   "src": [
+    [
+     "MDPI Nutrients",
+     "https://www.mdpi.com/2072-6643/16/15/2455"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/nu16152455"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les pansements au miel médical peuvent aider les plaies qui cicatrisent mal (ulcères, escarres) : la méta-analyse montre une cicatrisation plus rapide, mais avec des preuves encore fragiles. Utilisez uniquement du miel médical stérile, jamais du miel de table sur une plaie. Et une plaie qui ne guérit pas doit toujours être montrée à un médecin ou une infirmière."
+  },
+  {
+   "id": "23-4",
+   "ty": "Alimentation",
+   "dom": "Pédiatrie officinale",
+   "n": 2,
+   "dt": "2026-09",
+   "des": "Honey vs. pharmacological treatment for acute cough in children: a systematic review and meta-analysis of randomized controlled trials",
+   "tag": "miel · toux aiguë · enfant",
+   "res": "SR/MA (European Journal of Pediatrics, DOI 10.1007/s00431-026-07348-w; PAGE SPRINGER OUVERTE ET LUE « Published: 31 August 2026 » + abstract intégral avec RÉSULTATS LUS; Crossref API LUE online 2026-09). Extraits repris : 5 bases de données, 7 études dont 6 dans la méta-analyse, 576 enfants, dont 305 (53 %) sous miel, âge moyen 3-5 ans, suivi limité à 3 jours; analyse primaire : hétérogénéité élevée et PAS de différence statistiquement significative sur la plupart des critères, SAUF l'effet de la toux sur le sommeil de l'enfant, réduit dans le groupe miel (MD −0,73; IC95 % −1,45 à −0,01; p = 0,05); après analyse de sensibilité leave-one-out, le miel améliore tous les critères (fréquence, sévérité, gêne, sommeil de l'enfant ET des parents, score global); en sous-groupes, résultats constants quel que soit le comparateur pharmacologique; le sous-groupe miel vs dextrométhorphane montre un bénéfice sur 2 critères. Conclusion des auteurs reprise telle quelle : efficacité comparable entre le miel et les traitements pharmacologiques sur la plupart des critères en analyse primaire — preuves limitées (peu d'études, suivi court). étude associée : revue narrative guaifénésine + dextrométhorphane chez l'adulte (Postgraduate Medicine, DOI 10.1080/00325481.2025.2603034, print 2025-11-17, online 2025-12-21, abstract EPMC LU; COI probable industrie OTC, À VÉRIFIER AVANT INJECTION — si industriel confirmé).",
+   "src": [
+    [
+     "Springer European Journal of Pediatrics",
+     "https://link.springer.com/article/10.1007/s00431-026-07348-w"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1007/s00431-026-07348-w"
+    ],
+    [
+     "Postgraduate Medicine",
+     "https://doi.org/10.1080/00325481.2025.2603034"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "pour la toux de l'enfant (à partir de 1 an), une cuillère de miel fait au moins aussi bien que les sirops contre la toux dans les études, et aide surtout le sommeil. Jamais de miel avant 1 an. Si la toux dure plus de quelques jours, si elle empêche de respirer ou s'accompagne de fièvre élevée, on oriente."
+  },
+  {
+   "id": "23-5",
+   "ty": "Officine",
+   "dom": "Soins primaires & Officine",
+   "n": 2,
+   "dt": "2025-11",
+   "des": "Beyond pain relief: a comprehensive review of analgesic self-medication and its broad implications",
+   "tag": "automédication · antalgiques OTC · mésusage",
+   "res": "Revue comprehensive (Critical Public Health, DOI 10.1080/09581596.2025.2582887; Crossref API LUE : online 2025-11-14, print 2025-12-31; funder « Deanship of Graduate Studies and Scientific Research, Jazan University » (public) LU.",
+   "src": [
+    [
+     "Taylor & Francis Critical Public Health",
+     "https://doi.org/10.1080/09581596.2025.2582887"
+    ],
+    [
+     "Crossref",
+     "https://api.crossref.org/works/10.1080/09581596.2025.2582887"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "paracétamol et ibuprofène en vente libre, oui — mais pas n'importe comment. On vérifie ensemble les doses maximales, les autres médicaments pris, et ce qui motive la prise : une douleur qui revient ou qui dure mérite un avis médical, pas une boîte de plus."
+  },
+  {
+   "id": "23-6",
+   "ty": "Officine",
+   "dom": "SNC & psychiatrie",
+   "n": 2,
+   "dt": "2025-02",
+   "des": "Psychotherapy research for compulsive buying-shopping disorder: Quo vadis?",
+   "tag": "achat compulsif · oniomanie · TCC",
+   "res": "Position paper (Addictive Behaviors Reports, DOI 10.1016/j.abrep.2025.100591, PMID 40094143, PMC11910673; fiche EPMC REST LUE fpd 2025-02-25 + abstract intégral LU; financement DFG (public, grant 411232260) LU). Extraits repris : les revues systématiques indiquent que la thérapie cognitivo-comportementale est la forme de psychothérapie la plus étudiée et constitue une intervention utile pour réduire la sévérité des symptômes du CBSD; les études de psychothérapie restent limitées par des défauts méthodologiques qui réduisent validité et généralisabilité; la majorité des personnes atteintes de CBSD achète en ligne, mais l'usage problématique des sites d'achat n'a été considéré dans AUCUNE étude de traitement à ce jour; recommandations : études proof-of-concept ciblant les mécanismes psychologiques, puis ECR de qualité.",
+   "src": [
+    [
+     "ScienceDirect Addictive Behaviors Reports",
+     "https://doi.org/10.1016/j.abrep.2025.100591"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11910673/"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40094143"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "Financement non lisible dans les sources consultées.",
+   "off": "les achats compulsifs, c'est une vraie difficulté reconnue, pas un « défaut de volonté ». La thérapie qui marche le mieux aujourd'hui est une thérapie comportementale (TCC) — et les achats en ligne, eux, n'ont quasiment pas été pris en compte dans les études. Si les achats mettent le budget en danger, on peut vous orienter vers un psychologue et vers une aide au budget, sans honte."
+  }
+ ],
+ "recos": []
+}
