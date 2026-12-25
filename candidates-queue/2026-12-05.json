@@ -1,0 +1,148 @@
+{
+ "revues": [
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 1,
+   "dt": "2025-09",
+   "des": "Herpès labial : ce que valent vraiment les traitements topiques et systémiques",
+   "tag": "herpès labial · bouton de fièvre · antiviraux topiques · aciclovir · docosanol",
+   "res": "SR PRISMA (PubMed/Scopus/WoS, 2005-2025, ECR + études observationnelles — hétérogénéité assumée): les topiques (aciclovir crème, docosanol, nouvelles formulations) réduisent la durée des lésions et soulagent les symptômes locaux quand ils sont appliqués TÔT; absorption systémique limitée, pas d'influence démontrée sur la fréquence des récidives; pistes: association aciclovir-hydrocortisone, photothérapie dynamique. En officine: le message clé est le DÉLAI — traiter dès les premiers picotements (prodrome), lavage des mains, ne pas partager baume/serviette, et honnêteté sur les limites (aucun topique OTC n'empêche les récidives).",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/1422-0067/26/17/8490"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.3390/ijms26178490%22&resultType=core&format=json"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Vaccin",
+   "dom": "Infectiologie & Vaccins",
+   "n": 3,
+   "dt": "2026-09",
+   "des": "Tétanos : la prophylaxie au moment de la plaie, le cadre CDC",
+   "tag": "tétanos · prophylaxie de la plaie · vaccination · CDC",
+   "res": "Guidance d'agence (key points): vaccination et gestion de la plaie = les deux piliers de la prévention du tétanos; la vaccination tétanos et/ou l'immunoglobuline tétanique (TIG) peuvent être indiquées selon le type de plaie et l'historique vaccinal (flow chart d'évaluation); les antibiotiques (topiques ou systémiques) ne sont PAS recommandés pour prévenir le tétanos lors des soins de plaie — dit tel quel, message anti-abus direct. En officine: plaie souillée/piquante/terre + rappel ancien ou statut inconnu = orientation pour évaluation vaccinale (rappel < 5-10 ans selon le type de plaie, décision médicale); jamais d'antibiotique local « au cas où » contre le tétanos; vérifier le carnet de vaccination à chaque conseil plaie.",
+   "src": [
+    [
+     "CDC",
+     "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html"
+    ]
+   ],
+   "coi": "Indépendant",
+   "fin": "agence publique"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2024-04",
+   "des": "Hyperhidrose : évaluation et prise en charge en soins primaires",
+   "tag": "hyperhidrose · transpiration excessive · soins primaires · sels d'aluminium",
+   "res": "Revue de pratique en soins primaires (n:3): l'hyperhidrose est une maladie chronique liée à des glandes eccrines sur-réactives; l'impact sur la qualité de vie peut être significatif; les traitements locaux de première intention (sels d'aluminium) exigent un entretien toutes les 1 à 4 semaines avec pour effets indésirables un inconfort et une irritation locaux; la toxine botulique est une option focal mais aux résultats à court terme; En officine: cadrer la demande « je transpire trop » — antitranspirant sels d'aluminium le soir sur peau SÈCHE, régularité de l'entretien, irritation = espacer les applications; transpiration nocturne/généralisée ou début récent = signal d'orientation (cause secondaire); impact majeur → options médicales (ionophorèse, toxine, anticholinergiques).",
+   "src": [
+    [
+     "BJGP",
+     "https://bjgp.org/content/74/742/236"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC11060811&resultType=core&format=json"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Gynécologie & Ménopause",
+   "n": 1,
+   "dt": "2026-07",
+   "des": "Dysménorrhée primaire : les médicaments qui réduisent les contractions utérines",
+   "tag": "dysménorrhée primaire · règles douloureuses · AINS · antispasmodiques",
+   "res": "SR (PubMed/Embase jusqu'au 24/07/2024, 25 essais, 447 participantes, RoB 2/ROBINS-I): les AINS réduisent le plus constamment à la fois la douleur menstruelle ET les contractions utérines; des essais plus petits suggèrent un bénéfice potentiel d'autres classes (inhibiteurs de la synthèse des prostaglandines, antagonistes de la vasopressine, bêta-agonistes, contraceptifs oraux combinés — abstract: effectifs faibles à dire tel quel); cadrage: dysménorrhée fortement prévalente et sous-traitée, altérant la qualité de vie. En officine: règles douloureuses = AINS à prise RÉGULIÈRE dès le début des symptômes (et non « si douleur »), au moment des repas; si échec, douleurs récentes/atypiques ou trouble du cycle → orientation.",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42746335&resultType=core&format=json"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42746335/"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Médicament",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2026-03",
+   "des": "Mycoses superficielles à l'ère de la résistance aux antifongiques : le pipeline",
+   "tag": "mycoses superficielles · résistance aux antifongiques · pipeline · olorofim",
+   "res": "Scoping review (n:3; PubMed/Embase, recherche janvier 2026, 10 dernières années): les mycoses superficielles deviennent une préoccupation croissante en raison de la résistance aux antifongiques, particulièrement chez les personnes âgées et immunodéprimées; pipeline: olorofim et ME1111 (nouvelles classes, métabolisme intracellulaire), oteseconazole (moins d'interactions), fosravuconazole et itraconazole super-biodisponible (pharmacocinétique simplifiée), allicine, miltéfosine (repositionnement) — rien de disponible demain matin au comptoir, dit tel quel. En officine: pied d'athlète/intertrigo qui récidive ou ne répond pas = ne pas empiler les tubes OTC; compléter la DURÉE complète du traitement topique (l'arrêt précoce sélectionne), hygiène/séchage, et orientation si échec.",
+   "src": [
+    [
+     "MDPI",
+     "https://www.mdpi.com/2309-608X/12/3/221"
+    ],
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.3390/jof12030221%22&resultType=core&format=json"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Officine",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2026-05",
+   "des": "Ongle incarné : la revue pratique du premier recours",
+   "tag": "ongle incarné · onychocryptose · soins primaires · bande de tulle",
+   "res": "Revue pratique (n:3): l'onychocryptose est une affection courante du premier recours, douloureuse et source d'inflammations récidivantes; les présentations précoces/légères peuvent s'améliorer avec des mesures conservatrices qui réduisent la pression sur le repli unguéal latéral; les formes persistantes relèvent de l'avulsion partielle de l'ongle + phénolisation (matrixectomie chimique), dont la rationnelle est décrite: l'ablation matricielle modifie la repousse et réduit le risque de récidive; En officine: bains tièdes savonneux, couper l'ongle DROIT (jamais arrondi aux coins), chaussures larges en phase inflammatoire; rougeur + douleur vive + écoulement = orientation podologique/médicale, JAMAIS d'auto-excision du coin par le patient.",
+   "src": [
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1016/j.nurpra.2026.105775"
+    ],
+    [
+     "ScienceDirect",
+     "https://www.sciencedirect.com/science/article/pii/S1555415526000887"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  },
+  {
+   "ty": "Complément alimentaire",
+   "dom": "Gynécologie & Ménopause",
+   "n": 3,
+   "dt": "2026-01",
+   "des": "Médecines complémentaires et dysménorrhée primaire : l'état des lieux",
+   "tag": "médecines complémentaires · dysménorrhée · acupuncture · compléments",
+   "res": "Revue (n:3): état des lieux des stratégies CAM pour la dysménorrhée primaire — vitamines, compléments à base de plantes, acupuncture, exercice, stimulation électrique nerveuse transcutanée (TENS), acupression, aromathérapie; l'article se positionne sur les inconvénients des traitements symptomatiques classiques (AINS, contraceptifs oraux: symptômes neurologiques légers, digestifs —) et analyse bénéfices et mécanismes potentiels; l'abstract ne chiffre AUCUNE efficacité — ne pas survendre. En officine: la demande « quelque chose de naturel pour mes règles » est fréquente — cadrer: l'exercice régulier et la chaleur locale restent des conseils socle non médicamenteux, aucune plante/vitamine ne peut être vendue comme « traitement » des règles douloureuses, et les douleurs récentes/atypiques relèvent d'un bilan médical. Paire de la n°4 (même créneau dysménorrhée, angle CAM vs médicaments): RECAP_COMP: si injectée, ajouter une ligne au tableau (tier probable ou abstention — décision interactive, l'automate n'y touche pas).",
+   "src": [
+    [
+     "Europe PMC REST",
+     "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.3389/frph.2025.1730164%22&resultType=core&format=json"
+    ],
+    [
+     "Frontiers in Reproductive Health",
+     "https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2025.1730164/full"
+    ]
+   ],
+   "coi": "À vérifier",
+   "fin": "non"
+  }
+ ],
+ "recos": []
+}
