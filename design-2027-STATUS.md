@@ -1,4 +1,7 @@
-# Design 2027 index — DÉJÀ DÉPLOYÉ
+# Design 2027 index — OK (pv-skin éditorial)
 
 - AVANT : {"REVUES":1711,"RECO":229,"PEDI":21,"ALGOS":20} | taille 3158820
-- ✅ index.html déjà en design 2027 + nav — rien à faire.
+- ancres design : ✓ h1 serif, polish éditorial, skin ::selection, skin scrollbar, skin scrollbar hover, skin halos clair supprimés, skin meta span, skin tab clair, skin tab hover, skin tab.on aubergine, skin chip.on aubergine, skin printbtn aubergine, asrc b teal, asrc a teal, skin dark selection, skin dark scrollbar, skin dark scrollbar hover, skin dark placeholder, skin dark header prune, skin dark halos supprimés, skin dark tab.on, skin dark chip.on, skin dark chip .c, skin dark focus, skin dark res, skin dark yearsep, skin dark b-dom, skin dark src a, skin dark src hover, skin dark engines a, skin dark engines hover, skin dark coibtn hover, skin dark lgd summary, skin dark lgd hover, skin dark lgd open, skin dark preset, skin dark preset hover, skin dark toolbar, skin dark off b, skin dark coib b, skin dark asrc
+- ancres non trouvées (informationnelles) : tokens clair (famille B) (0 match), tokens sombre (famille B) (0 match), typo (famille B), héro carte claire (0 match — déjà ok), tab clair (style principal), tab.on aubergine (style principal), themebtn clair, skin h1 ink
+- pv-check : ✓ index-2027-candidate.html | scripts: 2 | theme: OK | design 2027: oui | :root: 1 | html.dark: 2  | 3158724 o
+- APRÈS : {"REVUES":1711,"RECO":229,"PEDI":21,"ALGOS":20} | taille 3158724
