@@ -6,7 +6,11 @@
 (function(){try{var d=document.documentElement;if(window.top!==window.self){d.classList.add("embed")}var t=null;try{t=localStorage.getItem("pv-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";if(t==="dark")d.classList.add("dark");window.addEventListener("beforeprint",function(){d.classList.remove("dark")});window.addEventListener("afterprint",function(){var v=null;try{v=localStorage.getItem("pv-theme")}catch(e){}if(v==="dark")d.classList.add("dark")});document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("themeBtn");if(!b)return;function sync(){var dk=d.classList.contains("dark");b.textContent=dk?"\u2600\uFE0F":"\uD83C\uDF19";b.title=dk?"Passer en mode clair":"Passer en mode sombre"}sync();b.addEventListener("click",function(){var dk=d.classList.toggle("dark");try{localStorage.setItem("pv-theme",dk?"dark":"light")}catch(e){}sync()});});}catch(e){}})();
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0d5b8c">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <title>PharmaVeille — Fiches Médicaments pro / patient</title>
 <style>
 :root{--ink:#1F1B20;--mut:#837B86;--line:#E9E5E9;--bg:#FBFAFB;--corps:#544C56;--bord-2:#D8D2D8;--acc:#714B67;--pro:#714B67;--pat:#0A9491;--serif:'Playfair Display','Freight Display Pro','Lora',Georgia,'Times New Roman',serif;--sans:'Inter','Inter var',-apple-system,'Segoe UI Variable','Segoe UI',Roboto,system-ui,sans-serif;
@@ -116,6 +120,34 @@ body{padding-top:48px;padding-left:216px}
 body{padding-left:0}
 @media(max-width:1100px){#pvnav{display:none}}
 @media print{#pvnav{display:none}}
+/*PV-RAIL-v1*/
+.pv-rail{position:fixed;z-index:80;display:flex;gap:2px;background:linear-gradient(180deg,var(--accent,#0d5b8c),var(--accent2,#0b3f66));box-shadow:2px 0 10px rgba(20,40,80,.15)}
+html.dark .pv-rail{background:linear-gradient(180deg,#0b1220,#101b2e);box-shadow:2px 0 10px rgba(0,0,0,.45)}
+.pv-rail a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:64px;padding:8px 6px;color:#fff;text-decoration:none;border-radius:10px;font-size:.62rem;line-height:1.1;text-align:center;-webkit-tap-highlight-color:transparent}
+.pv-rail a .pv-i{font-size:1.15rem}
+.pv-rail a:visited{color:#fff}
+.pv-rail a.on{background:rgba(255,255,255,.22);font-weight:700}
+.pv-rail a:hover{background:rgba(255,255,255,.14)}
+@media (min-width:641px){.pv-rail{left:0;top:0;bottom:0;width:72px;flex-direction:column;padding:10px 6px;overflow-y:auto}body{padding-left:72px !important}}
+@media (max-width:640px){.pv-rail{left:0;right:0;bottom:0;width:auto;flex-direction:row;justify-content:space-around;padding:4px max(4px,env(safe-area-inset-left)) max(4px,env(safe-area-inset-bottom)) max(4px,env(safe-area-inset-right));overflow-x:auto;box-shadow:0 -2px 10px rgba(20,40,80,.18)}.pv-rail a{flex:0 0 auto;min-width:56px;min-height:44px}body{padding-bottom:max(72px,calc(72px + env(safe-area-inset-bottom))) !important}}
+/*PV-MOBILE-v1*/
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;-webkit-overflow-scrolling:touch}
+img,svg,video,canvas{max-width:100%;height:auto}
+a,button,select,.chip,[role=button],summary{cursor:pointer}
+@media (max-width:640px){
+header,.wrap,.toolbar,.bar,main,footer,.twrap{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+.toolbar,.twrap{padding-top:max(8px,env(safe-area-inset-top))}
+footer{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+input,select,textarea{font-size:16px}
+input[type=search],input[type=text],textarea{font-size:16px!important}
+button,a.btn,select,.chip{min-height:40px}
+h1{font-size:1.2rem!important;line-height:1.25}
+table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+th{white-space:nowrap}
+td{overflow-wrap:break-word}
+}
+@media (min-width:641px){table{max-width:100%}}
 </style>
 <style id="pv-skin">
 
@@ -201,6 +233,17 @@ linear-gradient(155deg,#101d2b 0%,#0a1320 45%,#181412 100%)}
 </style>
 </head>
 <body>
+  <nav class="pv-rail" aria-label="Navigation PharmaVeille">
+    <a href="index.html" title="Accueil"><span class="pv-i">🏠</span>Accueil</a>
+    <a href="theses.html" title="Thèses"><span class="pv-i">🎓</span>Thèses</a>
+    <a href="allegations-sante.html" title="Allégations"><span class="pv-i">⚠️</span>Allégations</a>
+    <a href="classes-medicaments.html" title="Classes"><span class="pv-i">💊</span>Classes</a>
+    <a href="deprescription.html" title="Déprescr."><span class="pv-i">📉</span>Déprescr.</a>
+    <a href="fiches-medicaments.html" class="on" aria-current="page" title="Fiches"><span class="pv-i">📄</span>Fiches</a>
+    <a href="formes-complements.html" title="Rayon"><span class="pv-i">🧪</span>Rayon</a>
+    <a href="pk-simulateur.html" title="PK"><span class="pv-i">📈</span>PK</a>
+  </nav>
+
 <div id="pvtop"><a class="pvt-b" href="index.html" title="PharmaVeille">📘</a><nav class="pvt-t"><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a></nav></div>
 <nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
 <header>
