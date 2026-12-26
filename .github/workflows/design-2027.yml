@@ -1,0 +1,27 @@
+name: Design 2027 index
+on:
+  push:
+    paths: ['design-queue/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Appliquer design 2027 à index.html
+        run: node scripts/design-2027-index.cjs || echo "ÉCHEC — voir design-2027-STATUS.md"
+      - name: Committer le résultat
+        run: |
+          git config user.name "vibe-veille[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html design-2027-STATUS.md
+          if git diff --cached --quiet; then
+            echo "Rien à committer."
+          else
+            git commit -m "Design 2027 index : $(head -1 design-2027-STATUS.md)"
+            git push
+          fi
