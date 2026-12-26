@@ -1,8 +1,10 @@
 # Injection automatique
 
-- REVUES: +8 → 1711
-- RECO: +1 → 229
-- NEW: 9
+- Aucune nouvelle entrée : 0 doublon(s) écarté(s).
+- guide régénéré : oui
 
-## Écartés
-- aucun
+## Réparation 26/12
+- un seul <header> — occurrences « PharmaVeille » après <body> : 3 [40424,53512,741388]
+- OCC1 : "ff !important;text-shadow:none !important}}\n</style>\n</head>\n<body>\n<header>\n  <div class=\"hwrap\">\n    <button id=\"themeBtn\" class=\"themebtn\" aria-label=\"Basculer le mode sombre\"></button>\n    <h1>📘 PharmaVeille</h1>\n    <div class=\"tag\">Revues de recherche clinique — médicaments &amp; compléments, classées par force d’étude</div>\n    <div class=\"meta\">\n      <span>🗓️ Mise à jour : 18/11/2026 · 🔬 Sources : NEJM · Lancet · JAMA · BMJ · Cochrane · EMA · ANSM · 👩‍⚕️ Usage professionnel de santé</span>\n    </div>\n    <nav class=\"tabs\">\n      <button class=\"tab on\" id=\"btn-revues\" onclick=\"show"
+- OCC2 : "ssages « À dire au patient » sont des repères de communication officinale, pas des recommandations officielles.</p>\n  \n  <p><b>Mise à jour de la base :</b> demandez à votre assistant IA « mets à jour PharmaVeille sur [domaine ou substance] » : il cherche les dernières publications sourcées et régénère le fichier. Chaque source est cliquable pour vérification.</p>\n  <p>Veille constituée le 11/11/2026 à partir de publications primaires et de sources institutionnelles. Document d’information professionnelle — ne remplace ni le RCP, ni les recommandations HAS/ANSM en vigueur.</p>\n</footer>\n\n<scrip"
+- OCC3 : " en épilepsie (observance, éducation, qualité de vie) ; les auteurs soulignent la contribution possible des pharmaciens à l'observance et à la qualité de vie — population longtemps absente de la base PharmaVeille.\",\"off\":\"Les pharmaciens peuvent aider les personnes épileptiques à ne jamais interrompre leur traitement : un doublement de boîte, un carnet, un rappel — parlons-en.\",\"src\":[[\"Journal of Pharmaceutical Policy and Practice (Taylor & Francis)\",\"https://www.tandfonline.com/doi/pdf/10.1080/20523211.2025.2487046\"],[\"PubMed\",\"https://pubmed.ncbi.nlm.nih.gov/40224172/\"]],\"coi\":\"À vérifier\","
