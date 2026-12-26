@@ -226,6 +226,15 @@ header{top:48px}
 body{padding-top:48px;padding-left:216px}
 @media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
 @media print{#pvtop{display:none}body{padding-top:0;padding-left:0}}
+
+/* ==== SIDEBAR DÉPLIANTE AU SURVOL (design 2027) ==== */
+#pvnav{bottom:0;transform:translateX(calc(-100% + 14px));transition:transform .25s ease;box-shadow:none;opacity:.92}
+#pvnav:hover{transform:translateX(0);box-shadow:8px 0 32px rgba(113,75,103,.18);opacity:1}
+#pvnav::after{content:"▸";position:absolute;right:5px;top:11px;color:#714B67;font-size:.85rem;opacity:.8}
+#pvnav:hover::after{content:"◂";opacity:.35}
+body{padding-left:0}
+@media(max-width:1100px){#pvnav{display:none}}
+@media print{#pvnav{display:none}}
 </style>
 <style id="pv-watercolor">
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 500px at 50% -12%,rgba(113,75,103,.05),transparent 65%),linear-gradient(180deg,#FDFCFD 0%,#F9F7F9 100%)}
