@@ -1,0 +1,253 @@
+{
+ "revues": [
+  {
+   "id": "26-1",
+   "ty": "Alerte",
+   "dom": "Santé publique & Addictologie",
+   "n": 2,
+   "dt": "2025-03",
+   "des": "The waterpipe smoking and human health: a systematic review and meta-analysis of 191 observational studies",
+   "tag": "chicha · waterpipe · shisha · narguilé · hookah · risques santé",
+   "res": "SR/MA (Systematic Reviews 2025;14:74, DOI 10.1186/s13643-025-02799-y, PMID 40165261, PMCID PMC11956342; fiche EPMC REST LUE fpd 2025-03-31 + abstract intégral LU; PMC ouvert, contenu non parsable, documenté; snippet PMC « Syst Rev. 2025 Mar 31;14:74 » VU) : recherche MEDLINE/Embase/Scopus/WoS jusqu'à janvier 2025; 191 études observationnelles, 807 174 participants, 24 pays (98 cas-témoins, 77 transversales, 16 cohortes); qualité NOS + GRADE par outcome; 62 outcomes évalués, 31 (50 %) significatifs : liens significatifs lus avec cancer gastrique, cancer du poumon, cancer de la vessie, cancer de l'œsophage, maladie coronarienne (CAD), AVC, diabète, syndrome métabolique, mortalité globale, mortalité cardiovasculaire, mortalité par cancer, infertilité, forme normale des spermatozoïdes, fragmentation ADN spermatique, bronchite chronique, toux, expectorations, petit poids de naissance, paramètres de spirométrie, indicateurs de santé dentaire. Crédibilité : qualité BASSE pour le poids de naissance, la CAD et les mortalités cardiovasculaire et par cancer, TRÈS BASSE pour tous les autres outcomes — repris tel quel, ne pas survendre. Conclusion des auteurs : « strong links » MAIS « low evidence quality calls for rigorous research and public health interventions ».",
+   "src": [
+    [
+     "DOI — Systematic Reviews",
+     "https://doi.org/10.1186/s13643-025-02799-y"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/40165261"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11956342/"
+    ]
+   ],
+   "coi": "À vérifier (pas de funder listé dans la fiche EPMC lue)",
+   "fin": "recherche jusqu'à janvier 2025 ; GRADE appliqué, hétérogénéité observationnelle assumée par les auteurs.",
+   "off": "la chicha n'est pas « juste de la vapeur d'eau aromatisée ». Les grandes revues la lient à des cancers, des maladies cardiaques, des AVC et des problèmes de fertilité. Si vous fumez la chicha, chaque session compte : envisagez d'arrêter, il existe des consultations d'aide au sevrage gratuites."
+  },
+  {
+   "id": "26-2",
+   "ty": "Alerte",
+   "dom": "Dermatologie & peau",
+   "n": 3,
+   "dt": "2025-05",
+   "des": "Composition of Myroxylon pereirae Resin and Colophonium for Patch Testing",
+   "tag": "baume du Pérou · Myroxylon pereirae · allergie de contact · patch test · colophonium · propolis",
+   "res": "(Contact Dermatitis 2025;93(2):108-113, DOI 10.1111/cod.14807, PMID 40320288; fiche EPMC REST LUE fpd 2025-05-04; Crossref API LUE : abstract intégral + license VOR 2025-05-04 + print 2025-08; snippet Wiley « Contact Dermatitis 93, no. 2 (2025): 108–113 » VU) : la co-réactivité entre résine de M. pereirae (baume du Pérou), colophonium et propolis est bien reconnue en patch testing, expliquée par des ingrédients allergéniques communs; les auteurs ont analysé par GC-MS/SPME headspace les composants volatils des échantillons commerciaux d'allergènes de patch-test de MPR et de colophonium, comparés entre eux et à la propolis.",
+   "src": [
+    [
+     "DOI — Contact Dermatitis",
+     "https://doi.org/10.1111/cod.14807"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/40320288"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1111/cod.14807"
+    ]
+   ],
+   "coi": "À vérifier (aucun funder déclaré dans Crossref/EPMC)",
+   "fin": "analyse chimique (GC-MS) de produits commerciaux ; print août 2025.",
+   "off": "le baume du Pérou (dans certains baumes à lèvres, crèmes pour hémorroïdes ou cicatrisants) peut donner des eczémas qui reviennent toujours au même endroit. Si un eczéma traîne malgré les soins, dites-le au médecin : un test d'allergie peut le confirmer, et il faudra éviter ces produits."
+  },
+  {
+   "id": "26-3",
+   "ty": "Médicament",
+   "dom": "Pneumologie",
+   "n": 2,
+   "dt": "2025-03",
+   "des": "Inhaled Menthol for Dyspnea Relief During Cycle Exercise in COPD: A Randomized Trial",
+   "tag": "menthol · inhalé · dyspnée · BPCO · essai randomisé",
+   "res": "ECR croisé (CHEST 2025;168(2):390-401, DOI 10.1016/j.chest.2025.03.002, PMID 40088943; fiche EPMC REST LUE fpd 2025-03-13 + abstract intégral avec RÉSULTATS LUS; snippets Ovid/journal.chestnet « Chest 168(2):p 390-401, August 2025 » VUS) : 20 patients BPCO (60 % hommes, 68 ± 6 ans, VEMS 47 % ± 17 % predicted), 2 tests d'effort à charge constante (73 % puissance de pic) avec menthol ou placebo (arôme fraise) dans le circuit respiratoire; dyspnée diminuée avec menthol (estimate Δ/10 % peak time −0.09; 95 % CI −0.15 à …), unpleasantness, air hunger et mental breathing effort diminués en fin d'exercice (all P <.05); endurance NON modifiée (Δ 0.3 ± 1.6 min, P =.50); 85 % ont ressenti un flux inspiratoire plus facile. Enregistrement ClinicalTrials.gov NCT05785026. Interprétation des auteurs : le menthol inhalé « may be useful » pour la dyspnée d'effort de patients BPCO sélectionnés. Mono-centre, n = 20 → preuve préliminaire, aucune recommandation; le menthol reste un produit OTC (goménol et spécialités), pas un traitement de la BPCO.",
+   "src": [
+    [
+     "DOI — CHEST",
+     "https://doi.org/10.1016/j.chest.2025.03.002"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/40088943"
+    ],
+    [
+     "Paire",
+     "https://doi.org/10.1177/1934578X251395909"
+    ]
+   ],
+   "coi": "À vérifier (pas de funder listé dans la fiche EPMC lue)",
+   "fin": "essai enregistré NCT05785026 ; n = 20 mono-centre dit tel quel.",
+   "off": "le menthol des pommades ou sticks inhalés procure une sensation de « respiration plus facile », et un petit essai récent le suggère aussi chez les patients BPCO — mais ce n'est pas un médicament de la BPCO. Le traitement de fond reste les inhalateurs prescrits ; ne jamais les arrêter pour du menthol."
+  },
+  {
+   "id": "26-4",
+   "ty": "Officine",
+   "dom": "Pneumologie & Officine",
+   "n": 3,
+   "dt": "2025-07",
+   "des": "Inhaler sustainability in asthma and COPD care: a systematic review",
+   "tag": "inhalateur · durabilité · empreinte carbone · propulseur HFA-134a/HFA-152a · recyclage · officine",
+   "res": "SR (BMJ Open 2025;15:e098052, DOI 10.1136/bmjopen-2024-098052, PMID 40713041, PMCID PMC12306229; fiche EPMC REST LUE fpd 2025-07-25 + abstract LU; recherche mai 2024, 2014-2024; 63 études; cadre People-Process-Product) : conception des inhalateurs, habitudes de prescription/usage, élimination et recyclage influencent santé ET environnement; le propulseur HFA-134a des pMDI est un gaz à effet de serre (GWP élevé, phasedown de Kigali).",
+   "src": [
+    [
+     "DOI — BMJ Open",
+     "https://doi.org/10.1136/bmjopen-2024-098052"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/40713041"
+    ],
+    [
+     "Paire",
+     "https://doi.org/10.1111/all.70141"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1111/all.70141"
+    ]
+   ],
+   "coi": "Industrie (paire Allergy financée par GSK, déclaré via Crossref) ; la SR BMJ Open est académique",
+   "fin": "données de cycle de vie 2023, 7 pays ; chiffre −92 % / ~25 kgCO2e lu dans l'abstract Crossref.",
+   "off": "les inhalateurs « spray » rejettent un gaz à effet de serre puissant. Quand c'est possible, un inhalateur de poudre sèche fait le même travail avec beaucoup moins d'impact. Ramenez vos inhalateurs vides à la pharmacie pour recyclage, ne les jetez pas."
+  },
+  {
+   "id": "26-5",
+   "ty": "Complément",
+   "dom": "Oncologie & Compléments",
+   "n": 2,
+   "dt": "2026-01",
+   "des": "Modulating the gut microbiome to enhance cancer immunotherapy: a systematic review and meta-analysis of probiotics and FMT as adjuncts",
+   "tag": "probiotiques · FMT · microbiote · immunothérapie · ICI · cancer · vitamine D",
+   "res": "SR/MA (BMC Cancer 2026;26:279, DOI 10.1186/s12885-026-15655-6, PMID 41606514, PMCID PMC12924409; fiche EPMC REST LUE fpd 2026-01-28 + abstract intégral avec RÉSULTATS LUS; page PMC OUVERTE ET LUE « 2026 Jan 28;26:279 ») : recherche jusqu'à août 2025 (PubMed/Embase/registres); 22 études, 3 274 patients sous inhibiteurs de checkpoints (ICI); probiotiques associés à PFS améliorée (HR poolé 0.63, P < 0.0001) et OS améliorée (HR 0.53, P < 0.00001), ORR augmentée (OR 1.62, P = 0.006), DCR OR 1.74 (P = 0.12, NS); auteurs : « probiotics … supported by more robust evidence and more consistent effects » que la FMT. Études majoritairement observationnelles/petits ECR → association, pas preuve causale; ne pas survendre.",
+   "src": [
+    [
+     "DOI — BMC Cancer",
+     "https://doi.org/10.1186/s12885-026-15655-6"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/41606514"
+    ],
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12924409/"
+    ],
+    [
+     "Paire",
+     "https://doi.org/10.1016/j.nutres.2025.08.003"
+    ]
+   ],
+   "coi": "À vérifier (aucun funder listé EPMC pour les deux)",
+   "fin": "hétérogénéité assumée.",
+   "off": "si vous êtes sous traitement anticancéreux (immunothérapie), ne prenez pas de probiotiques ou de vitamine D « pour booster » sans en parler à votre oncologue. Certaines études suggèrent un lien, mais ce n'est pas une preuve, et tout complément se discute avec l'équipe soignante."
+  },
+  {
+   "id": "26-6",
+   "ty": "Alerte",
+   "dom": "Psychiatrie & Addictologie",
+   "n": 3,
+   "dt": "2026-03",
+   "des": "The efficacy and safety of cannabinoids for the treatment of mental disorders and substance use disorders: a systematic review and meta-analysis",
+   "tag": "cannabinoïdes · CBD · THC · troubles mentaux · addictions · efficacité · effets indésirables",
+   "res": "SR/MA (Lancet Psychiatry 2026;13(4):304-315, DOI 10.1016/S2215-0366(26)00015-5, PMID 41856154; fiche EPMC REST LUE fpd 2026-03-16 + abstract intégral avec RÉSULTATS LUS; Crossref API LU : VOR 2026-01-14, print 2026-04, funders UKRI MR/Y017560/1 + NHMRC GNT2017346/GNT2030765 = PUBLICS; PROSPERO CRD42023392718; 54 ECR, 2 477 participants, 44 % à haut risque de biais, certitude GRADE basse pour la plupart des outcomes; CBD+THC réduit les symptômes de sevrage cannabis (SMD −0.29, −0.57 à −0.02) et les grammes hebdomadaires (−1.00, −1.69 à −0.30) dans le trouble de l'usage du cannabis, réduit la sévérité des tics (Tourette, −0.68, −1.03 à −0.34), augmente le temps de sommeil mesuré (insomnie, +0.54), réduit les traits autistiques (−0.36, −0.66 à −0.07); AUCUN effet significatif sur anxiété, anorexie mentale, troubles psychotiques, PTSD, trouble de l'usage d'opioïdes; AUCUNE preuve pour la dépression; données insuffisantes TDAH, bipolaire, TOC, sevrage tabagique; craving de cocaïne AUGMENTÉ (+0.69, 0.22 à 1.15); EI tous confondus augmentés (OR 1.75, 95 % CI 1.25-2.46; NNTH = 7), pas d'EI graves ni de sorties d'étude en excès.",
+   "src": [
+    [
+     "DOI — Lancet Psychiatry",
+     "https://doi.org/10.1016/S2215-0366(26)00015-5"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/41856154"
+    ],
+    [
+     "Crossref API",
+     "https://api.crossref.org/works/10.1016/S2215-0366(26)00015-5"
+    ]
+   ],
+   "coi": "Indépendant (funders UKRI/NHMRC publics déclarés Crossref)",
+   "fin": "44 % des essais à haut risque de biais, certitude basse — repris tel quel ; NNTH=7 lu dans l'abstract.",
+   "off": "non, le cannabis ou le CBD ne soignent pas la dépression, l'anxiété ou la psychose — les grandes revues le confirment, et ils peuvent causer des effets indésirables. Pour arrêter le cannabis, des traitements validés existent (varénicline notamment) : parlez-en au médecin ou au pharmacien."
+  },
+  {
+   "id": "26-7",
+   "ty": "Complément",
+   "dom": "Psychiatrie & Compléments",
+   "n": 2,
+   "dt": "2026-01",
+   "des": "The Emerging Role of N-Acetylcysteine in Psychiatry: A Narrative Review of Available Data",
+   "tag": "N-acétylcystéine · NAC · dépression · psychiatrie · complément",
+   "res": "Revue narrative (Current Medicinal Chemistry 2026; PMID 40993955, DOI 10.2174/0109298673365458250901115725; fiche EPMC REST LUE fpd 2026-01-01 + abstract LU; recherche 01/03/2007 → 30/12/2024; NARRATIVE ÉTIQUETÉE, pas de méta-analyse) : NAC (dérivé de cystéine, précurseur du glutathion, antioxydant/anti-inflammatoire, modulateur glutamatergique) examiné dans troubles de l'humeur, schizophrénie, anxiété, PTSD, TOC, addictions, neurodéveloppement; preuves précliniques solides, cliniques mitigées.",
+   "src": [
+    [
+     "DOI — Current Medicinal Chemistry",
+     "https://doi.org/10.2174/0109298673365458250901115725"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/40993955"
+    ],
+    [
+     "Paire",
+     "https://doi.org/10.1016/j.genhosppsych.2024.10.018"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/39504621"
+    ]
+   ],
+   "coi": "À vérifier (pas de funder listé EPMC)",
+   "fin": "hétérogénéité assumée.",
+   "off": "le NAC (souvent vendu en ligne comme « complément antidépresseur ») n'a qu'un effet très modeste dans les études, et ce n'est pas un complément en France : c'est un médicament. Pour la dépression, consultez : des traitements efficaces et un suivi existent."
+  },
+  {
+   "id": "26-8",
+   "ty": "Officine",
+   "dom": "Pédiatrie",
+   "n": 2,
+   "dt": "2026-01",
+   "des": "Efficacy and safety of non-pharmacological treatments for paediatric functional constipation: a systematic review and meta-analysis",
+   "tag": "constipation fonctionnelle · enfant · traitements non pharmacologiques · stimulation électrique",
+   "res": "SR/MA (BMJ Paediatrics Open 2026;10(1):e004235, DOI 10.1136/bmjpo-2025-004235, PMID 41605533, PMCID PMC12853543; fiche EPMC REST LUE fpd 2026-01-28 + abstract intégral avec RÉSULTATS LUS; PROSPERO CRD42023416891; recherche jusqu'à mars 2025) : 93 ECR, 7 787 enfants (0-18 ans); interventions diététiques, psycho-éducatives, physiothérapeutiques, médecine complémentaire, stimulation électrique; stimulation électrique transcutanée abdominale + exercices du périnée : succès RR 1.75 (95 % CI 1.25-2.44) et fréquence de défécation MD 1.85 (1.28-2.43), certitude MODÉRÉE; stimulation tibiale percutanée + périnée : RR 1.73 (1.08-2.77), certitude BASSE; comportement + PEG : pas d'amélioration du succès (RR 0.83, 0.62-1.12) et fréquence DIMINUÉE (MD −1.80, −2.88 à −0.72, modérée); conclusion des auteurs : « imprecise data, poor reporting and substantial heterogeneity » → downgrading GRADE; « une grande partie des thérapies = certitude très basse ».",
+   "src": [
+    [
+     "DOI — BMJ Paediatrics Open",
+     "https://doi.org/10.1136/bmjpo-2025-004235"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/41605533"
+    ]
+   ],
+   "coi": "À vérifier (pas de funder listé EPMC)",
+   "fin": "GRADE souvent très bas, hétérogénéité substantielle — repris tel quel ; PEG reste 1re ligne (entrée base).",
+   "off": "la constipation de l'enfant se soigne d'abord avec des habitudes : boire de l'eau, manger des fibres (fruits, légumes) progressivement, aller aux toilettes à heure fixe. Si ça ne suffit pas, le médecin peut prescrire un laxatif doux (macrogol). Évitez les « cures détox » et les compléments achetés en ligne."
+  }
+ ],
+ "recos": [
+  {
+   "spe": "Dermatologie",
+   "org": "AAD",
+   "dt": "2024-01",
+   "titre": "Acné vulgaire — recommandations de pratique clinique AAD 2024 (JAAD)",
+   "res": "Guideline de pratique clinique (JAAD 2024;90(5):1006.e1-1006.e30, DOI 10.1016/j.jaad.2023.12.017, PMID 38300170; fiche EPMC REST LUE fpd 2024-01-30 (print 2024-05) + abstract intégral LU; « funded in total by internal funds from the American Academy of Dermatology » lu dans l'abstract) : revue systématique + GRADE; 18 recommandations fondées sur les preuves + 5 bonnes pratiques; fortes recommandations : peroxyde de benzoyle, rétinoïdes topiques, antibiotiques topiques, doxycycline orale; isotrétinoïne orale fortement recommandée (acné sévère, fardeau psychosocial, cicatrices, échec des traitements standards); conditionnelles : clascotérone topique, acide salicylique, acide azélaïque, minocycline, sarecycline, contraceptifs oraux combinés, spironolactone; combiner les topiques à mécanismes multiples, limiter la durée des antibiotiques systémiques, les associer aux topiques, et associer BPO pour réduire les résistances. En officine : devant une acné, rappeler les règles de base (peroxyde de benzoyle + rétinoïde topique, antibiotique local jamais seul et durée limitée), ne pas vendre de « kit anti-acné » OTC comme traitement principal, et orienter vers le médecin pour l'isotrétinoïne orale dans les formes sévères, cicatricielles ou résistantes.",
+   "src": [
+    [
+     "DOI — JAAD",
+     "https://doi.org/10.1016/j.jaad.2023.12.017"
+    ],
+    [
+     "Europe PMC",
+     "https://europepmc.org/article/MED/38300170"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38300170/"
+    ]
+   ],
+   "coi": "Indépendant (fonds internes AAD, déclaré)",
+   "fin": "print mai 2024 ; dt retenu = 2024-01 (online-first fpd 2024-01-30)."
+  }
+ ]
+}
