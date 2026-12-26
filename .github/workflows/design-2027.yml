@@ -12,13 +12,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Dump fragment visible (diagnostic)
+        run: node scripts/dump-frag.cjs || true
       - name: Appliquer design 2027 à index.html
         run: node scripts/design-2027-index.cjs || echo "ÉCHEC — voir design-2027-STATUS.md"
       - name: Committer le résultat
         run: |
           git config user.name "vibe-veille[bot]"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html design-2027-STATUS.md
+          git add index.html design-2027-STATUS.md design-queue/frag-index.txt
           if git diff --cached --quiet; then
             echo "Rien à committer."
           else
