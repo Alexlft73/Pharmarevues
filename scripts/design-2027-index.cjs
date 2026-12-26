@@ -38,7 +38,7 @@ function counts(h) {
 const avant = counts(html);
 L('AVANT : ' + JSON.stringify(avant) + ' | taille ' + html.length);
 
-if (html.includes('#714B67') && html.includes('id="pvnav"')) {
+if (html.includes('--bleu:#714B67') && html.includes('id="pvnav"')) {
   L('✅ index.html déjà en design 2027 + nav — rien à faire.');
   fs.writeFileSync(path.join(ROOT, 'design-2027-STATUS.md'), '# Design 2027 index — DÉJÀ DÉPLOYÉ\n\n' + status.map(s => '- ' + s).join('\n') + '\n');
   process.exit(0);
@@ -116,6 +116,15 @@ if (!found.includes('tokens sombre (pv-skin)')) {
 }
 L('ancres design : ✓ ' + found.join(', '));
 if (miss.length) L('ancres non trouvées (informationnelles) : ' + miss.join(', '));
+/* DIAGNOSTIC : dumper les fragments CSS utiles pour ajuster les ancres */
+const diag = [];
+const dmp = (tag, re) => { const m = out.match(re); diag.push(tag + ' : ' + (m ? JSON.stringify(m[0].slice(0, 400)) : 'ABSENT')); };
+dmp(':root', /:root\{[^}]*\}/);
+dmp('body-font', /body\{font-family:[^}]*\}/);
+dmp('header-1', /header\{[^}]*\}/);
+dmp('html.dark', /html\.dark\{[^}]*\}/);
+dmp('header h1', /header h1\{[^}]*\}/);
+diag.forEach(d => L('DIAG ' + d));
 
 /* ---------- 3. nav + rail + metas ---------- */
 if (!out.includes('id="pvnav"')) {
