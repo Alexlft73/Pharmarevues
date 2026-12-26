@@ -117,6 +117,22 @@ html.dark .pmoa{color:var(--encre)}
 body{padding-left:216px}
 @media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
 @media print{#pvnav{display:none}body{padding-left:0}}
+
+/* ==== BARRE HORIZONTALE PERMANENTE (design 2027) ==== */
+#pvtop{position:fixed;top:0;left:0;right:0;height:48px;background:var(--carte,var(--bg,#fff));border-bottom:1px solid var(--bord,var(--line,#E9E5E9));display:flex;align-items:center;gap:10px;padding:0 14px;z-index:95;box-sizing:border-box}
+#pvtop .pvt-b{font-size:1.15rem;text-decoration:none;flex:0 0 auto}
+#pvtop .pvt-t{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;-webkit-overflow-scrolling:touch}
+#pvtop .pvt-t::-webkit-scrollbar{display:none}
+#pvtop .pvt-t a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.8rem;white-space:nowrap;transition:all .18s}
+#pvtop .pvt-t a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvtop .pvt-t a i{font-style:normal;width:18px;height:18px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:700;flex:0 0 auto}
+#pvnav{top:48px}
+#ctrl{top:62px}
+th{top:48px}
+header{top:48px}
+body{padding-top:48px;padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvtop{display:none}body{padding-top:0;padding-left:0}}
 </style>
 <style id="pv-skin">
 /* ===== PV-SKIN éditorial 2027 : finitions + bascule clair/sombre (ne pas supprimer) ===== */
@@ -198,6 +214,7 @@ html.dark body::before{background:radial-gradient(56rem 32rem at 50% -12%,rgba(1
 </style>
 </head>
 <body>
+<div id="pvtop"><a class="pvt-b" href="index.html" title="PharmaVeille">📘</a><nav class="pvt-t"><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a></nav></div>
 <nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
 <div class="wrap">
 <header>
