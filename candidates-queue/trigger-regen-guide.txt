@@ -1,0 +1,1 @@
+Déclencheur non-JSON : régénération du guide avec le template uniformisé (aucune entrée à injecter).
