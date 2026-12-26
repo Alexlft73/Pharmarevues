@@ -12,10 +12,58 @@ function fail(msg) { console.error('❌ VALIDATION: ' + msg); process.exit(1); }
 
 let html = fs.readFileSync(IDX, 'utf8');
 
+// ---------- 0. RÉPARATION 26/12 : header dupliqué (salve design 2027) ----------
+const repairLog = [];
+(function repairHeader(){
+  const first = html.indexOf('<header');
+  if (first < 0) { repairLog.push('aucun <header> — rien à réparer'); }
+  else {
+    const e0 = html.indexOf('</header>', first);
+    if (e0 < 0) { repairLog.push('⚠ </header> introuvable pour le 1er header'); }
+    else {
+      const end0 = e0 + 9;
+      const block = html.slice(first, end0);
+      const second = html.indexOf('<header', end0);
+      if (second >= 0) {
+        const e1 = html.indexOf('</header>', second);
+        const block2 = html.slice(second, e1 + 9);
+        if (block === block2) { html = html.slice(0, second) + html.slice(second + block2.length); repairLog.push('✅ HEADER DUPLIQUÉ SUPPRIMÉ (' + block.length + ' octets, occurrence identique)'); }
+        else {
+          repairLog.push('⚠ 2 headers DIFFÉRENTS — diagnostic (rien supprimé) :');
+          repairLog.push('H1(' + block.length + ') : ' + JSON.stringify(block.slice(0, 700)));
+          repairLog.push('H2(' + block2.length + ') : ' + JSON.stringify(block2.slice(0, 700)));
+        }
+      } else {
+        const b = html.indexOf('<body');
+        const occ = []; let p = b;
+        while (occ.length < 5) { p = html.indexOf('PharmaVeille', p + 1); if (p < 0) break; occ.push(p); }
+        repairLog.push('un seul <header> — occurrences « PharmaVeille » après <body> : ' + occ.length + ' ' + JSON.stringify(occ));
+        occ.slice(0, 3).forEach((o, i) => repairLog.push('OCC' + (i + 1) + ' : ' + JSON.stringify(html.slice(Math.max(0, o - 200), o + 400))));
+      }
+    }
+  }
+  fs.writeFileSync(IDX, html);
+  if (repairLog.length) console.log('🔧 Réparation : ' + repairLog[0]);
+})();
+function noNewFinish(msg){
+  console.log(msg);
+  let guideOk = false;
+  try {
+    const R0 = eval(q(/const REVUES = (\[[\s\S]*?\n]);/, html));
+    const tpl = fs.readFileSync(path.join(ROOT, 'scripts', 'filtre-template.html'), 'utf8');
+    if (!tpl.includes('__DATA__')) fail('template filtre invalide');
+    fs.writeFileSync(path.join(ROOT, 'guide-filtres.html'), tpl.replace('__DATA__', JSON.stringify(R0)));
+    guideOk = true;
+    console.log('✅ guide-filtres.html régénéré (' + R0.length + ' revues)');
+  } catch (e) { console.log('⚠ guide non régénéré : ' + e.message); }
+  fs.writeFileSync(path.join(ROOT, 'INJECTION_LOG.md'), '# Injection automatique\n\n- ' + msg + '\n- guide régénéré : ' + (guideOk ? 'oui' : 'non') + '\n\n## Réparation 26/12\n' + repairLog.map(x => '- ' + x).join('\n') + '\n');
+  process.exit(0);
+}
+
 // ---------- 1. File de candidates ----------
 const queueDir = path.join(ROOT, 'candidates-queue');
 const files = fs.existsSync(queueDir) ? fs.readdirSync(queueDir).filter(f => f.endsWith('.json')).sort() : [];
-if (!files.length) { fs.writeFileSync(path.join(ROOT, 'INJECTION_LOG.md'), '# Injection automatique\n\n- File vide — aucune entrée traitée.\n'); console.log('File vide — rien à faire.'); process.exit(0); }
+if (!files.length) { noNewFinish('File vide — aucune entrée traitée.'); }
 const TY = { 'Médicament': 'Médicament', 'Complément': 'Complément alimentaire', 'Officine': 'Officine', 'Alimentation': 'Alimentation', 'Vaccin': 'Vaccin', 'Alerte': 'Alerte', 'Économie': 'Économie' };
 function toCanvas(c) {
   if (c.titre && c.type) return c; // déjà au schéma canvas
@@ -50,10 +98,7 @@ dup.concat(dupR).forEach(c => skipped.push('DOUBLON: ' + (c.titre || c.des || '?
 newRevues.forEach(c => ['dom','type','n','dt','titre','subst','res','src'].forEach(k => { if (c[k] === undefined) fail('Champ manquant "' + k + '" dans: ' + c.titre); }));
 newRecos.forEach(c => ['spe','org','dt','titre','res','src'].forEach(k => { if (c[k] === undefined) fail('Champ manquant "' + k + '" (RECO): ' + c.titre); }));
 if (!newRevues.length && !newRecos.length) {
-  fs.writeFileSync(path.join(ROOT, 'INJECTION_LOG.md'), '# Injection automatique\n\n- Aucune nouvelle entrée : ' + skipped.length + ' doublon(s) écarté(s).\n\n## Écartés\n' + skipped.map(x => '- ' + x).join('\n') + '\n');
-  console.log('Aucune nouvelle entrée (tout en doublon).');
-  skipped.forEach(s => console.log('  ' + s)); process.exit(0);
-}
+  noNewFinish('Aucune nouvelle entrée : ' + skipped.length + ' doublon(s) écarté(s).'); }
 
 // ---------- 3. Injection REVUES ----------
 const a1 = '\n];\n\nconst MONTHS';
@@ -125,6 +170,6 @@ console.log('✅ depliant recalé : ' + R2.length + ' revues · ' + nComp + ' co
 // ---------- 9. Résumé pour le message de commit ----------
 const summary = ['Injection auto: +' + newRevues.length + ' REVUES, +' + newRecos.length + ' RECO (base ' + R2.length + '/' + RC2.length + ')'];
 if (skipped.length) summary.push('écartés: ' + skipped.length);
-fs.writeFileSync(path.join(ROOT, 'INJECTION_LOG.md'), '# Injection automatique\n\n- REVUES: +' + newRevues.length + ' → ' + R2.length + '\n- RECO: +' + newRecos.length + ' → ' + RC2.length + '\n- NEW: ' + (newRevues.length + newRecos.length) + '\n\n## Écartés\n' + (skipped.map(s => '- ' + s).join('\n') || '- aucun') + '\n');
+fs.writeFileSync(path.join(ROOT, 'INJECTION_LOG.md'), '# Injection automatique\n\n- REVUES: +' + newRevues.length + ' → ' + R2.length + '\n- RECO: +' + newRecos.length + ' → ' + RC2.length + '\n- NEW: ' + (newRevues.length + newRecos.length) + '\n\n## Réparation 26/12\n' + repairLog.map(x => '- ' + x).join('\n') + '\n\n## Écartés\n' + (skipped.map(s => '- ' + s).join('\n') || '- aucun') + '\n');
 skipped.forEach(s => console.log('⚠️ ' + s));
 console.log('OK');
