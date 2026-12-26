@@ -198,6 +198,18 @@ html.dark #pkcard td{border-bottom-color:var(--bord)}
 html.dark #pkcard .sec{border-top-color:var(--bord)}
 html.dark #pkcard a{color:#5BC0BB;border-bottom-color:rgba(91,192,187,.35)}
 html.dark #pkcard h3{color:var(--gris)}
+
+/* ==== SIDEBAR 2027 (maquette numérotée) ==== */
+#pvnav{position:fixed;left:0;top:0;bottom:0;width:216px;background:var(--carte,var(--bg,#fff));border-right:1px solid var(--bord,var(--line,#E9E5E9));padding:18px 12px;overflow-y:auto;z-index:90;box-sizing:border-box}
+#pvnav .pvnav-t{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.02rem;color:var(--encre,var(--ink,#1F1B20));padding:6px 10px 14px;border-bottom:1px solid var(--bord,var(--line,#E9E5E9));margin-bottom:10px}
+#pvnav .pvnav-t span{margin-left:6px}
+#pvnav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.85rem;margin-bottom:2px;transition:all .18s}
+#pvnav a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvnav a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700;flex:0 0 auto}
+#pvnav a.pvnav-g{margin-top:10px;color:#0A9491}
+body{padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvnav{display:none}body{padding-left:0}}
 </style>
 <style id="pv-watercolor">
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(900px 500px at 50% -12%,rgba(113,75,103,.05),transparent 65%),linear-gradient(180deg,#FDFCFD 0%,#F9F7F9 100%)}
@@ -205,6 +217,7 @@ html.dark body::before{background:radial-gradient(900px 500px at 50% -12%,rgba(1
 </style>
 </head>
 <body>
+<nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
 <div class="wrap">
 <header>
 <button id="themeBtn" class="themebtn" aria-label="Basculer le mode sombre"></button>
