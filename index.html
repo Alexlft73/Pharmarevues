@@ -10,17 +10,18 @@
 <title>PharmaVeille — Revues de recherche clinique</title>
 <style>
   :root{
-    --bg:#f4f6f9; --card:#ffffff; --ink:#16213a; --muted:#5b6478; --line:#e3e8f0;
-    --accent:#714B67; --accent2:#0b3f66;
-    --n1:#047857; --n2:#2563eb; --n3:#d97706; --n4:#7c3aed; --n5:#64748b;
-    --compl:#c2410c; --med:#714B67; --vac:#0f766e; --ale:#b91c1c;
-    --off:#334155; --eco:#9d174d; --ali:#4d7c0f;
+    --bg:#FBFAFB; --card:#ffffff; --ink:#1F1B20; --muted:#837B86; --line:#E9E5E9;
+    --accent:#714B67; --accent2:#5C3B53;
+    --n1:#2F7D5B; --n2:#46698A; --n3:#9A6A2F; --n4:#8B7BA8; --n5:#837B86;
+    --compl:#A87F1F; --med:#714B67; --vac:#0A9491; --ale:#A94A5C;
+    --off:#544C56; --eco:#96547E; --ali:#4A7D62;
+    --serif:'Playfair Display','Freight Display Pro','Lora',Georgia,'Times New Roman',serif; --sans:'Inter','Inter var',-apple-system,'Segoe UI Variable','Segoe UI',Roboto,system-ui,sans-serif;
   }
   *{box-sizing:border-box; margin:0; padding:0}
-  body{font-family:"Segoe UI", system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; padding-bottom:60px; -webkit-font-smoothing:antialiased}
-  header{background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; padding:26px 20px 20px}
+  body{font-family:var(--sans); background:var(--bg); color:var(--ink); line-height:1.6; padding-bottom:60px; -webkit-font-smoothing:antialiased}
+  header{background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-align:center; padding:26px 20px 20px}header::after{content:"";display:block;width:56px;height:2px;background:var(--accent);margin:16px auto 0}
   .hwrap{max-width:1060px; margin:0 auto}
-  header h1{font-family:var(--serif);font-size:2.05rem;font-weight:500;letter-spacing:-.005em;color:var(--encre)}
+  header h1{font-family:var(--serif);font-size:2.05rem;font-weight:500;letter-spacing:-.005em;color:var(--ink)}
   header .tag{opacity:.92; font-size:.95rem; margin-top:4px}
   .meta{display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; font-size:.82rem}
   .meta span{background:rgba(255,255,255,.14); padding:4px 10px; border-radius:99px}
@@ -80,9 +81,9 @@
   .printbtn{background:var(--accent); color:#fff; border:none; border-radius:10px; padding:10px 16px; font-size:.92rem; cursor:pointer; font-weight:600}
   .printbtn:hover{background:var(--accent2)}
   .tabs{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap}
-  .tab{background:rgba(255,255,255,.15); border:1.5px solid rgba(255,255,255,.4); color:#fff; padding:7px 14px; border-radius:9px; cursor:pointer; font-size:.9rem}
+  .tab{background:rgba(113,75,103,.06); border:1.5px solid var(--line); color:var(--ink); padding:7px 14px; border-radius:9px; cursor:pointer; font-size:.9rem}
   .tab:hover{background:rgba(255,255,255,.25)}
-  .tab.on{background:#fff; color:var(--accent2); font-weight:700; border-color:#fff}
+  .tab.on{background:var(--accent); color:#fff; font-weight:700; border-color:var(--accent)}
   .b-ind{background:var(--n1)} .b-mix{background:var(--n3)} .b-indu{background:var(--ale)} .b-ver{background:var(--n5)}
   .coib{margin-top:9px; background:#fbf6ee; border:1px solid #ecd9bd; border-radius:9px; padding:8px 12px; font-size:.83rem; color:#6b4d17}
   .coib b{color:#8a5a12}
@@ -283,7 +284,7 @@ body{transition:background .25s ease,color .25s ease}
 ::-webkit-scrollbar-thumb{background:#c3cfe0;border-radius:8px;border:2px solid transparent;background-clip:content-box}
 ::-webkit-scrollbar-thumb:hover{background:#9fb2cc;border:2px solid transparent;background-clip:content-box}
 ::-webkit-scrollbar-track{background:transparent}
-.themebtn{position:absolute;top:14px;right:16px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);color:#fff;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);transition:transform .18s,background .18s}
+.themebtn{position:absolute;top:14px;right:16px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);transition:transform .18s,background .18s}
 .themebtn:hover{background:rgba(255,255,255,.3);transform:scale(1.07)}
 .themebtn:active{transform:scale(.93)}
 @media print{.themebtn{display:none}}
@@ -479,6 +480,13 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 html.dark{background:#1A1318}
 html.dark body::before{background:radial-gradient(56rem 32rem at 50% -12%,rgba(185,154,174,.07),transparent 65%),linear-gradient(180deg,#1C141B 0%,#181017 100%)}
 @media print{html,body{background:#fff !important}body::before{content:none}}
+
+/* design 2027 éditorial */
+::selection{background:rgba(113,75,103,.18)}
+html{scrollbar-color:rgba(113,75,103,.22) transparent}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:rgba(113,75,103,.22);border-radius:8px}
+::-webkit-scrollbar-track{background:transparent}
 </style>
 </head>
 <body>
