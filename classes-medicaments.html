@@ -9,13 +9,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PharmaVeille · Classes de médicaments</title>
 <style>
-:root{--bleu:#0e7490;--teal:#0f766e;--encre:#0f172a;--gris:#64748b;--fond:#f1f5f9;--carte:#ffffff;--vert:#15803d;--ambre:#b45309;--rouge:#b91c1c;--bord:#e2e8f0}
+:root{--bleu:#714B67;--teal:#0A9491;--encre:#1F1B20;--gris:#837B86;--fond:#FBFAFB;--carte:#ffffff;--vert:#2F7D5B;--ambre:#9A6A2F;--rouge:#A94A5C;--bord:#E9E5E9;--corps:#544C56;--bord-2:#D8D2D8;--serif:'Playfair Display','Freight Display Pro','Lora',Georgia,'Times New Roman',serif;--sans:'Inter','Inter var',-apple-system,'Segoe UI Variable','Segoe UI',Roboto,system-ui,sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--fond);color:var(--encre);line-height:1.55}
+body{font-family:var(--sans);background:var(--fond);color:var(--encre);line-height:1.6;-webkit-font-smoothing:antialiased}::selection{background:rgba(113,75,103,.18)}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:rgba(113,75,103,.22);border-radius:8px}
 .wrap{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
-header{background:linear-gradient(135deg,var(--teal),var(--bleu));color:#fff;border-radius:16px;padding:26px 24px 22px;margin-bottom:16px;box-shadow:0 6px 18px rgba(15,118,110,.25)}
-header h1{font-size:1.5rem;letter-spacing:.2px}
-header .sub{margin-top:6px;font-size:.95rem;opacity:.92}
+header{background:var(--carte);border:1px solid var(--bord);border-radius:10px;padding:44px 32px 38px;margin-bottom:20px;box-shadow:none;text-align:center;position:relative}header::after{content:"";display:block;width:56px;height:2px;background:var(--bleu);margin:16px auto 0}
+header h1{font-family:var(--serif);font-size:2.05rem;font-weight:500;letter-spacing:-.005em;color:var(--encre)}
+header .sub{margin-top:12px;font-size:.95rem;opacity:1;color:var(--gris);max-width:720px;margin-left:auto;margin-right:auto;line-height:1.65}
 .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
 #q{flex:1;min-width:220px;padding:11px 14px;border:1.5px solid var(--bord);border-radius:12px;font-size:1rem;background:#fff;transition:border-color .2s}
 #q:focus{outline:none;border-color:var(--bleu);box-shadow:0 0 0 3px rgba(14,116,144,.12)}
@@ -23,7 +23,7 @@ header .sub{margin-top:6px;font-size:.95rem;opacity:.92}
 #chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .chip{border:1.5px solid var(--bord);background:#fff;border-radius:999px;padding:6px 13px;font-size:.87rem;cursor:pointer;color:#334155;transition:all .18s}
 .chip:hover{border-color:var(--bleu);color:var(--bleu)}
-.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip.on{background:var(--bleu);border-color:var(--bleu);color:#fff}
 .chip .c{margin-left:6px;font-size:.75rem;opacity:.75}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
 .ccard{display:flex;flex-direction:column;gap:7px;text-align:left;background:var(--carte);border:1.5px solid var(--bord);border-left:5px solid #999;border-radius:14px;padding:16px 15px 13px;cursor:pointer;transition:transform .16s,box-shadow .16s,border-color .16s}
@@ -63,7 +63,7 @@ footer{margin-top:26px;font-size:.8rem;color:var(--gris);text-align:center;borde
 .vtgl{display:flex;gap:8px;flex:0 0 auto}
 .vtgl button{border:1.5px solid var(--bord);background:#fff;border-radius:999px;padding:7px 15px;font-size:.86rem;font-weight:600;cursor:pointer;color:#334155;transition:all .18s}
 .vtgl button:hover{border-color:var(--bleu);color:var(--bleu)}
-.vtgl button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.vtgl button.on{background:var(--bleu);border-color:var(--bleu);color:#fff}
 .phead{display:flex;gap:16px;align-items:center;color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:16px;box-shadow:0 8px 22px rgba(15,23,42,.16)}
 .phead .pic{font-size:2.4rem;line-height:1;background:rgba(255,255,255,.22);border:1.5px solid rgba(255,255,255,.4);border-radius:999px;width:64px;height:64px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
 .phead h3{font-size:1.22rem;color:#fff;letter-spacing:.2px}
@@ -105,6 +105,18 @@ html.dark .pgroup{color:#7dd3fc}
 html.dark .pmoa{color:var(--encre)}
 @media (max-width:640px){.vtgl{width:100%}}
 
+
+/* ==== SIDEBAR 2027 (maquette numérotée) ==== */
+#pvnav{position:fixed;left:0;top:0;bottom:0;width:216px;background:var(--carte,var(--bg,#fff));border-right:1px solid var(--bord,var(--line,#E9E5E9));padding:18px 12px;overflow-y:auto;z-index:90;box-sizing:border-box}
+#pvnav .pvnav-t{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.02rem;color:var(--encre,var(--ink,#1F1B20));padding:6px 10px 14px;border-bottom:1px solid var(--bord,var(--line,#E9E5E9));margin-bottom:10px}
+#pvnav .pvnav-t span{margin-left:6px}
+#pvnav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.85rem;margin-bottom:2px;transition:all .18s}
+#pvnav a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvnav a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700;flex:0 0 auto}
+#pvnav a.pvnav-g{margin-top:10px;color:#0A9491}
+body{padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvnav{display:none}body{padding-left:0}}
 </style>
 <style id="pv-skin">
 
@@ -122,8 +134,8 @@ body{transition:background .25s ease,color .25s ease}
 @media print{.themebtn{display:none}}
 
 /* — Finitions mode clair — */
-header{position:relative;overflow:hidden;background:linear-gradient(130deg,#0f766e 0%,#0e7490 100%)}
-header::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(560px 220px at 90% -40%,rgba(125,211,252,.28),transparent 60%),radial-gradient(420px 200px at -6% 110%,rgba(52,211,153,.22),transparent 60%)}
+/* header éditorial 2027 */
+/* halos 2027 supprimés */
 header h1{position:relative;z-index:1}
 header .sub{position:relative;z-index:1}
 header h1{font-size:1.6rem;font-weight:800;letter-spacing:.3px}
@@ -132,10 +144,7 @@ header h1{font-size:1.6rem;font-weight:800;letter-spacing:.3px}
 .sheet{border-radius:17px}
 
 /* — Mode sombre — */
-html.dark{
-  --bleu:#38bdf8;--teal:#2dd4bf;--encre:#e7eefb;--gris:#95a5c2;--fond:#0a1120;--carte:#101a30;
-  --vert:#4ade80;--ambre:#fbbf24;--rouge:#f87171;--bord:#22334f;
-}
+html.dark{--bleu:#B99AAE;--teal:#5BC0BB;--encre:#EFE9EC;--gris:#988D9E;--fond:#1A1318;--carte:#221A23;--vert:#6FCF97;--ambre:#E3C089;--rouge:#F2A9B6;--bord:#342837;--corps:#C4B8C7;--bord-2:#453747;}
 html.dark ::selection{background:rgba(45,212,191,.28)}
 html.dark ::-webkit-scrollbar-thumb{background:#2a3c5e;border:2px solid transparent;background-clip:content-box}
 html.dark input::placeholder{color:#5b6b8a}
@@ -176,34 +185,17 @@ html.dark a:focus-visible,html.dark button:focus-visible{outline-color:var(--ble
 
 </style>
 <style id="pv-watercolor">
-/* Fond aquarelle turquoise/orange v4 (encore plus vive) (17/11/2026) — suit le bouton thème (html.dark). Ne pas supprimer. */
-html{background:#f0fbf7}
+/* Fond éditorial aurore — design 2027 (suit html.dark). Ne pas supprimer. */
+html{background:#FBFAFB}
 body{background:transparent !important}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
-radial-gradient(62rem 42rem at 6% -8%,rgba(45,212,191,.82),rgba(45,212,191,0) 64%),
-radial-gradient(48rem 36rem at 106% 0%,rgba(255,159,64,.75),rgba(255,159,64,0) 60%),
-radial-gradient(56rem 42rem at 98% 88%,rgba(45,212,191,.58),rgba(45,212,191,0) 62%),
-radial-gradient(42rem 32rem at -6% 96%,rgba(255,159,64,.50),rgba(255,159,64,0) 58%),
-radial-gradient(36rem 26rem at 50% 42%,rgba(255,255,255,.55),rgba(255,255,255,0) 72%),
-linear-gradient(155deg,#ffffff 0%,#e6faf5 40%,#fff2e0 76%,#fcead2 100%)}
-html.dark{background:#0a1320}
-html.dark body::before{background:
-radial-gradient(62rem 42rem at 6% -8%,rgba(45,212,191,.32),rgba(45,212,191,0) 64%),
-radial-gradient(48rem 36rem at 106% 0%,rgba(251,146,60,.20),rgba(251,146,60,0) 60%),
-radial-gradient(56rem 42rem at 98% 88%,rgba(45,212,191,.24),rgba(45,212,191,0) 62%),
-radial-gradient(42rem 32rem at -6% 96%,rgba(251,146,60,.15),rgba(251,146,60,0) 58%),
-linear-gradient(155deg,#101d2b 0%,#0a1320 45%,#181412 100%)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(56rem 32rem at 50% -12%,rgba(113,75,103,.05),transparent 65%),linear-gradient(180deg,#FDFCFD 0%,#F9F7F9 100%)}
+html.dark{background:#1A1318}
+html.dark body::before{background:radial-gradient(56rem 32rem at 50% -12%,rgba(185,154,174,.07),transparent 65%),linear-gradient(180deg,#1C141B 0%,#181017 100%)}
 @media print{html,body{background:#fff !important}body::before{content:none}}
-
-/* Bandeau aux couleurs de l'aquarelle */
-header{background:linear-gradient(135deg,#0d9488 0%,#2dd4bf 46%,#ff9f40 100%) !important;text-shadow:0 1px 2px rgba(0,0,0,.18)}
-header::before{background:radial-gradient(720px 280px at 88% -50%,rgba(255,159,64,.38),transparent 60%),radial-gradient(560px 240px at -8% 115%,rgba(45,212,191,.34),transparent 60%) !important}
-html.dark header{background:linear-gradient(130deg,#0b3f35 0%,#0d5747 52%,#7a4a14 125%) !important}
-html.dark header::before{background:radial-gradient(720px 280px at 88% -50%,rgba(255,159,64,.18),transparent 60%),radial-gradient(560px 240px at -8% 115%,rgba(45,212,191,.16),transparent 60%) !important}
-@media print{header{background:#fff !important;text-shadow:none !important}}
 </style>
 </head>
 <body>
+<nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
 <div class="wrap">
 <header>
 <button id="themeBtn" class="themebtn" aria-label="Basculer le mode sombre"></button>

@@ -9,10 +9,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PharmaVeille — Fiches Médicaments pro / patient</title>
 <style>
-:root{--ink:#0f172a;--mut:#64748b;--line:#e2e8f0;--bg:#f8fafc;--acc:#0d5b8c;--pro:#0d5b8c;--pat:#0f766e;
---n1:#047857;--n2:#2563eb;--n3:#d97706;--n4:#7c3aed;--n5:#64748b}
+:root{--ink:#1F1B20;--mut:#837B86;--line:#E9E5E9;--bg:#FBFAFB;--corps:#544C56;--bord-2:#D8D2D8;--acc:#714B67;--pro:#714B67;--pat:#0A9491;--serif:'Playfair Display','Freight Display Pro','Lora',Georgia,'Times New Roman',serif;--sans:'Inter','Inter var',-apple-system,'Segoe UI Variable','Segoe UI',Roboto,system-ui,sans-serif;
+--n1:#2F7D5B;--n2:#5E7F9E;--n3:#B08A3E;--n4:#8F6A82;--n5:#7A7480}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 1px 4px rgba(15,23,42,.06)}
 header h1{font-size:17px;white-space:nowrap}
 header h1 span{color:var(--acc)}
@@ -76,6 +76,21 @@ html.dark .illu .card{stroke:#33517c}
 .illu .lbl{font:600 13.5px 'Segoe UI',system-ui,sans-serif}
 .illu .cap{font:600 12.5px 'Segoe UI',system-ui,sans-serif}
 .illu .sm{font:500 12px 'Segoe UI',system-ui,sans-serif}
+
+/* design 2027 éditorial */
+h1{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}::selection{background:rgba(113,75,103,.18)}
+
+/* ==== SIDEBAR 2027 (maquette numérotée) ==== */
+#pvnav{position:fixed;left:0;top:0;bottom:0;width:216px;background:var(--carte,var(--bg,#fff));border-right:1px solid var(--bord,var(--line,#E9E5E9));padding:18px 12px;overflow-y:auto;z-index:90;box-sizing:border-box}
+#pvnav .pvnav-t{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.02rem;color:var(--encre,var(--ink,#1F1B20));padding:6px 10px 14px;border-bottom:1px solid var(--bord,var(--line,#E9E5E9));margin-bottom:10px}
+#pvnav .pvnav-t span{margin-left:6px}
+#pvnav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.85rem;margin-bottom:2px;transition:all .18s}
+#pvnav a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvnav a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700;flex:0 0 auto}
+#pvnav a.pvnav-g{margin-top:10px;color:#0A9491}
+body{padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvnav{display:none}body{padding-left:0}}
 </style>
 <style id="pv-skin">
 
@@ -161,6 +176,7 @@ linear-gradient(155deg,#101d2b 0%,#0a1320 45%,#181412 100%)}
 </style>
 </head>
 <body>
+<nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
 <header>
   <button id="back" onclick="showList()">← Liste</button>
   <button id="themeBtn" class="themebtn" aria-label="Basculer le mode sombre"></button>
