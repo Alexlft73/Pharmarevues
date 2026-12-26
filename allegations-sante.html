@@ -13,14 +13,14 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>PharmaVeille · Allégations santé — preuves, non-preuves, dangers</title>
 <style>
-:root{--bleu:#0e7490;--teal:#0f766e;--encre:#0f172a;--gris:#64748b;--fond:#f1f5f9;--carte:#ffffff;--vert:#15803d;--ambre:#b45309;--rouge:#b91c1c;--bord:#e2e8f0}
-html.dark{--encre:#e2e8f0;--fond:#0b1120;--carte:#151b28;--bord:#28324a;--gris:#94a3b8}
+:root{--bleu:#714B67;--teal:#0A9491;--encre:#1F1B20;--gris:#837B86;--fond:#FBFAFB;--carte:#ffffff;--vert:#2F7D5B;--ambre:#9A6A2F;--rouge:#A94A5C;--bord:#E9E5E9;--corps:#544C56;--bord-2:#D8D2D8;--serif:'Playfair Display','Freight Display Pro','Lora',Georgia,'Times New Roman',serif;--sans:'Inter','Inter var',-apple-system,'Segoe UI Variable','Segoe UI',Roboto,system-ui,sans-serif}
+html.dark{--bleu:#B99AAE;--teal:#5BC0BB;--encre:#EFE9EC;--gris:#988D9E;--fond:#1A1318;--carte:#221A23;--vert:#6FCF97;--ambre:#E3C089;--rouge:#F2A9B6;--bord:#342837;--corps:#C4B8C7}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--fond);color:var(--encre);line-height:1.5}
+body{font-family:var(--sans);background:var(--fond);color:var(--encre);line-height:1.6;-webkit-font-smoothing:antialiased}::selection{background:rgba(113,75,103,.18)}html{scrollbar-color:rgba(113,75,103,.22) transparent}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:rgba(113,75,103,.22);border-radius:8px}::-webkit-scrollbar-track{background:transparent}
 .wrap{max-width:1280px;margin:0 auto;padding:18px 16px 40px}
-header{background:linear-gradient(135deg,var(--teal),var(--bleu));color:#fff;border-radius:16px;padding:26px 24px 22px;margin-bottom:16px;box-shadow:0 6px 18px rgba(15,23,42,.12);position:relative}
-header h1{font-size:1.5rem;letter-spacing:.2px;margin-right:44px}
-header .sub{margin-top:6px;font-size:.95rem;opacity:.92;max-width:900px}
+header{background:var(--carte);border:1px solid var(--bord);border-radius:10px;padding:44px 32px 38px;margin-bottom:20px;box-shadow:none;text-align:center;position:relative}header::after{content:"";display:block;width:56px;height:2px;background:var(--bleu);margin:16px auto 0}
+header h1{font-family:var(--serif);font-size:2.05rem;font-weight:500;letter-spacing:-.005em;color:var(--encre);margin-right:44px}
+header .sub{margin-top:12px;font-size:.95rem;opacity:1;color:var(--gris);max-width:720px;margin-left:auto;margin-right:auto;line-height:1.65}
 .themebtn{position:absolute;top:18px;right:18px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.15);color:#fff;font-size:1rem;cursor:pointer}
 html.dark .themebtn{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.08)}
 .bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
@@ -31,7 +31,7 @@ html.dark .themebtn{border-color:rgba(255,255,255,.35);background:rgba(255,255,2
 #chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .chip{border:1.5px solid var(--bord);background:var(--carte);color:var(--encre);border-radius:999px;padding:6px 13px;font-size:.87rem;cursor:pointer;transition:all .18s}
 .chip:hover{border-color:var(--bleu)}
-.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip.on{background:var(--bleu);border-color:var(--bleu);color:#fff}
 .twrap{background:var(--carte);border:1.5px solid var(--bord);border-radius:16px;overflow:auto;max-height:78vh;box-shadow:0 8px 26px rgba(15,23,42,.08)}
 table{border-collapse:collapse;width:100%;min-width:860px}
 thead th{position:sticky;top:0;background:var(--carte);z-index:2;text-align:left;font-size:.78rem;text-transform:uppercase;letter-spacing:.5px;color:var(--gris);padding:12px 14px;border-bottom:2px solid var(--bord)}
@@ -55,8 +55,8 @@ tbody tr:hover{background:rgba(14,116,144,.05)}
 .note a{color:var(--teal);font-weight:600}
 @media (max-width:640px){header h1{font-size:1.2rem;margin-right:40px}.twrap{max-height:70vh}}
 /*PV-RAIL-v1*/
-.pv-rail{position:fixed;z-index:80;display:flex;gap:2px;background:linear-gradient(180deg,var(--accent,#0d5b8c),var(--accent2,#0b3f66));box-shadow:2px 0 10px rgba(20,40,80,.15)}
-html.dark .pv-rail{background:linear-gradient(180deg,#0b1220,#101b2e);box-shadow:2px 0 10px rgba(0,0,0,.45)}
+.pv-rail{position:fixed;z-index:80;display:flex;gap:2px;background:linear-gradient(180deg,var(--accent,#714B67),var(--accent2,#5C3B53));box-shadow:2px 0 10px rgba(20,40,80,.15)}
+html.dark .pv-rail{background:linear-gradient(180deg,#3A2434,#2A1A26);box-shadow:2px 0 10px rgba(0,0,0,.45)}
 .pv-rail a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:64px;padding:8px 6px;color:#fff;text-decoration:none;border-radius:10px;font-size:.62rem;line-height:1.1;text-align:center;-webkit-tap-highlight-color:transparent}
 .pv-rail a .pv-i{font-size:1.15rem}
 .pv-rail a:visited{color:#fff}
@@ -83,8 +83,56 @@ td{overflow-wrap:break-word}
 }
 @media (min-width:641px){table{max-width:100%}}
 </style>
+<style id="pv-watercolor">
+/* Fond éditorial aurore — design 2027 (suit html.dark). Ne pas supprimer. */
+html{background:#FBFAFB}
+body{background:transparent !important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(56rem 32rem at 50% -12%,rgba(113,75,103,.05),transparent 65%),linear-gradient(180deg,#FDFCFD 0%,#F9F7F9 100%)}
+html.dark{background:#1A1318}
+html.dark body::before{background:radial-gradient(56rem 32rem at 50% -12%,rgba(185,154,174,.07),transparent 65%),linear-gradient(180deg,#1C141B 0%,#181017 100%)}
+@media print{html,body{background:#fff !important}body::before{content:none}}
+
+/* ==== SIDEBAR 2027 (maquette numérotée) ==== */
+#pvnav{position:fixed;left:0;top:0;bottom:0;width:216px;background:var(--carte,var(--bg,#fff));border-right:1px solid var(--bord,var(--line,#E9E5E9));padding:18px 12px;overflow-y:auto;z-index:90;box-sizing:border-box}
+#pvnav .pvnav-t{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.02rem;color:var(--encre,var(--ink,#1F1B20));padding:6px 10px 14px;border-bottom:1px solid var(--bord,var(--line,#E9E5E9));margin-bottom:10px}
+#pvnav .pvnav-t span{margin-left:6px}
+#pvnav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.85rem;margin-bottom:2px;transition:all .18s}
+#pvnav a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvnav a i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700;flex:0 0 auto}
+#pvnav a.pvnav-g{margin-top:10px;color:#0A9491}
+body{padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvnav{display:none}body{padding-left:0}}
+
+/* ==== BARRE HORIZONTALE PERMANENTE (design 2027) ==== */
+#pvtop{position:fixed;top:0;left:0;right:0;height:48px;background:var(--carte,var(--bg,#fff));border-bottom:1px solid var(--bord,var(--line,#E9E5E9));display:flex;align-items:center;gap:10px;padding:0 14px;z-index:95;box-sizing:border-box}
+#pvtop .pvt-b{font-size:1.15rem;text-decoration:none;flex:0 0 auto}
+#pvtop .pvt-t{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;-webkit-overflow-scrolling:touch}
+#pvtop .pvt-t::-webkit-scrollbar{display:none}
+#pvtop .pvt-t a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;color:var(--corps,var(--mut,#544C56));text-decoration:none;font-size:.8rem;white-space:nowrap;transition:all .18s}
+#pvtop .pvt-t a:hover{background:rgba(113,75,103,.08);color:#714B67}
+#pvtop .pvt-t a i{font-style:normal;width:18px;height:18px;border-radius:50%;background:rgba(113,75,103,.1);color:#714B67;display:inline-flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:700;flex:0 0 auto}
+#pvnav{top:48px}
+#ctrl{top:62px}
+th{top:48px}
+header{top:48px}
+body{padding-top:48px;padding-left:216px}
+@media(max-width:1100px){#pvnav{display:none}body{padding-left:0}}
+@media print{#pvtop{display:none}body{padding-top:0;padding-left:0}}
+
+/* ==== SIDEBAR DÉPLIANTE AU SURVOL (design 2027) ==== */
+#pvnav{bottom:0;transform:translateX(calc(-100% + 14px));transition:transform .25s ease;box-shadow:none;opacity:.92}
+#pvnav:hover{transform:translateX(0);box-shadow:8px 0 32px rgba(113,75,103,.18);opacity:1}
+#pvnav::after{content:"▸";position:absolute;right:5px;top:11px;color:#714B67;font-size:.85rem;opacity:.8}
+#pvnav:hover::after{content:"◂";opacity:.35}
+body{padding-left:0}
+@media(max-width:1100px){#pvnav{display:none}}
+@media print{#pvnav{display:none}}
+</style>
 </head>
 <body>
+<div id="pvtop"><a class="pvt-b" href="index.html" title="PharmaVeille">📘</a><nav class="pvt-t"><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a></nav></div>
+<nav id="pvnav"><div class="pvnav-t">📘<span>PharmaVeille</span></div><a href="index.html"><i>1</i>Revues</a><a href="classes-medicaments.html"><i>2</i>Classes</a><a href="index.html"><i>3</i>RECO</a><a href="index.html"><i>4</i>Algorithmes</a><a href="index.html"><i>5</i>Pédiatrie</a><a href="pk-simulateur.html"><i>6</i>Simulateur PK</a><a href="deprescription.html"><i>7</i>Déprescription</a><a href="index.html"><i>8</i>Allégations</a><a href="theses.html"><i>9</i>Thèses</a><a class="pvnav-g" href="guide-filtres.html">🔎 Guide &amp; filtres</a></nav>
   <nav class="pv-rail" aria-label="Navigation PharmaVeille">
     <a href="index.html" title="Accueil"><span class="pv-i">🏠</span>Accueil</a>
     <a href="theses.html" title="Thèses"><span class="pv-i">🎓</span>Thèses</a>
